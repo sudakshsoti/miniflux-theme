@@ -85,6 +85,8 @@ button:focus-visible {
   border: none !important;
   border-bottom: 1px solid var(--border-subtle) !important;
   padding: 0.6rem 0 !important;
+  font-size: 0.875rem;
+  line-height: 1.4;
 }
 .header nav {
   display: flex;
@@ -106,6 +108,10 @@ button:focus-visible {
   align-items: center;
   gap: 0.25rem;
 }
+.header li a svg,
+.header li a img {
+  vertical-align: middle;
+}
 .header a {
   font-family: var(--font-serif) !important;
   font-weight: 500;
@@ -117,6 +123,7 @@ button:focus-visible {
 }
 .logo a, .logo {
   font-family: var(--font-serif) !important;
+  font-size: 1rem;
   font-weight: 600;
   font-variation-settings: "opsz" 24;
   color: var(--fg-primary) !important;
@@ -145,9 +152,14 @@ a.page-link:visited {
   font-family: var(--font-serif) !important;
   font-size: 1.3rem;
   font-weight: 400;
+  letter-spacing: 0.02em;
   color: var(--fg-primary) !important;
   border-bottom: 1px solid var(--border-subtle) !important;
   padding-bottom: 0.3rem;
+}
+.page-header .page-button-group,
+.page-header nav {
+  opacity: 0.85;
 }
 .page-header nav {
   font-family: var(--font-serif) !important;
@@ -155,16 +167,17 @@ a.page-link:visited {
 }
 .page-button,
 button.page-button {
-  color: var(--accent) !important;
+  color: var(--fg-secondary) !important;
   background: none !important;
   border: none !important;
   font-family: var(--font-serif) !important;
   font-size: 0.8rem;
   cursor: pointer;
+  transition: color 0.15s ease;
 }
 .page-button:hover,
 button.page-button:hover {
-  color: var(--fg-primary) !important;
+  color: var(--accent) !important;
 }
 
 /* Hide top pagination */
@@ -302,19 +315,20 @@ a.page-link {
   margin: 0 !important;
 }
 .category a {
-  color: var(--accent) !important;
+  color: var(--fg-secondary) !important;
   background: transparent !important;
-  border: 1px solid var(--accent) !important;
+  border: 1px solid var(--border-strong) !important;
   padding: 0.15em 0.45em !important;
   border-radius: 2px !important;
   text-decoration: none !important;
+  transition: color 0.15s ease, border-color 0.15s ease;
 }
 .category a:visited {
-  color: var(--accent) !important;
+  color: var(--fg-secondary) !important;
 }
 .category a:hover {
-  color: var(--fg-lede) !important;
-  border-color: var(--fg-lede) !important;
+  color: var(--accent) !important;
+  border-color: var(--accent) !important;
 }
 
 /* === ARTICLE VIEW === */
@@ -563,10 +577,11 @@ button.button:hover {
   color: var(--fg-secondary) !important;
 }
 .entry-nav-links a {
-  color: var(--accent) !important;
+  color: var(--fg-secondary) !important;
+  transition: color 0.15s ease;
 }
 .entry-nav-links a:hover {
-  color: var(--fg-primary) !important;
+  color: var(--accent) !important;
 }
 
 /* === FORMS & INPUTS === */
@@ -649,10 +664,11 @@ label {
   margin-top: 0.3rem;
 }
 .category-item .category-actions a {
-  color: var(--accent) !important;
+  color: var(--fg-secondary) !important;
+  transition: color 0.15s ease;
 }
 .category-item .category-actions a:hover {
-  color: var(--fg-primary) !important;
+  color: var(--accent) !important;
 }
 
 /* === PAGINATION (bottom only) === */
