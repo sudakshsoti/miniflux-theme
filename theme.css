@@ -166,11 +166,54 @@ button:focus-visible {
 .header li.active .unread-counter {
   color: var(--fg-secondary) !important;
 }
-/* Hide the Miniflux wordmark in the header — page-header h1 already names
-   the current view. NOTE: this also removes the mobile menu toggle, which is
-   bound to .logo. Fine on desktop; revisit if you want the mobile drawer back. */
+/* Logo: hidden on desktop, restored as the menu toggle on mobile.
+   620px boundary matches Miniflux's own .logo toggle logic (max-width:619px),
+   so the hamburger is live wherever the chevron renders. */
 .header .logo {
   display: none !important;
+}
+
+@media (max-width: 619px) {
+  .header .logo {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 0.3rem;
+    cursor: pointer;
+  }
+  /* Collapse the "Miniflux" wordmark (text + <span>) to zero and stamp a
+     plain MENU label in its place — mono uppercase, matching BACK TO TOP. */
+  .header .logo a {
+    font-size: 0 !important;
+    color: var(--fg-secondary) !important;
+    display: inline-flex;
+    align-items: center;
+  }
+  .header .logo a::after {
+    content: "MENU";
+    font-family: var(--font-mono) !important;
+    font-size: 0.7rem !important;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  /* Chevron affordance: subordinate, accent only on hover. */
+  .header .logo svg {
+    fill: var(--fg-secondary) !important;
+    stroke: var(--fg-secondary) !important;
+    width: 0.85em;
+    height: 0.85em;
+    opacity: 0.8;
+    transition: opacity 0.15s ease, transform 0.15s ease;
+  }
+  .header .logo:hover a,
+  .header .logo:hover a::after {
+    color: var(--accent) !important;
+  }
+  .header .logo:hover svg {
+    fill: var(--accent) !important;
+    stroke: var(--accent) !important;
+    opacity: 1;
+  }
 }
 
 /* Prevent :visited colour on nav/UI links */
@@ -192,14 +235,10 @@ a.page-link:visited {
   padding: 0 !important;
   margin: 0 !important;
 }
+/* Page title hidden entirely: the top nav's active item already names every
+   view, and on detail pages the feed/source is carried by each entry. */
 .page-header h1 {
-  font-family: var(--font-body) !important;
-  font-size: 1.3rem;
-  font-weight: 400;
-  letter-spacing: 0.02em;
-  color: var(--fg-primary) !important;
-  border-bottom: 1px solid var(--border-subtle) !important;
-  padding-bottom: 0.3rem;
+  display: none !important;
 }
 .page-header .page-button-group,
 .page-header nav {
@@ -224,8 +263,10 @@ button.page-button:hover {
   color: var(--accent) !important;
 }
 
-/* Hide top pagination */
-.pagination-top {
+/* Hide top pagination (list view + entry view) — the bottom Prev/Next stays,
+   so the entry header flows straight into the article. */
+.pagination-top,
+.pagination-entry-top {
   display: none !important;
 }
 
@@ -436,7 +477,7 @@ a.page-link {
   margin: 0 !important;
 }
 .category a {
-  color: var(--fg-tertiary) !important;
+  color: var(--fg-secondary) !important;
   background: transparent !important;
   border: none !important;
   padding: 0 !important;
@@ -445,15 +486,19 @@ a.page-link {
   transition: color 0.15s ease;
 }
 .category a:visited {
-  color: var(--fg-tertiary) !important;
+  color: var(--fg-secondary) !important;
 }
 .category a:hover {
   color: var(--accent) !important;
 }
 
 /* === ARTICLE VIEW === */
+/* Constrain the whole entry to an editorial reading measure (~44rem) so the
+   title, meta, and body share one column instead of spanning full width.
+   Left-aligned to stay flush with the header nav's left edge. */
 article.entry {
   background: transparent !important;
+  max-width: 44rem !important;
 }
 
 .entry-header h1,
@@ -483,6 +528,23 @@ h1.entry-title {
 .entry-header .entry-meta a[href^="http"],
 .entry-header .entry-meta a[href^="https"] {
   display: none !important;
+}
+
+/* Original-article URL: replace the raw URL string with a quiet labelled link.
+   Collapse the printed href text, stamp "View original →" in its place. */
+.entry-external-link a {
+  font-size: 0 !important;
+  text-decoration: none !important;
+  color: var(--fg-secondary) !important;
+}
+.entry-external-link a::after {
+  content: "View original \2197";
+  font-family: var(--font-body) !important;
+  font-size: 0.8125rem !important;
+  letter-spacing: 0;
+}
+.entry-external-link a:hover {
+  color: var(--accent) !important;
 }
 
 .entry a,
@@ -763,13 +825,13 @@ label {
   font-size: 0 !important;
 }
 .page-header h1 .unread-counter {
-  color: var(--fg-secondary) !important;
-  font-family: inherit !important;
-  font-size: 1.3rem !important;
-  font-weight: 400 !important;
+  color: var(--fg-tertiary) !important;
+  font-family: var(--font-mono) !important;
+  font-size: 0.7rem !important;
+  font-weight: 600 !important;
   font-feature-settings: "tnum", "lnum" !important;
   letter-spacing: 0 !important;
-  margin-inline-start: 0.25rem;
+  margin-inline-start: 0.4rem;
 }
 
 /* === CATEGORIES & FEED LISTS === */
