@@ -9,14 +9,16 @@ Custom CSS theme for [Miniflux](https://miniflux.app/) RSS reader. Single file (
 ## Setup
 
 1. Paste `theme.css` into **Miniflux Settings > Custom CSS**
-2. Upload the WOFF2 files in `fonts/` to the Caddy webroot at `/static/fonts/` (same place as JetBrains Mono)
+2. Set **External font hosts** to: `fonts.googleapis.com fonts.gstatic.com` (for the free fallback fonts)
+3. **Optional (for the full commercial-font experience):** upload the WOFF2 files in `fonts/` to the Caddy webroot at `/static/fonts/`. Without these, the theme falls back to Inter + JetBrains Mono from Google Fonts — still cohesive, no manual setup required.
 
 ## Architecture
 
 The theme is one CSS file with this structure:
-1. **`@font-face`** declarations for self-hosted National 2 (body) + JetBrains Mono, served by Caddy at `/static/fonts/`
-2. **Design tokens** in `:root` CSS variables (OKLCH-based, dark editorial palette)
-3. **Component styles** — base, header, pagination, feed list, article view, forms, etc.
+1. **Google Fonts `@import`** — Inter + JetBrains Mono, lazy-loaded only when the primary self-hosted fonts are missing
+2. **`@font-face`** declarations for self-hosted National 2 (body) and Berkeley Mono (mono), served by Caddy at `/static/fonts/`
+3. **Design tokens** in `:root` CSS variables (OKLCH-based, dark editorial palette)
+4. **Component styles** — base, header, pagination, feed list, article view, forms, etc.
 
 All styling uses CSS variables defined in `:root`. To change colors, only edit the token block. The rest of the file references `var(--token)`.
 
@@ -35,9 +37,13 @@ Editorial dark palette built in OKLCH (warm-neutral hue ~75–85):
 
 ## Typography
 
-- **Body + UI:** National 2 (Klim, self-hosted WOFF2). Weights loaded: 400 + italic, 500, 700 + italic
-- **Code/mono:** JetBrains Mono (variable, self-hosted)
-- Variable: `--font-body` for everything text; `--font-mono` for code
+Two-tier system: a commercial primary the maintainer ships with, and a Google Fonts fallback that kicks in if the WOFF2s are missing.
+
+- **Body + UI:** `National 2` (Klim, self-hosted) → `Inter` (Google) → system sans. Weights: 400 + italic, 500, 700 + italic
+- **Code/mono:** `Berkeley Mono` (Berkeley Graphics, self-hosted) → `JetBrains Mono` (Google) → `ui-monospace` → system mono. Weights: 400, 700
+- Variables: `--font-body` for everything text, `--font-mono` for code + tabular counters
+
+Inter is the closest free analogue for National 2 — same neo-grotesque genealogy, similar x-height, comparable optical weight at small sizes. JetBrains Mono is the closest free analogue for Berkeley Mono — both are designed-as-display monospaces with similar widths and a comparable "designed object" feel.
 
 ## Key CSS Patterns
 

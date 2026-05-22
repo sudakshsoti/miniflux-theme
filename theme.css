@@ -1,4 +1,10 @@
-/* Self-hosted fonts via Caddy */
+/* Google Fonts fallbacks — free analogues for forks that don't have the
+   commercial primaries (National 2 body, Berkeley Mono mono). Lazy-loaded
+   only when the primary @font-face URLs 404. Requires Miniflux's "External
+   font hosts" setting to include fonts.googleapis.com + fonts.gstatic.com. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* Self-hosted primary fonts via Caddy */
 @font-face {
   font-family: 'National 2';
   src: url('/static/fonts/national2-regular.woff2') format('woff2');
@@ -35,9 +41,16 @@
   font-display: swap;
 }
 @font-face {
-  font-family: 'JetBrains Mono';
-  src: url('/static/fonts/jetbrains-mono-latin-wght-normal.woff2') format('woff2-variations');
-  font-weight: 100 800;
+  font-family: 'Berkeley Mono';
+  src: url('/static/fonts/berkeley-mono-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Berkeley Mono';
+  src: url('/static/fonts/berkeley-mono-bold.woff2') format('woff2');
+  font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
@@ -58,8 +71,8 @@
 
   --accent:        oklch(0.74 0.13 70);
 
-  --font-body:     'National 2', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
-  --font-mono:     'JetBrains Mono', ui-monospace, monospace;
+  --font-body:     'National 2', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-mono:     'Berkeley Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
 /* === BASE === */
@@ -153,12 +166,11 @@ button:focus-visible {
 .header li.active .unread-counter {
   color: var(--fg-secondary) !important;
 }
-.logo a, .logo {
-  font-family: var(--font-body) !important;
-  font-size: 1rem;
-  font-weight: 600;
-  font-variation-settings: "opsz" 24;
-  color: var(--fg-primary) !important;
+/* Hide the Miniflux wordmark in the header — page-header h1 already names
+   the current view. NOTE: this also removes the mobile menu toggle, which is
+   bound to .logo. Fine on desktop; revisit if you want the mobile drawer back. */
+.header .logo {
+  display: none !important;
 }
 
 /* Prevent :visited colour on nav/UI links */
@@ -745,23 +757,19 @@ label {
   font-size: 0.75rem !important;
 }
 
-/* Page-header counter: "Unread (62)". The count is the content, not metadata —
-   inherit size + weight from the h1, quiet only via colour. Parens are
-   tertiary (decoration), digits are secondary (the value). */
+/* Page-header counter: "Unread 62". Hide the decorative parens and let the
+   number stand alone at the heading scale, one tier quieter than the noun. */
 .page-header h1 > span[aria-hidden] {
-  color: var(--fg-tertiary) !important;
-  font-family: inherit !important;
-  font-size: inherit !important;
-  font-weight: inherit !important;
-  font-feature-settings: "tnum", "lnum" !important;
-  letter-spacing: 0 !important;
-  margin-inline-start: 0.25em;
+  font-size: 0 !important;
 }
 .page-header h1 .unread-counter {
   color: var(--fg-secondary) !important;
   font-family: inherit !important;
-  font-size: inherit !important;
-  font-weight: inherit !important;
+  font-size: 1.3rem !important;
+  font-weight: 400 !important;
+  font-feature-settings: "tnum", "lnum" !important;
+  letter-spacing: 0 !important;
+  margin-inline-start: 0.25rem;
 }
 
 /* === CATEGORIES & FEED LISTS === */
