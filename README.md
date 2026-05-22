@@ -66,6 +66,8 @@ The accent is deliberately reserved for hover and selection, so the resting page
 
 ## What it covers
 
+![Editorial theme — article list](screenshots/list.png)
+
 The theme styles the whole Miniflux surface, not just the article view:
 
 - Article (entry) view with the full hierarchy treatment and a constrained reading measure
