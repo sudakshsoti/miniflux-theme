@@ -9,35 +9,35 @@ Custom CSS theme for [Miniflux](https://miniflux.app/) RSS reader. Single file (
 ## Setup
 
 1. Paste `theme.css` into **Miniflux Settings > Custom CSS**
-2. Set **External font hosts** to: `fonts.googleapis.com fonts.gstatic.com`
+2. Upload the WOFF2 files in `fonts/` to the Caddy webroot at `/static/fonts/` (same place as JetBrains Mono)
 
 ## Architecture
 
 The theme is one CSS file with this structure:
-1. **Google Fonts import** (Literata + Inter)
-2. **Design tokens** in `:root` CSS variables (light mode defaults)
-3. **Dark mode overrides** via `@media (prefers-color-scheme: dark)`
-4. **Component styles** — base, header, pagination, feed list, article view, forms, etc.
+1. **`@font-face`** declarations for self-hosted National 2 (body) + JetBrains Mono, served by Caddy at `/static/fonts/`
+2. **Design tokens** in `:root` CSS variables (OKLCH-based, dark editorial palette)
+3. **Component styles** — base, header, pagination, feed list, article view, forms, etc.
 
-All styling uses CSS variables defined in `:root`. To change colors, only edit the token block (lines ~6–47). The rest of the file references `var(--token)`.
+All styling uses CSS variables defined in `:root`. To change colors, only edit the token block. The rest of the file references `var(--token)`.
 
 ## Color System
 
-Colors come from **Tailwind/shadcn stone** (neutrals) and **orange** (accent) palettes:
+Editorial dark palette built in OKLCH (warm-neutral hue ~75–85):
 
-| Token | Light | Dark |
+| Token | Value | Role |
 |-------|-------|------|
-| `--bg` | stone-100 `#f5f5f4` | stone-700 `#44403c` |
-| `--text` | stone-900 `#1c1917` | stone-200 `#e7e5e4` |
-| `--accent` | orange-700 `#c2410c` | orange-600 `#ea580c` |
-| `--accent-hover` | orange-600 `#ea580c` | orange-300 `#fdba74` |
-
-Borders use solid stone hex values, not `rgba()`.
+| `--bg-base` | `oklch(0.16 0.006 75)` | page background |
+| `--bg-card` | `oklch(0.20 0.006 75)` | cards / containers |
+| `--bg-elevated` | `oklch(0.23 0.006 75)` | hover / current item |
+| `--fg-primary` | `oklch(0.95 0.008 85)` | body text |
+| `--fg-secondary` | `oklch(0.62 0.008 85)` | meta text |
+| `--accent` | `oklch(0.74 0.13 70)` | warm amber accent (hover only) |
 
 ## Typography
 
-- **Body/articles:** Literata (Google Fonts), Georgia fallback
-- **UI chrome** (nav, buttons, meta): Inter (Google Fonts), system sans-serif fallback
+- **Body + UI:** National 2 (Klim, self-hosted WOFF2). Weights loaded: 400 + italic, 500, 700 + italic
+- **Code/mono:** JetBrains Mono (variable, self-hosted)
+- Variable: `--font-body` for everything text; `--font-mono` for code
 
 ## Key CSS Patterns
 
@@ -55,3 +55,16 @@ Templates are Go templates embedded in the miniflux/v2 binary. Key structures:
 - Category tags: `<span class="category"><a href="...">`
 - Unread counters: `.unread-counter-wrapper` / `.counter`
 - Current item (keyboard nav): `.item.current-item`
+
+## Documentation Lookups (Context7)
+
+Use Context7 MCP to fetch current documentation whenever the user asks about a library, framework, SDK, API, CLI tool, or cloud service -- even well-known ones like React, Next.js, Prisma, Express, Tailwind, Django, or Spring Boot. This includes API syntax, configuration, version migration, library-specific debugging, setup instructions, and CLI tool usage. Use even when you think you know the answer -- your training data may not reflect recent changes. Prefer this over web search for library docs.
+
+Do not use for: refactoring, writing scripts from scratch, debugging business logic, code review, or general programming concepts.
+
+### Steps
+
+1. Always start with `resolve-library-id` using the library name and the user's question, unless the user provides an exact library ID in `/org/project` format
+2. Pick the best match (ID format: `/org/project`) by: exact name match, description relevance, code snippet count, source reputation (High/Medium preferred), and benchmark score (higher is better). If results don't look right, try alternate names or queries (e.g., "next.js" not "nextjs", or rephrase the question). Use version-specific IDs when the user mentions a version
+3. `query-docs` with the selected library ID and the user's full question (not single words)
+4. Answer using the fetched docs

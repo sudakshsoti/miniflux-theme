@@ -1,15 +1,36 @@
-/* Self-hosted variable fonts via Caddy */
+/* Self-hosted fonts via Caddy */
 @font-face {
-  font-family: 'Newsreader';
-  src: url('/static/fonts/newsreader-latin-wght-normal.woff2') format('woff2-variations');
-  font-weight: 200 800;
+  font-family: 'National 2';
+  src: url('/static/fonts/national2-regular.woff2') format('woff2');
+  font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: 'Newsreader';
-  src: url('/static/fonts/newsreader-latin-wght-italic.woff2') format('woff2-variations');
-  font-weight: 200 800;
+  font-family: 'National 2';
+  src: url('/static/fonts/national2-regular-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'National 2';
+  src: url('/static/fonts/national2-medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'National 2';
+  src: url('/static/fonts/national2-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'National 2';
+  src: url('/static/fonts/national2-bold-italic.woff2') format('woff2');
+  font-weight: 700;
   font-style: italic;
   font-display: swap;
 }
@@ -23,9 +44,9 @@
 
 /* === DESIGN TOKENS === */
 :root {
-  --bg-base:       oklch(0.16 0.006 75);
-  --bg-card:       oklch(0.20 0.006 75);
-  --bg-elevated:   oklch(0.23 0.006 75);
+  --bg-base:       oklch(0.20 0.006 75);
+  --bg-card:       oklch(0.24 0.006 75);
+  --bg-elevated:   oklch(0.27 0.006 75);
 
   --fg-primary:    oklch(0.95 0.008 85);
   --fg-lede:       oklch(0.84 0.010 85);
@@ -37,7 +58,7 @@
 
   --accent:        oklch(0.74 0.13 70);
 
-  --font-serif:    'Newsreader', Georgia, serif;
+  --font-body:     'National 2', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
   --font-mono:     'JetBrains Mono', ui-monospace, monospace;
 }
 
@@ -49,7 +70,7 @@
 body {
   background: var(--bg-base) !important;
   color: var(--fg-primary) !important;
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-feature-settings: "kern", "liga";
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -60,7 +81,7 @@ body {
 
 ::selection {
   background: var(--accent) !important;
-  color: oklch(0.16 0.006 75) !important;
+  color: var(--bg-base) !important;
 }
 
 a {
@@ -113,16 +134,27 @@ button:focus-visible {
   vertical-align: middle;
 }
 .header a {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-weight: 500;
   color: var(--fg-secondary) !important;
   text-decoration: none !important;
+  transition: color 0.15s ease;
 }
 .header a:hover {
   color: var(--fg-primary) !important;
 }
+
+/* Current page indicator: brighter colour + heavier weight */
+.header li.active a {
+  color: var(--fg-primary) !important;
+  font-weight: 600;
+}
+.header li.active .unread-counter-wrapper,
+.header li.active .unread-counter {
+  color: var(--fg-secondary) !important;
+}
 .logo a, .logo {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 1rem;
   font-weight: 600;
   font-variation-settings: "opsz" 24;
@@ -149,7 +181,7 @@ a.page-link:visited {
   margin: 0 !important;
 }
 .page-header h1 {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 1.3rem;
   font-weight: 400;
   letter-spacing: 0.02em;
@@ -162,7 +194,7 @@ a.page-link:visited {
   opacity: 0.85;
 }
 .page-header nav {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.8rem;
 }
 .page-button,
@@ -170,7 +202,7 @@ button.page-button {
   color: var(--fg-secondary) !important;
   background: none !important;
   border: none !important;
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.8rem;
   cursor: pointer;
   transition: color 0.15s ease;
@@ -198,10 +230,10 @@ button.page-button:hover {
   margin: 0 !important;
 }
 .items .item {
-  padding: 0.75rem 0;
+  padding: 1rem 0;
   border: none !important;
   box-shadow: none !important;
-  border-bottom: 1px solid var(--border-subtle) !important;
+  border-bottom: 1px solid color-mix(in oklch, var(--fg-primary) 7%, var(--bg-base)) !important;
   background: transparent !important;
 }
 .items article,
@@ -210,8 +242,20 @@ button.page-button:hover {
   border: none !important;
 }
 
+/* Category renders as a kicker above the title */
+.items .item-header {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 0.45rem;
+}
+.items .item-header .category {
+  order: -1;
+  margin-bottom: 0.15rem !important;
+}
+
 .item-title a {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-weight: 500 !important;
   font-size: 1.0625rem !important;
   font-variation-settings: "opsz" 16;
@@ -227,18 +271,27 @@ button.page-button:hover {
 .item-meta-info,
 .item-meta-info-title {
   color: var(--fg-secondary) !important;
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.8125rem !important;
   font-variation-settings: "opsz" 14;
 }
 
-/* Dates in JetBrains Mono with tabular nums */
+/* Meta row: byline on the left, action icons on the right, same baseline */
+.items .item-meta {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 1rem !important;
+  margin-top: 0.45rem !important;
+}
+
+/* Dates use body font with tabular figures */
 .item-meta-info time,
 .entry-date,
 .entry-meta time {
-  font-family: var(--font-mono) !important;
+  font-family: var(--font-body) !important;
   font-feature-settings: "tnum" !important;
-  font-size: 0.75rem !important;
+  font-size: 0.8125rem !important;
   color: var(--fg-secondary) !important;
 }
 
@@ -251,11 +304,19 @@ button.page-button:hover {
   font-weight: 400 !important;
 }
 
-/* Feed icons */
+/* Feed favicons: always a 16px square, no stretch */
 .item-title img,
-.item-meta-info img {
+.item-meta-info img,
+.item-title .feed-icon,
+.item-meta-info .feed-icon {
   width: 16px !important;
   height: 16px !important;
+  min-width: 16px !important;
+  max-width: 16px !important;
+  min-height: 16px !important;
+  max-height: 16px !important;
+  object-fit: cover !important;
+  flex-shrink: 0 !important;
   vertical-align: middle;
   border-radius: 2px;
 }
@@ -278,7 +339,7 @@ a.page-link {
   background: none !important;
   border: none !important;
   box-shadow: none !important;
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.875rem;
   transition: color 0.15s ease;
 }
@@ -293,6 +354,54 @@ a.page-link {
   color: var(--fg-secondary) !important;
 }
 
+/* Icon-only action buttons (list view only; entry view keeps labels) */
+.items .item-meta-icons .icon-label {
+  display: none !important;
+}
+.items .item-meta-icons {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  padding-left: 0 !important;
+  margin: 0 !important;
+  opacity: 0.35;
+  transition: opacity 0.18s ease;
+  color: var(--fg-secondary) !important;
+}
+.items .item-meta-icons li {
+  list-style: none !important;
+  margin: 0 !important;
+}
+.items .item-meta-icons a,
+.items .item-meta-icons button {
+  padding: 0.25rem !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 3px !important;
+  color: var(--fg-secondary) !important;
+  line-height: 1 !important;
+}
+.items .item-meta-icons svg {
+  width: 16px !important;
+  height: 16px !important;
+  stroke-width: 1.5 !important;
+}
+.items .item:hover .item-meta-icons,
+.items .item.current-item .item-meta-icons {
+  opacity: 1;
+}
+.items .item-meta-icons button:hover,
+.items .item-meta-icons a:hover {
+  color: var(--accent) !important;
+  background: var(--bg-card) !important;
+}
+@media (hover: none) {
+  .items .item-meta-icons {
+    opacity: 1;
+  }
+}
+
 /* === KEYBOARD NAV HIGHLIGHT === */
 .item.current-item {
   background: var(--bg-card) !important;
@@ -302,12 +411,12 @@ a.page-link {
   padding-right: 0.5rem !important;
 }
 
-/* === CATEGORY TAGS (outline chip) === */
+/* === CATEGORY TAGS (bare letterspaced kicker) === */
 .category {
-  font-size: 0.65rem;
+  font-size: 0.6rem;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  font-family: var(--font-serif) !important;
+  letter-spacing: 0.12em;
+  font-family: var(--font-body) !important;
   font-weight: 500;
   background: none !important;
   border: none !important;
@@ -315,20 +424,19 @@ a.page-link {
   margin: 0 !important;
 }
 .category a {
-  color: var(--fg-secondary) !important;
+  color: var(--fg-tertiary) !important;
   background: transparent !important;
-  border: 1px solid var(--border-strong) !important;
-  padding: 0.15em 0.45em !important;
-  border-radius: 2px !important;
+  border: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
   text-decoration: none !important;
-  transition: color 0.15s ease, border-color 0.15s ease;
+  transition: color 0.15s ease;
 }
 .category a:visited {
-  color: var(--fg-secondary) !important;
+  color: var(--fg-tertiary) !important;
 }
 .category a:hover {
   color: var(--accent) !important;
-  border-color: var(--accent) !important;
 }
 
 /* === ARTICLE VIEW === */
@@ -339,7 +447,7 @@ article.entry {
 .entry-header h1,
 .entry-header .entry-title,
 h1.entry-title {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-weight: 600 !important;
   font-size: clamp(1.75rem, 3.5vw, 2.5rem) !important;
   font-variation-settings: "opsz" 36;
@@ -351,7 +459,7 @@ h1.entry-title {
 
 .entry-meta {
   color: var(--fg-secondary) !important;
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.875rem !important;
   border-bottom: 1px solid var(--border-subtle) !important;
   padding-bottom: 1rem !important;
@@ -377,7 +485,7 @@ h1.entry-title {
 }
 
 .entry-tags {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.8rem;
   color: var(--fg-secondary) !important;
   opacity: 0.8;
@@ -404,7 +512,7 @@ button.button {
   background: var(--bg-card) !important;
   border: 1px solid var(--border-subtle) !important;
   color: var(--fg-secondary) !important;
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-weight: 500;
   border-radius: 6px;
   padding: 0.4rem 0.8rem;
@@ -428,7 +536,7 @@ button.button:hover {
 
 /* === ARTICLE CONTENT === */
 .entry-content {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-weight: 400 !important;
   font-size: 1.0625rem !important;
   font-variation-settings: "opsz" 18;
@@ -460,7 +568,7 @@ button.button:hover {
 }
 
 .entry-content h2 {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-weight: 600 !important;
   font-size: 1.375rem !important;
   font-variation-settings: "opsz" 24;
@@ -469,7 +577,7 @@ button.button:hover {
   color: var(--fg-primary) !important;
 }
 .entry-content h3 {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-weight: 600 !important;
   font-size: 1.125rem !important;
   font-variation-settings: "opsz" 18;
@@ -480,7 +588,7 @@ button.button:hover {
 .entry-content h4,
 .entry-content h5,
 .entry-content h6 {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-weight: 600 !important;
   font-size: 1.0625rem !important;
   line-height: 1.3;
@@ -571,7 +679,7 @@ button.button:hover {
 
 /* === PREV/NEXT NAVIGATION === */
 .entry-nav-links {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.875rem;
   margin: 1.5rem 0;
   color: var(--fg-secondary) !important;
@@ -589,7 +697,7 @@ input, select, textarea {
   background: var(--bg-card) !important;
   color: var(--fg-primary) !important;
   border: 1px solid var(--border-subtle) !important;
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.9rem;
   padding: 0.5rem 0.75rem;
   border-radius: 6px;
@@ -607,19 +715,19 @@ input:focus, select:focus, textarea:focus {
 }
 
 label {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.875rem;
   color: var(--fg-secondary) !important;
 }
 
 .search-form {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
 }
 
 .alert, .flash-message {
   background: var(--bg-card) !important;
   color: var(--fg-primary) !important;
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.875rem;
   border-radius: 6px;
   padding: 0.6rem 1rem;
@@ -627,7 +735,7 @@ label {
 }
 
 /* === COUNTERS === */
-.unread-counter,
+/* Sidebar / feed-list counters: small, mono, dim */
 .category-counter,
 .unread-counter-wrapper,
 .counter {
@@ -635,6 +743,25 @@ label {
   font-family: var(--font-mono) !important;
   font-feature-settings: "tnum" !important;
   font-size: 0.75rem !important;
+}
+
+/* Page-header counter: "Unread (62)". The count is the content, not metadata —
+   inherit size + weight from the h1, quiet only via colour. Parens are
+   tertiary (decoration), digits are secondary (the value). */
+.page-header h1 > span[aria-hidden] {
+  color: var(--fg-tertiary) !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  font-feature-settings: "tnum", "lnum" !important;
+  letter-spacing: 0 !important;
+  margin-inline-start: 0.25em;
+}
+.page-header h1 .unread-counter {
+  color: var(--fg-secondary) !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
 }
 
 /* === CATEGORIES & FEED LISTS === */
@@ -647,19 +774,19 @@ label {
   padding: 1.25rem 0 !important;
 }
 .category-item h2 {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 1.1rem;
   font-weight: 500;
   color: var(--fg-primary) !important;
   margin: 0 0 0.15rem;
 }
 .category-item .category-info {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.8rem;
   color: var(--fg-secondary) !important;
 }
 .category-item .category-actions {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.8rem;
   margin-top: 0.3rem;
 }
@@ -673,7 +800,7 @@ label {
 
 /* === PAGINATION (bottom only) === */
 .pagination {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.875rem;
   color: var(--fg-secondary) !important;
   opacity: 0.7;
@@ -681,7 +808,7 @@ label {
 
 /* === SETTINGS TABLES === */
 table:not(.entry-content table) {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   font-size: 0.875rem;
   width: 100%;
   color: var(--fg-primary) !important;
@@ -702,7 +829,7 @@ table:not(.entry-content table) td {
 }
 .keyboard-shortcuts th,
 .keyboard-shortcuts td {
-  font-family: var(--font-serif) !important;
+  font-family: var(--font-body) !important;
   color: var(--fg-primary) !important;
 }
 .keyboard-shortcuts kbd {
