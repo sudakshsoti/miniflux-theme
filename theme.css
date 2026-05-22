@@ -505,23 +505,40 @@ article.entry {
 .entry-header .entry-title,
 h1.entry-title {
   font-family: var(--font-body) !important;
-  font-weight: 600 !important;
-  font-size: clamp(1.75rem, 3.5vw, 2.5rem) !important;
-  font-variation-settings: "opsz" 36;
-  line-height: 1.15 !important;
-  letter-spacing: -0.02em !important;
+  font-weight: 700 !important;
+  font-size: clamp(1.5rem, 2.6vw, 1.875rem) !important;
+  line-height: 1.2 !important;
+  letter-spacing: -0.015em !important;
   color: var(--fg-primary) !important;
-  margin: 2rem 0 0.5rem !important;
+  margin: 2rem 0 1.5rem !important;
+}
+/* Title is wrapped in an <a> (Miniflux markup); the .entry-header a rule below
+   would otherwise dim the headline text to --fg-secondary. Keep it as rank 1. */
+.entry-header h1 a,
+.entry-header h1 a:visited {
+  color: var(--fg-primary) !important;
+  text-decoration: none !important;
+}
+.entry-header h1 a:hover {
+  color: var(--accent) !important;
 }
 
+/* Rank 2: source / feed name carries the byline, lifted clear of the metadata.
+   Rank 3: category label stays subdued caps. */
 .entry-meta {
-  color: var(--fg-secondary) !important;
+  color: var(--fg-lede) !important;
   font-family: var(--font-body) !important;
-  font-size: 0.875rem !important;
+  font-size: 0.8125rem !important;
   border-bottom: 1px solid var(--border-subtle) !important;
-  padding-bottom: 1rem !important;
-  margin-bottom: 2rem !important;
+  padding-bottom: 0.75rem !important;
+  margin-bottom: 1rem !important;
   opacity: 1 !important;
+}
+.entry-meta .entry-website,
+.entry-meta .entry-website a {
+  color: var(--fg-lede) !important;
+  font-weight: 500 !important;
+  font-size: 0.9375rem !important;
 }
 
 /* Hide external source link in entry meta */
@@ -532,6 +549,9 @@ h1.entry-title {
 
 /* Original-article URL: replace the raw URL string with a quiet labelled link.
    Collapse the printed href text, stamp "View original →" in its place. */
+.entry-external-link {
+  margin: 0.35rem 0;
+}
 .entry-external-link a {
   font-size: 0 !important;
   text-decoration: none !important;
@@ -558,11 +578,13 @@ h1.entry-title {
   color: var(--accent) !important;
 }
 
+/* Rank 4: quiet metadata band — tags, View original, date all read at one
+   contrast level with even vertical rhythm, not three floating rows. */
 .entry-tags {
   font-family: var(--font-body) !important;
-  font-size: 0.8rem;
+  font-size: 0.8125rem;
   color: var(--fg-secondary) !important;
-  opacity: 0.8;
+  margin: 0.35rem 0;
 }
 .entry-tags a {
   color: var(--fg-secondary) !important;
@@ -573,8 +595,14 @@ h1.entry-title {
   text-decoration: underline !important;
 }
 
+/* Rank 5: action chips sit as their own row — title margin opens 1.5rem above,
+   this opens space below so they don't crowd the source/meta band. */
 .entry-actions {
   opacity: 0.85;
+  margin-bottom: 1.5rem;
+}
+.entry-date {
+  margin: 0.35rem 0;
 }
 
 /* === ENTRY ACTION BUTTONS (card style) === */
@@ -643,18 +671,16 @@ button.button:hover {
 
 .entry-content h2 {
   font-family: var(--font-body) !important;
-  font-weight: 600 !important;
+  font-weight: 700 !important;
   font-size: 1.375rem !important;
-  font-variation-settings: "opsz" 24;
   line-height: 1.3;
   margin: 2rem 0 0.75rem !important;
   color: var(--fg-primary) !important;
 }
 .entry-content h3 {
   font-family: var(--font-body) !important;
-  font-weight: 600 !important;
+  font-weight: 700 !important;
   font-size: 1.125rem !important;
-  font-variation-settings: "opsz" 18;
   line-height: 1.3;
   margin: 1.5rem 0 0.5rem !important;
   color: var(--fg-primary) !important;
@@ -663,7 +689,7 @@ button.button:hover {
 .entry-content h5,
 .entry-content h6 {
   font-family: var(--font-body) !important;
-  font-weight: 600 !important;
+  font-weight: 700 !important;
   font-size: 1.0625rem !important;
   line-height: 1.3;
   margin: 1.25rem 0 0.4rem !important;
@@ -937,8 +963,8 @@ table:not(.entry-content table) td {
   }
   .entry-header h1,
   h1.entry-title {
-    font-size: 1.6rem !important;
-    margin: 1.25rem 0 0.4rem !important;
+    font-size: 1.5rem !important;
+    margin: 1.25rem 0 1.25rem !important;
   }
   .entry-content {
     padding: 0 !important;

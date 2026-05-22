@@ -1,0 +1,16 @@
+# Commercial fonts — NEVER commit. National 2 (Klim Type Foundry) and Berkeley
+# Mono (Berkeley Graphics) are licensed and may not be redistributed. The theme
+# falls back to Inter + JetBrains Mono from Google Fonts without them.
+fonts/
+*.woff2
+*.woff
+*.ttf
+*.otf
+
+# Local agent / tooling state
+.claude/
+.agents/
+skills-lock.json
+
+# OS cruft
+.DS_Store
