@@ -283,6 +283,11 @@ a:hover {
   display: none !important;
 }
 
+/* Hide self-referential "Feeds" chip on the feeds page */
+body:has(.header li.active a[href="/feeds"]) .page-header nav a[href="/feeds"] {
+  display: none !important;
+}
+
 /* === PAGE HEADER === */
 .page-header {
   padding: 0 !important;
