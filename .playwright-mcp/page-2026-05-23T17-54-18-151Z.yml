@@ -1,0 +1,109 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - navigation [ref=e4]:
+      - list [ref=e5]:
+        - 'listitem "Keyboard Shortcut: g u" [ref=e6] [cursor=pointer]':
+          - link "Unread, 27 unread entries" [ref=e7]:
+            - /url: /unread
+            - img [ref=e8]
+            - text: Unread
+            - generic [ref=e10]: (27)
+        - 'listitem "Keyboard Shortcut: g b" [ref=e11] [cursor=pointer]':
+          - link "Starred" [ref=e12]:
+            - /url: /starred
+            - img [ref=e13]
+            - text: Starred
+        - 'listitem "Keyboard Shortcut: g h" [ref=e15] [cursor=pointer]':
+          - link "History" [ref=e16]:
+            - /url: /history
+            - img [ref=e17]
+            - text: History
+        - 'listitem "Keyboard Shortcut: g f" [ref=e19] [cursor=pointer]':
+          - link "Feeds" [ref=e20]:
+            - /url: /feeds
+            - img [ref=e21]
+            - text: Feeds
+        - 'listitem "Keyboard Shortcut: g c" [ref=e23] [cursor=pointer]':
+          - link "Categories" [ref=e24]:
+            - /url: /categories
+            - img [ref=e25]
+            - text: Categories
+        - 'listitem "Keyboard Shortcut: /" [ref=e27] [cursor=pointer]':
+          - link "Search" [ref=e28]:
+            - /url: /search
+            - img [ref=e29]
+            - text: Search
+        - 'listitem "Keyboard Shortcut: g s" [ref=e31] [cursor=pointer]':
+          - link "Settings" [ref=e32]:
+            - /url: /settings
+            - img [ref=e33]
+            - text: Settings
+        - listitem [ref=e35] [cursor=pointer]:
+          - link "Logout" [ref=e36]:
+            - /url: /logout
+            - img [ref=e37]
+            - text: Logout
+  - region "Dell says it has 5,000 clients for its AI Factory, a product line of servers with Nvidia chips, software, and services, including 1,000 new clients last quarter (Dina Bass/Bloomberg)" [ref=e39]:
+    - generic [ref=e40]:
+      - heading "Dell says it has 5,000 clients for its AI Factory, a product line of servers with Nvidia chips, software, and services, including 1,000 new clients last quarter (Dina Bass/Bloomberg)" [level=1] [ref=e41]:
+        - link "Dell says it has 5,000 clients for its AI Factory, a product line of servers with Nvidia chips, software, and services, including 1,000 new clients last quarter (Dina Bass/Bloomberg)" [ref=e42] [cursor=pointer]:
+          - /url: https://www.techmeme.com/260523/p9#a260523p9
+      - list [ref=e44]:
+        - listitem [ref=e45]:
+          - button "Mark as unread" [ref=e46] [cursor=pointer]:
+            - img [ref=e47]
+            - generic [ref=e49]: Mark as unread
+        - listitem [ref=e50]:
+          - button "Star" [ref=e51] [cursor=pointer]:
+            - img [ref=e52]
+            - generic [ref=e54]: Star
+        - listitem [ref=e55]:
+          - button "Share" [ref=e57] [cursor=pointer]:
+            - img [ref=e58]
+            - generic [ref=e60]: Share
+        - listitem [ref=e61]:
+          - button "Download" [ref=e62] [cursor=pointer]:
+            - img [ref=e63]
+            - generic [ref=e65]: Download
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - img "Techmeme" [ref=e68]
+          - link "Techmeme" [ref=e69] [cursor=pointer]:
+            - /url: /feed/41/entries
+        - link "Tech News" [ref=e71] [cursor=pointer]:
+          - /url: /category/9/entries
+      - generic [ref=e72]:
+        - link "https://www.techmeme.com/260523/p9#a260523p9View original ↗":
+          - /url: https://www.techmeme.com/260523/p9#a260523p9
+      - generic [ref=e73]:
+        - time [ref=e74]: 49 minutes ago
+        - text: · 1 minute read
+  - main [ref=e75]:
+    - text: ‹ ›
+    - article [ref=e76]:
+      - link:
+        - /url: https://www.bloomberg.com/news/articles/2026-05-18/dell-sells-1-000-ai-servers-with-nvidia-chips-in-current-quarter
+        - img
+      - paragraph [ref=e77]:
+        - link "Techmeme permalink" [ref=e78] [cursor=pointer]:
+          - /url: https://www.techmeme.com/260523/p9#a260523p9
+          - img [ref=e79]
+        - text: Dina Bass /
+        - link "Bloomberg" [ref=e80] [cursor=pointer]:
+          - /url: https://www.bloomberg.com/
+        - text: ":"
+        - link "Dell says it has 5,000 clients for its AI Factory, a product line of servers with Nvidia chips, software, and services, including 1,000 new clients last quarter" [ref=e82] [cursor=pointer]:
+          - /url: https://www.bloomberg.com/news/articles/2026-05-18/dell-sells-1-000-ai-servers-with-nvidia-chips-in-current-quarter
+        - text: — Dell Technologies Inc. said it added 1,000 customers for a key AI product line in the past quarter as the company tries …
+    - generic [ref=e84]:
+      - generic [ref=e85]: ‹ Previous
+      - link "Back to top" [ref=e86] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=e87]
+        - text: Back to top
+      - generic [ref=e89]:
+        - link "Next" [ref=e90] [cursor=pointer]:
+          - /url: /unread/entry/13366
+        - text: ›

@@ -63,7 +63,7 @@
 
   --fg-primary:    oklch(0.95 0.008 85);
   --fg-lede:       oklch(0.84 0.010 85);
-  --fg-secondary:  oklch(0.62 0.008 85);
+  --fg-secondary:  oklch(0.66 0.010 85);
   --fg-tertiary:   oklch(0.42 0.006 85);
 
   --border-subtle: oklch(0.26 0.006 75);
@@ -117,7 +117,7 @@ a:hover {
   background: var(--bg-base) !important;
   border: none !important;
   border-bottom: 1px solid var(--border-subtle) !important;
-  padding: 0.6rem 0.5rem !important;
+  padding: 0.6rem 0 !important;
   font-size: 0.875rem;
   line-height: 1.4;
 }
@@ -233,6 +233,20 @@ a:hover {
     stroke: var(--accent) !important;
     opacity: 1;
   }
+  /* Honour the toggle's aria-expanded state — the default rule
+     .header ul { display: flex !important } would otherwise pin the
+     nav open regardless of the button. Collapse when closed. */
+  .header nav .logo[aria-expanded="false"] ~ ul {
+    display: none !important;
+  }
+  .header nav .logo[aria-expanded="true"] ~ ul {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.5rem !important;
+    width: 100% !important;
+    margin-top: 0.5rem !important;
+  }
 }
 
 /* Prevent :visited colour on nav/UI links */
@@ -320,13 +334,10 @@ a.page-link:visited {
   margin: 0 !important;
   padding: 0 !important;
 }
-/* Mark-as-read button group: full chips with labels, right-aligned.
-   Belt-and-braces selectors — Miniflux wraps these inconsistently
-   (sometimes .page-button-group, sometimes a bare div, sometimes
-   loose buttons under .page-header). All paths: flex + right-align. */
-.page-header > div.page-button-group,
-.page-header .page-button-group,
-.page-header > div:has(> button.page-button) {
+/* Mark-as-read button group, right-aligned.
+   Real DOM (Unread / History): .page-header > nav > ul > li > button.page-button.
+   No form, no .page-button-group — earlier guesses against those never matched. */
+.page-header > nav > ul {
   display: flex !important;
   justify-content: flex-end !important;
   align-items: center !important;
@@ -334,46 +345,13 @@ a.page-link:visited {
   gap: 0.5rem !important;
   width: 100% !important;
   margin: 1rem 0 1.5rem !important;
-}
-/* Fallback: if buttons are loose children of .page-header itself,
-   make .page-header the flex container (h1 is display:none so no
-   conflict with title positioning) */
-.page-header:has(> button.page-button) {
-  display: flex !important;
-  justify-content: flex-end !important;
-  align-items: center !important;
-  flex-wrap: wrap !important;
-  gap: 0.5rem !important;
-  margin: 1rem 0 1.5rem !important;
-}
-/* The real case for Unread / History pages: action forms live inside
-   .page-header > nav. The existing nav rule sets display:flex but no
-   justify-content, so the form chips sit left. When the nav contains
-   action forms (not chip links), push them to the right edge. */
-.page-header:has(> form.page-header-action-form) {
-  display: flex !important;
-  justify-content: flex-end !important;
-  align-items: center !important;
-  flex-wrap: wrap !important;
-  gap: 0.5rem !important;
-  margin: 1rem 0 1.5rem !important;
-}
-.page-header > nav:has(form.page-header-action-form) {
-  justify-content: flex-end !important;
-}
-/* Belt-and-braces: any direct child of .page-header that wraps the
-   action forms (ul, div) — push it to flex-end and full width. */
-.page-header > ul:has(form.page-header-action-form),
-.page-header > div:has(form.page-header-action-form) {
-  display: flex !important;
-  justify-content: flex-end !important;
-  align-items: center !important;
-  flex-wrap: wrap !important;
-  gap: 0.5rem !important;
-  width: 100% !important;
-  margin: 0 !important;
   padding: 0 !important;
   list-style: none !important;
+}
+.page-header > nav > ul > li {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
 }
 .page-header button.page-button,
 .page-header .page-button-group button,
@@ -859,6 +837,17 @@ button.button:hover {
   color: var(--fg-secondary) !important;
 }
 
+/* Starred state: the toggle's data-value flips to "unstar" when the entry
+   is currently starred (click to un-star). Colour the SVG with accent so
+   the active state actually reads. */
+.item-meta-icons button[data-toggle-starred="unstar"] .icon,
+.item-meta-icons a[data-toggle-starred="unstar"] .icon,
+.entry-actions button[data-toggle-starred="unstar"] .icon,
+.entry-actions a[data-toggle-starred="unstar"] .icon {
+  color: var(--accent) !important;
+  fill: var(--accent) !important;
+}
+
 /* === ARTICLE CONTENT === */
 .entry-content {
   font-family: var(--font-body) !important;
@@ -1156,6 +1145,12 @@ fieldset textarea {
   margin-top: 0.25rem !important;
   max-width: 28rem;
 }
+/* Bring native checkbox/radio into the warm palette — the default Mac
+   system blue is a hue + chroma jolt against the rest of the theme. */
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--accent);
+}
 fieldset button[type="submit"] {
   margin-top: 1rem;
 }
@@ -1196,18 +1191,20 @@ table:not(.entry-content table) td {
 }
 
 /* === BACK TO TOP === */
+/* Match Previous/Next register: same body font, same size, same case.
+   The uppercase + mono treatment reads as a category eyebrow, not a link. */
 .elevator {
-  font-family: var(--font-mono) !important;
-  font-size: 0.65rem !important;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
-  color: var(--fg-tertiary) !important;
-  opacity: 0.6;
-  transition: opacity 0.15s ease;
+  font-family: var(--font-body) !important;
+  font-size: 0.875rem !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+  color: var(--fg-secondary) !important;
+  opacity: 0.7;
+  transition: opacity 0.15s ease, color 0.15s ease;
 }
 .elevator:hover {
   opacity: 1;
-  color: var(--fg-secondary) !important;
+  color: var(--accent) !important;
 }
 
 /* === MOBILE === */
@@ -1223,6 +1220,7 @@ table:not(.entry-content table) td {
   h1.entry-title {
     font-size: 1.5rem !important;
     margin: 1.25rem 0 1.25rem !important;
+    letter-spacing: -0.012em !important;
   }
   .entry-content {
     padding: 0 !important;

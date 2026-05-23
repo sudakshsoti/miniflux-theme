@@ -1,0 +1,2800 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - navigation [ref=e4]:
+      - list [ref=e5]:
+        - 'listitem "Keyboard Shortcut: g u" [ref=e6] [cursor=pointer]':
+          - link "Unread, 28 unread entries" [ref=e7]:
+            - /url: /unread
+            - img [ref=e8]
+            - text: Unread
+            - generic [ref=e10]: (28)
+        - 'listitem "Keyboard Shortcut: g b" [ref=e11] [cursor=pointer]':
+          - link "Starred" [ref=e12]:
+            - /url: /starred
+            - img [ref=e13]
+            - text: Starred
+        - 'listitem "Keyboard Shortcut: g h" [ref=e15] [cursor=pointer]':
+          - link "History" [ref=e16]:
+            - /url: /history
+            - img [ref=e17]
+            - text: History
+        - 'listitem "Keyboard Shortcut: g f" [ref=e19] [cursor=pointer]':
+          - link "Feeds" [ref=e20]:
+            - /url: /feeds
+            - img [ref=e21]
+            - text: Feeds
+        - 'listitem "Keyboard Shortcut: g c" [ref=e23] [cursor=pointer]':
+          - link "Categories" [ref=e24]:
+            - /url: /categories
+            - img [ref=e25]
+            - text: Categories
+        - 'listitem "Keyboard Shortcut: /" [ref=e27] [cursor=pointer]':
+          - link "Search" [ref=e28]:
+            - /url: /search
+            - img [ref=e29]
+            - text: Search
+        - 'listitem "Keyboard Shortcut: g s" [ref=e31] [cursor=pointer]':
+          - link "Settings" [ref=e32]:
+            - /url: /settings
+            - img [ref=e33]
+            - text: Settings
+        - listitem [ref=e35] [cursor=pointer]:
+          - link "Logout" [ref=e36]:
+            - /url: /logout
+            - img [ref=e37]
+            - text: Logout
+  - region "History (13053) 13053 read entries" [ref=e39]:
+    - generic [ref=e40]: 13053 read entries
+    - navigation "History Menu" [ref=e41]:
+      - list [ref=e42]:
+        - listitem [ref=e43]:
+          - button "Flush history" [ref=e44] [cursor=pointer]:
+            - img [ref=e45]
+            - text: Flush history
+        - listitem [ref=e47]:
+          - link "Shared entries" [ref=e48] [cursor=pointer]:
+            - /url: /shares
+            - img [ref=e49]
+            - text: Shared entries
+  - main [ref=e51]:
+    - text: « ‹ › »
+    - generic [ref=e52]:
+      - article "Lisa’s copy (and cut, and paste)" [ref=e53]:
+        - generic [ref=e54]:
+          - heading "Lisa’s copy (and cut, and paste)" [level=2] [ref=e55]:
+            - link "Lisa’s copy (and cut, and paste)" [ref=e56] [cursor=pointer]:
+              - /url: /history/entry/13359
+          - link "Design & Inspiration" [ref=e58] [cursor=pointer]:
+            - /url: /category/3/entries
+        - generic [ref=e59]:
+          - list [ref=e60]:
+            - listitem [ref=e61]:
+              - link "Unsung" [ref=e62] [cursor=pointer]:
+                - /url: /feed/90/entries
+              - text: "|"
+            - listitem [ref=e63]:
+              - time [ref=e64]: 23 hours ago
+          - list [ref=e65]:
+            - listitem [ref=e66]:
+              - button "Change entry status" [ref=e67] [cursor=pointer]:
+                - img [ref=e68]
+            - listitem [ref=e70]:
+              - button [ref=e71] [cursor=pointer]:
+                - img [ref=e72]
+            - listitem [ref=e74]:
+              - link [ref=e75] [cursor=pointer]:
+                - /url: https://unsung.aresluna.org/lisas-copy-and-cut-and-paste
+                - img [ref=e76]
+      - article "How Raghu Rai Captured an India in Transition" [ref=e78]:
+        - generic [ref=e79]:
+          - heading "How Raghu Rai Captured an India in Transition" [level=2] [ref=e80]:
+            - link "How Raghu Rai Captured an India in Transition" [ref=e81] [cursor=pointer]:
+              - /url: /history/entry/13353
+          - link "Art & Culture" [ref=e83] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e84]:
+          - list [ref=e85]:
+            - listitem [ref=e86]:
+              - link "The New Yorker" [ref=e87] [cursor=pointer]:
+                - /url: /feed/19/entries
+              - text: "|"
+            - listitem [ref=e88]:
+              - time [ref=e89]: 7 hours ago
+          - list [ref=e90]:
+            - listitem [ref=e91]:
+              - button "Change entry status" [ref=e92] [cursor=pointer]:
+                - img [ref=e93]
+            - listitem [ref=e95]:
+              - button [ref=e96] [cursor=pointer]:
+                - img [ref=e97]
+            - listitem [ref=e99]:
+              - link [ref=e100] [cursor=pointer]:
+                - /url: https://www.newyorker.com/culture/photo-booth/how-raghu-rai-captured-an-india-in-transition
+                - img [ref=e101]
+      - 'article "Communism, Sex & Cruelty to Animals: 40 Years of Hail The New Puritan" [ref=e103]':
+        - generic [ref=e104]:
+          - 'heading "Communism, Sex & Cruelty to Animals: 40 Years of Hail The New Puritan" [level=2] [ref=e105]':
+            - 'link "Communism, Sex & Cruelty to Animals: 40 Years of Hail The New Puritan" [ref=e106] [cursor=pointer]':
+              - /url: /history/entry/13335
+          - link "Music" [ref=e108] [cursor=pointer]:
+            - /url: /category/7/entries
+        - generic [ref=e109]:
+          - list [ref=e110]:
+            - listitem [ref=e111]:
+              - link "The Quietus" [ref=e112] [cursor=pointer]:
+                - /url: /feed/35/entries
+              - text: "|"
+            - listitem [ref=e113]:
+              - time [ref=e114]: 12 hours ago
+          - list [ref=e115]:
+            - listitem [ref=e116]:
+              - button "Change entry status" [ref=e117] [cursor=pointer]:
+                - img [ref=e118]
+            - listitem [ref=e120]:
+              - button [ref=e121] [cursor=pointer]:
+                - img [ref=e122]
+            - listitem [ref=e124]:
+              - link [ref=e125] [cursor=pointer]:
+                - /url: https://thequietus.com/culture/television/communism-sex-cruelty-to-animals-40-years-of-hail-the-new-puritan/
+                - img [ref=e126]
+      - article "Is Washington Up to the Challenge of A.I.?" [ref=e128]:
+        - generic [ref=e129]:
+          - heading "Is Washington Up to the Challenge of A.I.?" [level=2] [ref=e130]:
+            - link "Is Washington Up to the Challenge of A.I.?" [ref=e131] [cursor=pointer]:
+              - /url: /history/entry/13336
+          - link "Art & Culture" [ref=e133] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e134]:
+          - list [ref=e135]:
+            - listitem [ref=e136]:
+              - link "The New Yorker" [ref=e137] [cursor=pointer]:
+                - /url: /feed/19/entries
+              - text: "|"
+            - listitem [ref=e138]:
+              - time [ref=e139]: 13 hours ago
+          - list [ref=e140]:
+            - listitem [ref=e141]:
+              - button "Change entry status" [ref=e142] [cursor=pointer]:
+                - img [ref=e143]
+            - listitem [ref=e145]:
+              - button [ref=e146] [cursor=pointer]:
+                - img [ref=e147]
+            - listitem [ref=e149]:
+              - link [ref=e150] [cursor=pointer]:
+                - /url: https://www.newyorker.com/podcast/political-scene/is-washington-up-to-the-challenge-of-ai
+                - img [ref=e151]
+      - article "Fresha, a London-based beauty and wellness booking marketplace, raised $80M from KKR's growth equity arm at a $1B+ valuation, bringing its total raised to $285M (Dominic-Madori Davis/TechCrunch)" [ref=e153]:
+        - generic [ref=e154]:
+          - heading "Fresha, a London-based beauty and wellness booking marketplace, raised $80M from KKR's growth equity arm at a $1B+ valuation, bringing its total raised to $285M (Dominic-Madori Davis/TechCrunch)" [level=2] [ref=e155]:
+            - link "Fresha, a London-based beauty and wellness booking marketplace, raised $80M from KKR's growth equity arm at a $1B+ valuation, bringing its total raised to $285M (Dominic-Madori Davis/TechCrunch)" [ref=e156] [cursor=pointer]:
+              - /url: /history/entry/13324
+          - link "Tech News" [ref=e158] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e159]:
+          - list [ref=e160]:
+            - listitem [ref=e161]:
+              - link "Techmeme" [ref=e162] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e163]:
+              - time [ref=e164]: 15 hours ago
+          - list [ref=e165]:
+            - listitem [ref=e166]:
+              - button "Change entry status" [ref=e167] [cursor=pointer]:
+                - img [ref=e168]
+            - listitem [ref=e170]:
+              - button [ref=e171] [cursor=pointer]:
+                - img [ref=e172]
+            - listitem [ref=e174]:
+              - link [ref=e175] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p35#a260522p35
+                - img [ref=e176]
+      - article "The FDA Takes Its Turn Burying Studies Showing The Safety Of COVID, Shingles Vaccines" [ref=e178]:
+        - generic [ref=e179]:
+          - heading "The FDA Takes Its Turn Burying Studies Showing The Safety Of COVID, Shingles Vaccines" [level=2] [ref=e180]:
+            - link "The FDA Takes Its Turn Burying Studies Showing The Safety Of COVID, Shingles Vaccines" [ref=e181] [cursor=pointer]:
+              - /url: /history/entry/13323
+          - link "Tech News" [ref=e183] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e184]:
+          - list [ref=e185]:
+            - listitem [ref=e186]:
+              - link "Techdirt." [ref=e187] [cursor=pointer]:
+                - /url: /feed/43/entries
+              - text: "|"
+            - listitem [ref=e188]:
+              - time [ref=e189]: 15 hours ago
+          - list [ref=e190]:
+            - listitem [ref=e191]:
+              - button "Change entry status" [ref=e192] [cursor=pointer]:
+                - img [ref=e193]
+            - listitem [ref=e195]:
+              - button [ref=e196] [cursor=pointer]:
+                - img [ref=e197]
+            - listitem [ref=e199]:
+              - link [ref=e200] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/22/the-fda-takes-its-turn-burying-studies-showing-the-safety-of-covid-shingles-vaccines/
+                - img [ref=e201]
+            - listitem [ref=e203]:
+              - link "View Comments" [ref=e204] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/22/the-fda-takes-its-turn-burying-studies-showing-the-safety-of-covid-shingles-vaccines/#respond
+                - img [ref=e205]
+      - 'article "Filing: Zoom''s stake in Anthropic is worth ~$1.27B based on a February round which valued Anthropic at $380B; Zoom invested an additional $46M in recent months (Brody Ford/Bloomberg)" [ref=e207]':
+        - generic [ref=e208]:
+          - 'heading "Filing: Zoom''s stake in Anthropic is worth ~$1.27B based on a February round which valued Anthropic at $380B; Zoom invested an additional $46M in recent months (Brody Ford/Bloomberg)" [level=2] [ref=e209]':
+            - 'link "Filing: Zoom''s stake in Anthropic is worth ~$1.27B based on a February round which valued Anthropic at $380B; Zoom invested an additional $46M in recent months (Brody Ford/Bloomberg)" [ref=e210] [cursor=pointer]':
+              - /url: /history/entry/13322
+          - link "Tech News" [ref=e212] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e213]:
+          - list [ref=e214]:
+            - listitem [ref=e215]:
+              - link "Techmeme" [ref=e216] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e217]:
+              - time [ref=e218]: 16 hours ago
+          - list [ref=e219]:
+            - listitem [ref=e220]:
+              - button "Change entry status" [ref=e221] [cursor=pointer]:
+                - img [ref=e222]
+            - listitem [ref=e224]:
+              - button [ref=e225] [cursor=pointer]:
+                - img [ref=e226]
+            - listitem [ref=e228]:
+              - link [ref=e229] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p34#a260522p34
+                - img [ref=e230]
+      - 'article "FPE #2: Economics can explain if AI can snatch your job" [ref=e232]':
+        - generic [ref=e233]:
+          - 'heading "FPE #2: Economics can explain if AI can snatch your job" [level=2] [ref=e234]':
+            - 'link "FPE #2: Economics can explain if AI can snatch your job" [ref=e235] [cursor=pointer]':
+              - /url: /history/entry/13321
+          - link "India" [ref=e237] [cursor=pointer]:
+            - /url: /category/8/entries
+        - generic [ref=e238]:
+          - list [ref=e239]:
+            - listitem [ref=e240]:
+              - link "Finshots" [ref=e241] [cursor=pointer]:
+                - /url: /feed/38/entries
+              - text: "|"
+            - listitem [ref=e242]:
+              - time [ref=e243]: 16 hours ago
+          - list [ref=e244]:
+            - listitem [ref=e245]:
+              - button "Change entry status" [ref=e246] [cursor=pointer]:
+                - img [ref=e247]
+            - listitem [ref=e249]:
+              - button [ref=e250] [cursor=pointer]:
+                - img [ref=e251]
+            - listitem [ref=e253]:
+              - link [ref=e254] [cursor=pointer]:
+                - /url: https://finshots.in/archive/fpe-2-luddite-fallacy-can-explain-if-ai-can-snatch-your-job/
+                - img [ref=e255]
+      - article "The US NTSB suspends access to its database of civil transportation accidents after people re-created voices of pilots killed in a 2025 UPS plane crash using AI (Jeremy Hsu/Ars Technica)" [ref=e257]:
+        - generic [ref=e258]:
+          - heading "The US NTSB suspends access to its database of civil transportation accidents after people re-created voices of pilots killed in a 2025 UPS plane crash using AI (Jeremy Hsu/Ars Technica)" [level=2] [ref=e259]:
+            - link "The US NTSB suspends access to its database of civil transportation accidents after people re-created voices of pilots killed in a 2025 UPS plane crash using AI (Jeremy Hsu/Ars Technica)" [ref=e260] [cursor=pointer]:
+              - /url: /history/entry/13320
+          - link "Tech News" [ref=e262] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e263]:
+          - list [ref=e264]:
+            - listitem [ref=e265]:
+              - link "Techmeme" [ref=e266] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e267]:
+              - time [ref=e268]: 17 hours ago
+          - list [ref=e269]:
+            - listitem [ref=e270]:
+              - button "Change entry status" [ref=e271] [cursor=pointer]:
+                - img [ref=e272]
+            - listitem [ref=e274]:
+              - button [ref=e275] [cursor=pointer]:
+                - img [ref=e276]
+            - listitem [ref=e278]:
+              - link [ref=e279] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p33#a260522p33
+                - img [ref=e280]
+      - article "Anthropic says Claude Mythos Preview has been used to find more than 10,000 high- or critical-severity vulnerabilities since the launch of Project Glasswing (Anthropic)" [ref=e282]:
+        - generic [ref=e283]:
+          - heading "Anthropic says Claude Mythos Preview has been used to find more than 10,000 high- or critical-severity vulnerabilities since the launch of Project Glasswing (Anthropic)" [level=2] [ref=e284]:
+            - link "Anthropic says Claude Mythos Preview has been used to find more than 10,000 high- or critical-severity vulnerabilities since the launch of Project Glasswing (Anthropic)" [ref=e285] [cursor=pointer]:
+              - /url: /history/entry/13319
+          - link "Tech News" [ref=e287] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e288]:
+          - list [ref=e289]:
+            - listitem [ref=e290]:
+              - link "Techmeme" [ref=e291] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e292]:
+              - time [ref=e293]: 17 hours ago
+          - list [ref=e294]:
+            - listitem [ref=e295]:
+              - button "Change entry status" [ref=e296] [cursor=pointer]:
+                - img [ref=e297]
+            - listitem [ref=e299]:
+              - button [ref=e300] [cursor=pointer]:
+                - img [ref=e301]
+            - listitem [ref=e303]:
+              - link [ref=e304] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p32#a260522p32
+                - img [ref=e305]
+      - article "The Trump administration plans to require most green card applicants to return to their home countries to apply, which could adversely impact tech workers (Peter Wells/Financial Times)" [ref=e307]:
+        - generic [ref=e308]:
+          - heading "The Trump administration plans to require most green card applicants to return to their home countries to apply, which could adversely impact tech workers (Peter Wells/Financial Times)" [level=2] [ref=e309]:
+            - link "The Trump administration plans to require most green card applicants to return to their home countries to apply, which could adversely impact tech workers (Peter Wells/Financial Times)" [ref=e310] [cursor=pointer]:
+              - /url: /history/entry/13318
+          - link "Tech News" [ref=e312] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e313]:
+          - list [ref=e314]:
+            - listitem [ref=e315]:
+              - link "Techmeme" [ref=e316] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e317]:
+              - time [ref=e318]: 18 hours ago
+          - list [ref=e319]:
+            - listitem [ref=e320]:
+              - button "Change entry status" [ref=e321] [cursor=pointer]:
+                - img [ref=e322]
+            - listitem [ref=e324]:
+              - button [ref=e325] [cursor=pointer]:
+                - img [ref=e326]
+            - listitem [ref=e328]:
+              - link [ref=e329] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p31#a260522p31
+                - img [ref=e330]
+      - article "Google files its appeal of the US federal ruling deeming it an illegal search monopolist, arguing it \"prevailed in the marketplace fair and square\" (Lauren Feiner/The Verge)" [ref=e332]:
+        - generic [ref=e333]:
+          - heading "Google files its appeal of the US federal ruling deeming it an illegal search monopolist, arguing it \"prevailed in the marketplace fair and square\" (Lauren Feiner/The Verge)" [level=2] [ref=e334]:
+            - link "Google files its appeal of the US federal ruling deeming it an illegal search monopolist, arguing it \"prevailed in the marketplace fair and square\" (Lauren Feiner/The Verge)" [ref=e335] [cursor=pointer]:
+              - /url: /history/entry/13317
+          - link "Tech News" [ref=e337] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e338]:
+          - list [ref=e339]:
+            - listitem [ref=e340]:
+              - link "Techmeme" [ref=e341] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e342]:
+              - time [ref=e343]: 18 hours ago
+          - list [ref=e344]:
+            - listitem [ref=e345]:
+              - button "Change entry status" [ref=e346] [cursor=pointer]:
+                - img [ref=e347]
+            - listitem [ref=e349]:
+              - button [ref=e350] [cursor=pointer]:
+                - img [ref=e351]
+            - listitem [ref=e353]:
+              - link [ref=e354] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p30#a260522p30
+                - img [ref=e355]
+      - article "U.S. to Block Entry to More Noncitizens Who May Have Been Exposed to Ebola" [ref=e357]:
+        - generic [ref=e358]:
+          - heading "U.S. to Block Entry to More Noncitizens Who May Have Been Exposed to Ebola" [level=2] [ref=e359]:
+            - link "U.S. to Block Entry to More Noncitizens Who May Have Been Exposed to Ebola" [ref=e360] [cursor=pointer]:
+              - /url: /history/entry/13313
+          - link "Healthcare" [ref=e362] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e363]:
+          - list [ref=e364]:
+            - listitem [ref=e365]:
+              - link "NYT Health" [ref=e366] [cursor=pointer]:
+                - /url: /feed/53/entries
+              - text: "|"
+            - listitem [ref=e367]:
+              - time [ref=e368]: 18 hours ago
+          - list [ref=e369]:
+            - listitem [ref=e370]:
+              - button "Change entry status" [ref=e371] [cursor=pointer]:
+                - img [ref=e372]
+            - listitem [ref=e374]:
+              - button [ref=e375] [cursor=pointer]:
+                - img [ref=e376]
+            - listitem [ref=e378]:
+              - link [ref=e379] [cursor=pointer]:
+                - /url: https://www.nytimes.com/2026/05/22/us/politics/trump-cdc-noncitizens-ebola.html
+                - img [ref=e380]
+      - article "China's Wingtech files a lawsuit against Nexperia, saying its control over the Dutch chipmaker remained restricted, and seeks ~$1.2B for economic losses (Reuters)" [ref=e382]:
+        - generic [ref=e383]:
+          - heading "China's Wingtech files a lawsuit against Nexperia, saying its control over the Dutch chipmaker remained restricted, and seeks ~$1.2B for economic losses (Reuters)" [level=2] [ref=e384]:
+            - link "China's Wingtech files a lawsuit against Nexperia, saying its control over the Dutch chipmaker remained restricted, and seeks ~$1.2B for economic losses (Reuters)" [ref=e385] [cursor=pointer]:
+              - /url: /history/entry/13316
+          - link "Tech News" [ref=e387] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e388]:
+          - list [ref=e389]:
+            - listitem [ref=e390]:
+              - link "Techmeme" [ref=e391] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e392]:
+              - time [ref=e393]: 18 hours ago
+          - list [ref=e394]:
+            - listitem [ref=e395]:
+              - button "Change entry status" [ref=e396] [cursor=pointer]:
+                - img [ref=e397]
+            - listitem [ref=e399]:
+              - button [ref=e400] [cursor=pointer]:
+                - img [ref=e401]
+            - listitem [ref=e403]:
+              - link [ref=e404] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p29#a260522p29
+                - img [ref=e405]
+      - article "Ken Paxton Wanted To Crack Down On Forum Shopping. Now Lawyers Say He’s Improperly Seeking Out Favorable Courts." [ref=e407]:
+        - generic [ref=e408]:
+          - heading "Ken Paxton Wanted To Crack Down On Forum Shopping. Now Lawyers Say He’s Improperly Seeking Out Favorable Courts." [level=2] [ref=e409]:
+            - link "Ken Paxton Wanted To Crack Down On Forum Shopping. Now Lawyers Say He’s Improperly Seeking Out Favorable Courts." [ref=e410] [cursor=pointer]:
+              - /url: /history/entry/13312
+          - link "Tech News" [ref=e412] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e413]:
+          - list [ref=e414]:
+            - listitem [ref=e415]:
+              - link "Techdirt." [ref=e416] [cursor=pointer]:
+                - /url: /feed/43/entries
+              - text: "|"
+            - listitem [ref=e417]:
+              - time [ref=e418]: 18 hours ago
+          - list [ref=e419]:
+            - listitem [ref=e420]:
+              - button "Change entry status" [ref=e421] [cursor=pointer]:
+                - img [ref=e422]
+            - listitem [ref=e424]:
+              - button [ref=e425] [cursor=pointer]:
+                - img [ref=e426]
+            - listitem [ref=e428]:
+              - link [ref=e429] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/22/ken-paxton-wanted-to-crack-down-on-forum-shopping-now-lawyers-say-hes-improperly-seeking-out-favorable-courts/
+                - img [ref=e430]
+            - listitem [ref=e432]:
+              - link "View Comments" [ref=e433] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/22/ken-paxton-wanted-to-crack-down-on-forum-shopping-now-lawyers-say-hes-improperly-seeking-out-favorable-courts/#respond
+                - img [ref=e434]
+      - article "Four Russian satellites are now within striking distance of an ICEYE radarsat" [ref=e436]:
+        - generic [ref=e437]:
+          - heading "Four Russian satellites are now within striking distance of an ICEYE radarsat" [level=2] [ref=e438]:
+            - link "Four Russian satellites are now within striking distance of an ICEYE radarsat" [ref=e439] [cursor=pointer]:
+              - /url: /history/entry/13315
+          - link "Tech News" [ref=e441] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e442]:
+          - list [ref=e443]:
+            - listitem [ref=e444]:
+              - link "Ars Technica" [ref=e445] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e446]:
+              - time [ref=e447]: 19 hours ago
+          - list [ref=e448]:
+            - listitem [ref=e449]:
+              - button "Change entry status" [ref=e450] [cursor=pointer]:
+                - img [ref=e451]
+            - listitem [ref=e453]:
+              - button [ref=e454] [cursor=pointer]:
+                - img [ref=e455]
+            - listitem [ref=e457]:
+              - link [ref=e458] [cursor=pointer]:
+                - /url: https://arstechnica.com/space/2026/05/a-satellite-company-supporting-ukraine-appears-to-be-in-russias-crosshairs/
+                - img [ref=e459]
+      - article "The US Ambassador to Canada accuses Canada of imposing trade barriers by requiring that US streamers contribute 15% of Canadian revenue to local programming (Paul Vieira/Wall Street Journal)" [ref=e461]:
+        - generic [ref=e462]:
+          - heading "The US Ambassador to Canada accuses Canada of imposing trade barriers by requiring that US streamers contribute 15% of Canadian revenue to local programming (Paul Vieira/Wall Street Journal)" [level=2] [ref=e463]:
+            - link "The US Ambassador to Canada accuses Canada of imposing trade barriers by requiring that US streamers contribute 15% of Canadian revenue to local programming (Paul Vieira/Wall Street Journal)" [ref=e464] [cursor=pointer]:
+              - /url: /history/entry/13310
+          - link "Tech News" [ref=e466] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e467]:
+          - list [ref=e468]:
+            - listitem [ref=e469]:
+              - link "Techmeme" [ref=e470] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e471]:
+              - time [ref=e472]: 19 hours ago
+          - list [ref=e473]:
+            - listitem [ref=e474]:
+              - button "Change entry status" [ref=e475] [cursor=pointer]:
+                - img [ref=e476]
+            - listitem [ref=e478]:
+              - button [ref=e479] [cursor=pointer]:
+                - img [ref=e480]
+            - listitem [ref=e482]:
+              - link [ref=e483] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p28#a260522p28
+                - img [ref=e484]
+      - article "A Funeral for Stephen Colbert’s “Late Show”" [ref=e486]:
+        - generic [ref=e487]:
+          - heading "A Funeral for Stephen Colbert’s “Late Show”" [level=2] [ref=e488]:
+            - link "A Funeral for Stephen Colbert’s “Late Show”" [ref=e489] [cursor=pointer]:
+              - /url: /history/entry/13304
+          - link "Art & Culture" [ref=e491] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e492]:
+          - list [ref=e493]:
+            - listitem [ref=e494]:
+              - link "The New Yorker" [ref=e495] [cursor=pointer]:
+                - /url: /feed/19/entries
+              - text: "|"
+            - listitem [ref=e496]:
+              - time [ref=e497]: 19 hours ago
+          - list [ref=e498]:
+            - listitem [ref=e499]:
+              - button "Change entry status" [ref=e500] [cursor=pointer]:
+                - img [ref=e501]
+            - listitem [ref=e503]:
+              - button [ref=e504] [cursor=pointer]:
+                - img [ref=e505]
+            - listitem [ref=e507]:
+              - link [ref=e508] [cursor=pointer]:
+                - /url: https://www.newyorker.com/newsletter/the-daily/a-funeral-for-stephen-colberts-late-show
+                - img [ref=e509]
+      - 'article "Collections: Raising Carthaginian Armies, Part V: How a Carthaginian Army Fights" [ref=e511]':
+        - generic [ref=e512]:
+          - 'heading "Collections: Raising Carthaginian Armies, Part V: How a Carthaginian Army Fights" [level=2] [ref=e513]':
+            - 'link "Collections: Raising Carthaginian Armies, Part V: How a Carthaginian Army Fights" [ref=e514] [cursor=pointer]':
+              - /url: /history/entry/13302
+          - link "Blogroll" [ref=e516] [cursor=pointer]:
+            - /url: /category/12/entries
+        - generic [ref=e517]:
+          - list [ref=e518]:
+            - listitem [ref=e519]:
+              - link "A Collection of Unmitigated Pedantr…" [ref=e520] [cursor=pointer]:
+                - /url: /feed/66/entries
+              - text: "|"
+            - listitem [ref=e521]:
+              - time [ref=e522]: 19 hours ago
+          - list [ref=e523]:
+            - listitem [ref=e524]:
+              - button "Change entry status" [ref=e525] [cursor=pointer]:
+                - img [ref=e526]
+            - listitem [ref=e528]:
+              - button [ref=e529] [cursor=pointer]:
+                - img [ref=e530]
+            - listitem [ref=e532]:
+              - link [ref=e533] [cursor=pointer]:
+                - /url: https://acoup.blog/2026/05/22/collections-raising-carthaginian-armies-part-v-how-a-carthaginian-army-fights/
+                - img [ref=e534]
+            - listitem [ref=e536]:
+              - link "View Comments" [ref=e537] [cursor=pointer]:
+                - /url: https://acoup.blog/2026/05/22/collections-raising-carthaginian-armies-part-v-how-a-carthaginian-army-fights/#respond
+                - img [ref=e538]
+      - article "President Emmanuel Macron says France will invest an additional €1B for quantum computing research and a further €550M in state funding for semiconductors (France 24)" [ref=e540]:
+        - generic [ref=e541]:
+          - heading "President Emmanuel Macron says France will invest an additional €1B for quantum computing research and a further €550M in state funding for semiconductors (France 24)" [level=2] [ref=e542]:
+            - link "President Emmanuel Macron says France will invest an additional €1B for quantum computing research and a further €550M in state funding for semiconductors (France 24)" [ref=e543] [cursor=pointer]:
+              - /url: /history/entry/13309
+          - link "Tech News" [ref=e545] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e546]:
+          - list [ref=e547]:
+            - listitem [ref=e548]:
+              - link "Techmeme" [ref=e549] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e550]:
+              - time [ref=e551]: 19 hours ago
+          - list [ref=e552]:
+            - listitem [ref=e553]:
+              - button "Change entry status" [ref=e554] [cursor=pointer]:
+                - img [ref=e555]
+            - listitem [ref=e557]:
+              - button [ref=e558] [cursor=pointer]:
+                - img [ref=e559]
+            - listitem [ref=e561]:
+              - link [ref=e562] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p27#a260522p27
+                - img [ref=e563]
+      - article "Ebola outbreak now third largest recorded and \"spreading rapidly\"" [ref=e565]:
+        - generic [ref=e566]:
+          - heading "Ebola outbreak now third largest recorded and \"spreading rapidly\"" [level=2] [ref=e567]:
+            - link "Ebola outbreak now third largest recorded and \"spreading rapidly\"" [ref=e568] [cursor=pointer]:
+              - /url: /history/entry/13314
+          - link "Tech News" [ref=e570] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e571]:
+          - list [ref=e572]:
+            - listitem [ref=e573]:
+              - link "Ars Technica" [ref=e574] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e575]:
+              - time [ref=e576]: 19 hours ago
+          - list [ref=e577]:
+            - listitem [ref=e578]:
+              - button "Change entry status" [ref=e579] [cursor=pointer]:
+                - img [ref=e580]
+            - listitem [ref=e582]:
+              - button [ref=e583] [cursor=pointer]:
+                - img [ref=e584]
+            - listitem [ref=e586]:
+              - link [ref=e587] [cursor=pointer]:
+                - /url: https://arstechnica.com/health/2026/05/ebola-outbreak-now-third-largest-recorded-and-spreading-rapidly/
+                - img [ref=e588]
+            - listitem [ref=e590]:
+              - link "View Comments" [ref=e591] [cursor=pointer]:
+                - /url: https://arstechnica.com/health/2026/05/ebola-outbreak-now-third-largest-recorded-and-spreading-rapidly/#comments
+                - img [ref=e592]
+      - article "Hospitals Take CVS to Court Over Alleged $250M 340B Scheme" [ref=e594]:
+        - generic [ref=e595]:
+          - heading "Hospitals Take CVS to Court Over Alleged $250M 340B Scheme" [level=2] [ref=e596]:
+            - link "Hospitals Take CVS to Court Over Alleged $250M 340B Scheme" [ref=e597] [cursor=pointer]:
+              - /url: /history/entry/13305
+          - link "Healthcare" [ref=e599] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e600]:
+          - list [ref=e601]:
+            - listitem [ref=e602]:
+              - link "MedCity News" [ref=e603] [cursor=pointer]:
+                - /url: /feed/48/entries
+              - text: "|"
+            - listitem [ref=e604]:
+              - time [ref=e605]: 19 hours ago
+          - list [ref=e606]:
+            - listitem [ref=e607]:
+              - button "Change entry status" [ref=e608] [cursor=pointer]:
+                - img [ref=e609]
+            - listitem [ref=e611]:
+              - button [ref=e612] [cursor=pointer]:
+                - img [ref=e613]
+            - listitem [ref=e615]:
+              - link [ref=e616] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/hospitals-cvs-340b/
+                - img [ref=e617]
+            - listitem [ref=e619]:
+              - link "View Comments" [ref=e620] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/hospitals-cvs-340b/#respond
+                - img [ref=e621]
+      - article "Inside the Shaolin Monastery that Helped Build Victor Wembanyama" [ref=e623]:
+        - generic [ref=e624]:
+          - heading "Inside the Shaolin Monastery that Helped Build Victor Wembanyama" [level=2] [ref=e625]:
+            - link "Inside the Shaolin Monastery that Helped Build Victor Wembanyama" [ref=e626] [cursor=pointer]:
+              - /url: /history/entry/13311
+          - link "Art & Culture" [ref=e628] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e629]:
+          - list [ref=e630]:
+            - listitem [ref=e631]:
+              - link "Longreads.com" [ref=e632] [cursor=pointer]:
+                - /url: /feed/17/entries
+              - text: "|"
+            - listitem [ref=e633]:
+              - time [ref=e634]: 19 hours ago
+          - list [ref=e635]:
+            - listitem [ref=e636]:
+              - button "Change entry status" [ref=e637] [cursor=pointer]:
+                - img [ref=e638]
+            - listitem [ref=e640]:
+              - button [ref=e641] [cursor=pointer]:
+                - img [ref=e642]
+            - listitem [ref=e644]:
+              - link [ref=e645] [cursor=pointer]:
+                - /url: https://longreads.com/2026/05/22/victor-wembanyama-shaolin-monks/
+                - img [ref=e646]
+      - 'article "Sources: WH approved a $9B request to acquire advanced AI chips for spy agencies; Anthropic is finalizing a classified contract for NSA to keep using its tools (New York Times)" [ref=e648]':
+        - generic [ref=e649]:
+          - 'heading "Sources: WH approved a $9B request to acquire advanced AI chips for spy agencies; Anthropic is finalizing a classified contract for NSA to keep using its tools (New York Times)" [level=2] [ref=e650]':
+            - 'link "Sources: WH approved a $9B request to acquire advanced AI chips for spy agencies; Anthropic is finalizing a classified contract for NSA to keep using its tools (New York Times)" [ref=e651] [cursor=pointer]':
+              - /url: /history/entry/13308
+          - link "Tech News" [ref=e653] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e654]:
+          - list [ref=e655]:
+            - listitem [ref=e656]:
+              - link "Techmeme" [ref=e657] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e658]:
+              - time [ref=e659]: 19 hours ago
+          - list [ref=e660]:
+            - listitem [ref=e661]:
+              - button "Change entry status" [ref=e662] [cursor=pointer]:
+                - img [ref=e663]
+            - listitem [ref=e665]:
+              - button [ref=e666] [cursor=pointer]:
+                - img [ref=e667]
+            - listitem [ref=e669]:
+              - link [ref=e670] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p26#a260522p26
+                - img [ref=e671]
+      - article "First-generation Chromecast users stressed by devices suddenly failing" [ref=e673]:
+        - generic [ref=e674]:
+          - heading "First-generation Chromecast users stressed by devices suddenly failing" [level=2] [ref=e675]:
+            - link "First-generation Chromecast users stressed by devices suddenly failing" [ref=e676] [cursor=pointer]:
+              - /url: /history/entry/13307
+          - link "Tech News" [ref=e678] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e679]:
+          - list [ref=e680]:
+            - listitem [ref=e681]:
+              - link "Ars Technica" [ref=e682] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e683]:
+              - time [ref=e684]: 20 hours ago
+          - list [ref=e685]:
+            - listitem [ref=e686]:
+              - button "Change entry status" [ref=e687] [cursor=pointer]:
+                - img [ref=e688]
+            - listitem [ref=e690]:
+              - button [ref=e691] [cursor=pointer]:
+                - img [ref=e692]
+            - listitem [ref=e694]:
+              - link [ref=e695] [cursor=pointer]:
+                - /url: https://arstechnica.com/gadgets/2026/05/original-chromecast-lives-devices-back-on-after-mysteriously-breaking-this-week/
+                - img [ref=e696]
+            - listitem [ref=e698]:
+              - link "View Comments" [ref=e699] [cursor=pointer]:
+                - /url: https://arstechnica.com/gadgets/2026/05/original-chromecast-lives-devices-back-on-after-mysteriously-breaking-this-week/#comments
+                - img [ref=e700]
+      - article "Trump FCC asks public to comment on whether ABC's The View is a news show" [ref=e702]:
+        - generic [ref=e703]:
+          - heading "Trump FCC asks public to comment on whether ABC's The View is a news show" [level=2] [ref=e704]:
+            - link "Trump FCC asks public to comment on whether ABC's The View is a news show" [ref=e705] [cursor=pointer]:
+              - /url: /history/entry/13306
+          - link "Tech News" [ref=e707] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e708]:
+          - list [ref=e709]:
+            - listitem [ref=e710]:
+              - link "Ars Technica" [ref=e711] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e712]:
+              - time [ref=e713]: 20 hours ago
+          - list [ref=e714]:
+            - listitem [ref=e715]:
+              - button "Change entry status" [ref=e716] [cursor=pointer]:
+                - img [ref=e717]
+            - listitem [ref=e719]:
+              - button [ref=e720] [cursor=pointer]:
+                - img [ref=e721]
+            - listitem [ref=e723]:
+              - link [ref=e724] [cursor=pointer]:
+                - /url: https://arstechnica.com/tech-policy/2026/05/trump-fcc-asks-public-to-comment-on-whether-abcs-the-view-is-a-news-show/
+                - img [ref=e725]
+            - listitem [ref=e727]:
+              - link "View Comments" [ref=e728] [cursor=pointer]:
+                - /url: https://arstechnica.com/tech-policy/2026/05/trump-fcc-asks-public-to-comment-on-whether-abcs-the-view-is-a-news-show/#comments
+                - img [ref=e729]
+      - article "Ohlížení by Juan Gabriel Vásquez" [ref=e731]:
+        - generic [ref=e732]:
+          - heading "Ohlížení by Juan Gabriel Vásquez" [level=2] [ref=e733]:
+            - link "Ohlížení by Juan Gabriel Vásquez" [ref=e734] [cursor=pointer]:
+              - /url: /history/entry/13334
+          - link "Design & Inspiration" [ref=e736] [cursor=pointer]:
+            - /url: /category/3/entries
+        - generic [ref=e737]:
+          - list [ref=e738]:
+            - listitem [ref=e739]:
+              - link "Fonts In Use – Type at work in the …" [ref=e740] [cursor=pointer]:
+                - /url: /feed/83/entries
+              - text: "|"
+            - listitem [ref=e741]:
+              - time [ref=e742]: yesterday
+          - list [ref=e743]:
+            - listitem [ref=e744]:
+              - button "Change entry status" [ref=e745] [cursor=pointer]:
+                - img [ref=e746]
+            - listitem [ref=e748]:
+              - button [ref=e749] [cursor=pointer]:
+                - img [ref=e750]
+            - listitem [ref=e752]:
+              - link [ref=e753] [cursor=pointer]:
+                - /url: https://fontsinuse.com/uses/75336/ohlizeni-byandnbsp-juan-gabriel-vasquez
+                - img [ref=e754]
+      - article "Farol film festival, “O cinema entre a memória e o agora”" [ref=e756]:
+        - generic [ref=e757]:
+          - heading "Farol film festival, “O cinema entre a memória e o agora”" [level=2] [ref=e758]:
+            - link "Farol film festival, “O cinema entre a memória e o agora”" [ref=e759] [cursor=pointer]:
+              - /url: /history/entry/13333
+          - link "Design & Inspiration" [ref=e761] [cursor=pointer]:
+            - /url: /category/3/entries
+        - generic [ref=e762]:
+          - list [ref=e763]:
+            - listitem [ref=e764]:
+              - link "Fonts In Use – Type at work in the …" [ref=e765] [cursor=pointer]:
+                - /url: /feed/83/entries
+              - text: "|"
+            - listitem [ref=e766]:
+              - time [ref=e767]: yesterday
+          - list [ref=e768]:
+            - listitem [ref=e769]:
+              - button "Change entry status" [ref=e770] [cursor=pointer]:
+                - img [ref=e771]
+            - listitem [ref=e773]:
+              - button [ref=e774] [cursor=pointer]:
+                - img [ref=e775]
+            - listitem [ref=e777]:
+              - link [ref=e778] [cursor=pointer]:
+                - /url: https://fontsinuse.com/uses/76456/farol-film-festival-o-cinema-entre-a-memoria-
+                - img [ref=e779]
+      - article "Museum H’ART" [ref=e781]:
+        - generic [ref=e782]:
+          - heading "Museum H’ART" [level=2] [ref=e783]:
+            - link "Museum H’ART" [ref=e784] [cursor=pointer]:
+              - /url: /history/entry/13332
+          - link "Design & Inspiration" [ref=e786] [cursor=pointer]:
+            - /url: /category/3/entries
+        - generic [ref=e787]:
+          - list [ref=e788]:
+            - listitem [ref=e789]:
+              - link "Fonts In Use – Type at work in the …" [ref=e790] [cursor=pointer]:
+                - /url: /feed/83/entries
+              - text: "|"
+            - listitem [ref=e791]:
+              - time [ref=e792]: yesterday
+          - list [ref=e793]:
+            - listitem [ref=e794]:
+              - button "Change entry status" [ref=e795] [cursor=pointer]:
+                - img [ref=e796]
+            - listitem [ref=e798]:
+              - button [ref=e799] [cursor=pointer]:
+                - img [ref=e800]
+            - listitem [ref=e802]:
+              - link [ref=e803] [cursor=pointer]:
+                - /url: https://fontsinuse.com/uses/77319/museum-h-artandnbsp
+                - img [ref=e804]
+      - article "Best Book Design from All over the World 2026" [ref=e806]:
+        - generic [ref=e807]:
+          - heading "Best Book Design from All over the World 2026" [level=2] [ref=e808]:
+            - link "Best Book Design from All over the World 2026" [ref=e809] [cursor=pointer]:
+              - /url: /history/entry/13330
+          - link "Design & Inspiration" [ref=e811] [cursor=pointer]:
+            - /url: /category/3/entries
+        - generic [ref=e812]:
+          - list [ref=e813]:
+            - listitem [ref=e814]:
+              - link "Fonts In Use – Type at work in the …" [ref=e815] [cursor=pointer]:
+                - /url: /feed/83/entries
+              - text: "|"
+            - listitem [ref=e816]:
+              - time [ref=e817]: yesterday
+          - list [ref=e818]:
+            - listitem [ref=e819]:
+              - button "Change entry status" [ref=e820] [cursor=pointer]:
+                - img [ref=e821]
+            - listitem [ref=e823]:
+              - button [ref=e824] [cursor=pointer]:
+                - img [ref=e825]
+            - listitem [ref=e827]:
+              - link [ref=e828] [cursor=pointer]:
+                - /url: https://fontsinuse.com/uses/77123/best-book-design-from-all-over-the-world-2026
+                - img [ref=e829]
+      - article "Everhart Museum exterior banners" [ref=e831]:
+        - generic [ref=e832]:
+          - heading "Everhart Museum exterior banners" [level=2] [ref=e833]:
+            - link "Everhart Museum exterior banners" [ref=e834] [cursor=pointer]:
+              - /url: /history/entry/13329
+          - link "Design & Inspiration" [ref=e836] [cursor=pointer]:
+            - /url: /category/3/entries
+        - generic [ref=e837]:
+          - list [ref=e838]:
+            - listitem [ref=e839]:
+              - link "Fonts In Use – Type at work in the …" [ref=e840] [cursor=pointer]:
+                - /url: /feed/83/entries
+              - text: "|"
+            - listitem [ref=e841]:
+              - time [ref=e842]: yesterday
+          - list [ref=e843]:
+            - listitem [ref=e844]:
+              - button "Change entry status" [ref=e845] [cursor=pointer]:
+                - img [ref=e846]
+            - listitem [ref=e848]:
+              - button [ref=e849] [cursor=pointer]:
+                - img [ref=e850]
+            - listitem [ref=e852]:
+              - link [ref=e853] [cursor=pointer]:
+                - /url: https://fontsinuse.com/uses/77355/everhart-museum-exterior-banners
+                - img [ref=e854]
+      - article "Open Books, Open Minds 2026" [ref=e856]:
+        - generic [ref=e857]:
+          - heading "Open Books, Open Minds 2026" [level=2] [ref=e858]:
+            - link "Open Books, Open Minds 2026" [ref=e859] [cursor=pointer]:
+              - /url: /history/entry/13328
+          - link "Design & Inspiration" [ref=e861] [cursor=pointer]:
+            - /url: /category/3/entries
+        - generic [ref=e862]:
+          - list [ref=e863]:
+            - listitem [ref=e864]:
+              - link "Fonts In Use – Type at work in the …" [ref=e865] [cursor=pointer]:
+                - /url: /feed/83/entries
+              - text: "|"
+            - listitem [ref=e866]:
+              - time [ref=e867]: yesterday
+          - list [ref=e868]:
+            - listitem [ref=e869]:
+              - button "Change entry status" [ref=e870] [cursor=pointer]:
+                - img [ref=e871]
+            - listitem [ref=e873]:
+              - button [ref=e874] [cursor=pointer]:
+                - img [ref=e875]
+            - listitem [ref=e877]:
+              - link [ref=e878] [cursor=pointer]:
+                - /url: https://fontsinuse.com/uses/77370/open-books-open-minds-2026
+                - img [ref=e879]
+      - article "Vanessa Olt website" [ref=e881]:
+        - generic [ref=e882]:
+          - heading "Vanessa Olt website" [level=2] [ref=e883]:
+            - link "Vanessa Olt website" [ref=e884] [cursor=pointer]:
+              - /url: /history/entry/13327
+          - link "Design & Inspiration" [ref=e886] [cursor=pointer]:
+            - /url: /category/3/entries
+        - generic [ref=e887]:
+          - list [ref=e888]:
+            - listitem [ref=e889]:
+              - link "Fonts In Use – Type at work in the …" [ref=e890] [cursor=pointer]:
+                - /url: /feed/83/entries
+              - text: "|"
+            - listitem [ref=e891]:
+              - time [ref=e892]: yesterday
+          - list [ref=e893]:
+            - listitem [ref=e894]:
+              - button "Change entry status" [ref=e895] [cursor=pointer]:
+                - img [ref=e896]
+            - listitem [ref=e898]:
+              - button [ref=e899] [cursor=pointer]:
+                - img [ref=e900]
+            - listitem [ref=e902]:
+              - link [ref=e903] [cursor=pointer]:
+                - /url: https://fontsinuse.com/uses/77365/vanessa-olt-website
+                - img [ref=e904]
+      - article "Aviano" [ref=e906]:
+        - generic [ref=e907]:
+          - heading "Aviano" [level=2] [ref=e908]:
+            - link "Aviano" [ref=e909] [cursor=pointer]:
+              - /url: /history/entry/13325
+          - link "Design & Inspiration" [ref=e911] [cursor=pointer]:
+            - /url: /category/3/entries
+        - generic [ref=e912]:
+          - list [ref=e913]:
+            - listitem [ref=e914]:
+              - link "Fonts In Use – Type at work in the …" [ref=e915] [cursor=pointer]:
+                - /url: /feed/83/entries
+              - text: "|"
+            - listitem [ref=e916]:
+              - time [ref=e917]: yesterday
+          - list [ref=e918]:
+            - listitem [ref=e919]:
+              - button "Change entry status" [ref=e920] [cursor=pointer]:
+                - img [ref=e921]
+            - listitem [ref=e923]:
+              - button [ref=e924] [cursor=pointer]:
+                - img [ref=e925]
+            - listitem [ref=e927]:
+              - link [ref=e928] [cursor=pointer]:
+                - /url: https://fontsinuse.com/uses/77347/aviano
+                - img [ref=e929]
+      - article "Lua" [ref=e931]:
+        - generic [ref=e932]:
+          - heading "Lua" [level=2] [ref=e933]:
+            - link "Lua" [ref=e934] [cursor=pointer]:
+              - /url: /history/entry/13326
+          - link "Design & Inspiration" [ref=e936] [cursor=pointer]:
+            - /url: /category/3/entries
+        - generic [ref=e937]:
+          - list [ref=e938]:
+            - listitem [ref=e939]:
+              - link "Fonts In Use – Type at work in the …" [ref=e940] [cursor=pointer]:
+                - /url: /feed/83/entries
+              - text: "|"
+            - listitem [ref=e941]:
+              - time [ref=e942]: yesterday
+          - list [ref=e943]:
+            - listitem [ref=e944]:
+              - button "Change entry status" [ref=e945] [cursor=pointer]:
+                - img [ref=e946]
+            - listitem [ref=e948]:
+              - button [ref=e949] [cursor=pointer]:
+                - img [ref=e950]
+            - listitem [ref=e952]:
+              - link [ref=e953] [cursor=pointer]:
+                - /url: https://fontsinuse.com/uses/77348/lua
+                - img [ref=e954]
+      - article "Heavenly by Nia" [ref=e956]:
+        - generic [ref=e957]:
+          - heading "Heavenly by Nia" [level=2] [ref=e958]:
+            - link "Heavenly by Nia" [ref=e959] [cursor=pointer]:
+              - /url: /history/entry/13331
+          - link "Design & Inspiration" [ref=e961] [cursor=pointer]:
+            - /url: /category/3/entries
+        - generic [ref=e962]:
+          - list [ref=e963]:
+            - listitem [ref=e964]:
+              - link "Fonts In Use – Type at work in the …" [ref=e965] [cursor=pointer]:
+                - /url: /feed/83/entries
+              - text: "|"
+            - listitem [ref=e966]:
+              - time [ref=e967]: yesterday
+          - list [ref=e968]:
+            - listitem [ref=e969]:
+              - button "Change entry status" [ref=e970] [cursor=pointer]:
+                - img [ref=e971]
+            - listitem [ref=e973]:
+              - button [ref=e974] [cursor=pointer]:
+                - img [ref=e975]
+            - listitem [ref=e977]:
+              - link [ref=e978] [cursor=pointer]:
+                - /url: https://fontsinuse.com/uses/76742/heavenly-by-nia
+                - img [ref=e979]
+      - article "Texas Attorney General Sues Meta, Claiming It Is Lying About WhatsApp’s End-to-End Encryption" [ref=e981]:
+        - generic [ref=e982]:
+          - heading "Texas Attorney General Sues Meta, Claiming It Is Lying About WhatsApp’s End-to-End Encryption" [level=2] [ref=e983]:
+            - link "Texas Attorney General Sues Meta, Claiming It Is Lying About WhatsApp’s End-to-End Encryption" [ref=e984] [cursor=pointer]:
+              - /url: /history/entry/13337
+          - link "Design & Inspiration" [ref=e986] [cursor=pointer]:
+            - /url: /category/3/entries
+        - generic [ref=e987]:
+          - list [ref=e988]:
+            - listitem [ref=e989]:
+              - link "Pixel Envy" [ref=e990] [cursor=pointer]:
+                - /url: /feed/91/entries
+              - text: "|"
+            - listitem [ref=e991]:
+              - time [ref=e992]: 12 hours ago
+          - list [ref=e993]:
+            - listitem [ref=e994]:
+              - button "Change entry status" [ref=e995] [cursor=pointer]:
+                - img [ref=e996]
+            - listitem [ref=e998]:
+              - button [ref=e999] [cursor=pointer]:
+                - img [ref=e1000]
+            - listitem [ref=e1002]:
+              - link [ref=e1003] [cursor=pointer]:
+                - /url: https://pxlnv.com/linklog/paxton-whatsapp-encryption-suit/
+                - img [ref=e1004]
+      - article "The memory shortage is causing a repricing of consumer electronics" [ref=e1006]:
+        - generic [ref=e1007]:
+          - heading "The memory shortage is causing a repricing of consumer electronics" [level=2] [ref=e1008]:
+            - link "The memory shortage is causing a repricing of consumer electronics" [ref=e1009] [cursor=pointer]:
+              - /url: /history/entry/13303
+          - link "Artificial Intelligence" [ref=e1011] [cursor=pointer]:
+            - /url: /category/4/entries
+        - generic [ref=e1012]:
+          - list [ref=e1013]:
+            - listitem [ref=e1014]:
+              - link "Simon Willison's Weblog" [ref=e1015] [cursor=pointer]:
+                - /url: /feed/25/entries
+              - text: "|"
+            - listitem [ref=e1016]:
+              - time [ref=e1017]: 19 hours ago
+          - list [ref=e1018]:
+            - listitem [ref=e1019]:
+              - button "Change entry status" [ref=e1020] [cursor=pointer]:
+                - img [ref=e1021]
+            - listitem [ref=e1023]:
+              - button [ref=e1024] [cursor=pointer]:
+                - img [ref=e1025]
+            - listitem [ref=e1027]:
+              - link [ref=e1028] [cursor=pointer]:
+                - /url: https://simonwillison.net/2026/May/22/memory-shortage/#atom-everything
+                - img [ref=e1029]
+      - article "An Underwater Robot Explores the Hidden 'Shipwreck City' Beneath the Surface of This Popular Urban Lake in the Pacific Northwest" [ref=e1031]:
+        - generic [ref=e1032]:
+          - heading "An Underwater Robot Explores the Hidden 'Shipwreck City' Beneath the Surface of This Popular Urban Lake in the Pacific Northwest" [level=2] [ref=e1033]:
+            - link "An Underwater Robot Explores the Hidden 'Shipwreck City' Beneath the Surface of This Popular Urban Lake in the Pacific Northwest" [ref=e1034] [cursor=pointer]:
+              - /url: /history/entry/13298
+          - link "Science" [ref=e1036] [cursor=pointer]:
+            - /url: /category/5/entries
+        - generic [ref=e1037]:
+          - list [ref=e1038]:
+            - listitem [ref=e1039]:
+              - link "Latest articles | Smithsonian" [ref=e1040] [cursor=pointer]:
+                - /url: /feed/27/entries
+              - text: "|"
+            - listitem [ref=e1041]:
+              - time [ref=e1042]: 20 hours ago
+          - list [ref=e1043]:
+            - listitem [ref=e1044]:
+              - button "Change entry status" [ref=e1045] [cursor=pointer]:
+                - img [ref=e1046]
+            - listitem [ref=e1048]:
+              - button [ref=e1049] [cursor=pointer]:
+                - img [ref=e1050]
+            - listitem [ref=e1052]:
+              - link [ref=e1053] [cursor=pointer]:
+                - /url: https://www.smithsonianmag.com/smart-news/an-underwater-robot-explores-the-hidden-shipwreck-city-beneath-the-surface-of-this-popular-urban-lake-in-the-pacific-northwest-180988799/
+                - img [ref=e1054]
+      - article "Qualcomm stock closed up 11.6% on Friday and is now up 75% in the past month, as the company increasingly becomes a key player in AI devices (Katie Tarasov/CNBC)" [ref=e1056]:
+        - generic [ref=e1057]:
+          - heading "Qualcomm stock closed up 11.6% on Friday and is now up 75% in the past month, as the company increasingly becomes a key player in AI devices (Katie Tarasov/CNBC)" [level=2] [ref=e1058]:
+            - link "Qualcomm stock closed up 11.6% on Friday and is now up 75% in the past month, as the company increasingly becomes a key player in AI devices (Katie Tarasov/CNBC)" [ref=e1059] [cursor=pointer]:
+              - /url: /history/entry/13301
+          - link "Tech News" [ref=e1061] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1062]:
+          - list [ref=e1063]:
+            - listitem [ref=e1064]:
+              - link "Techmeme" [ref=e1065] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1066]:
+              - time [ref=e1067]: 20 hours ago
+          - list [ref=e1068]:
+            - listitem [ref=e1069]:
+              - button "Change entry status" [ref=e1070] [cursor=pointer]:
+                - img [ref=e1071]
+            - listitem [ref=e1073]:
+              - button [ref=e1074] [cursor=pointer]:
+                - img [ref=e1075]
+            - listitem [ref=e1077]:
+              - link [ref=e1078] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p25#a260522p25
+                - img [ref=e1079]
+      - article "A Russian speaker and jailbroken Gemini went on a hacking spree and emptied at least one MAGA victim's crypto wallets" [ref=e1081]:
+        - generic [ref=e1082]:
+          - heading "A Russian speaker and jailbroken Gemini went on a hacking spree and emptied at least one MAGA victim's crypto wallets" [level=2] [ref=e1083]:
+            - link "A Russian speaker and jailbroken Gemini went on a hacking spree and emptied at least one MAGA victim's crypto wallets" [ref=e1084] [cursor=pointer]:
+              - /url: /history/entry/13300
+          - link "Infosec" [ref=e1086] [cursor=pointer]:
+            - /url: /category/6/entries
+        - generic [ref=e1087]:
+          - list [ref=e1088]:
+            - listitem [ref=e1089]:
+              - link "The Register - Security" [ref=e1090] [cursor=pointer]:
+                - /url: /feed/30/entries
+              - text: "|"
+            - listitem [ref=e1091]:
+              - time [ref=e1092]: 20 hours ago
+          - list [ref=e1093]:
+            - listitem [ref=e1094]:
+              - button "Change entry status" [ref=e1095] [cursor=pointer]:
+                - img [ref=e1096]
+            - listitem [ref=e1098]:
+              - button [ref=e1099] [cursor=pointer]:
+                - img [ref=e1100]
+            - listitem [ref=e1102]:
+              - link [ref=e1103] [cursor=pointer]:
+                - /url: https://www.theregister.com/cyber-crime/2026/05/22/jailbroken-gemini-helped-russian-speaking-fraudster-target-maga-crypto-users/5245390
+                - img [ref=e1104]
+      - article "Takeda Vows Appeal of $885M Jury Verdict in ‘Pay-for-Delay’ Antitrust Case" [ref=e1106]:
+        - generic [ref=e1107]:
+          - heading "Takeda Vows Appeal of $885M Jury Verdict in ‘Pay-for-Delay’ Antitrust Case" [level=2] [ref=e1108]:
+            - link "Takeda Vows Appeal of $885M Jury Verdict in ‘Pay-for-Delay’ Antitrust Case" [ref=e1109] [cursor=pointer]:
+              - /url: /history/entry/13293
+          - link "Healthcare" [ref=e1111] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e1112]:
+          - list [ref=e1113]:
+            - listitem [ref=e1114]:
+              - link "MedCity News" [ref=e1115] [cursor=pointer]:
+                - /url: /feed/48/entries
+              - text: "|"
+            - listitem [ref=e1116]:
+              - time [ref=e1117]: 20 hours ago
+          - list [ref=e1118]:
+            - listitem [ref=e1119]:
+              - button "Change entry status" [ref=e1120] [cursor=pointer]:
+                - img [ref=e1121]
+            - listitem [ref=e1123]:
+              - button [ref=e1124] [cursor=pointer]:
+                - img [ref=e1125]
+            - listitem [ref=e1127]:
+              - link [ref=e1128] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/takeda-amitiza-pay-for-delay-antitrust-generic-drug-competition-tak/
+                - img [ref=e1129]
+            - listitem [ref=e1131]:
+              - link "View Comments" [ref=e1132] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/takeda-amitiza-pay-for-delay-antitrust-generic-drug-competition-tak/#respond
+                - img [ref=e1133]
+      - 'article "Friday Squid Blogging: Regulating Squid Fishing in the South Pacific" [ref=e1135]':
+        - generic [ref=e1136]:
+          - 'heading "Friday Squid Blogging: Regulating Squid Fishing in the South Pacific" [level=2] [ref=e1137]':
+            - 'link "Friday Squid Blogging: Regulating Squid Fishing in the South Pacific" [ref=e1138] [cursor=pointer]':
+              - /url: /history/entry/13289
+          - link "Infosec" [ref=e1140] [cursor=pointer]:
+            - /url: /category/6/entries
+        - generic [ref=e1141]:
+          - list [ref=e1142]:
+            - listitem [ref=e1143]:
+              - link "Schneier on Security" [ref=e1144] [cursor=pointer]:
+                - /url: /feed/29/entries
+              - text: "|"
+            - listitem [ref=e1145]:
+              - time [ref=e1146]: 20 hours ago
+          - list [ref=e1147]:
+            - listitem [ref=e1148]:
+              - button "Change entry status" [ref=e1149] [cursor=pointer]:
+                - img [ref=e1150]
+            - listitem [ref=e1152]:
+              - button [ref=e1153] [cursor=pointer]:
+                - img [ref=e1154]
+            - listitem [ref=e1156]:
+              - link [ref=e1157] [cursor=pointer]:
+                - /url: https://www.schneier.com/blog/archives/2026/05/friday-squid-blogging-regulating-squid-fishing-in-the-south-pacific.html
+                - img [ref=e1158]
+            - listitem [ref=e1160]:
+              - link "View Comments" [ref=e1161] [cursor=pointer]:
+                - /url: https://www.schneier.com/blog/archives/2026/05/friday-squid-blogging-regulating-squid-fishing-in-the-south-pacific.html#comments
+                - img [ref=e1162]
+      - article "Paleontologists Discover an Ancient Marine Reptile They've Dubbed the T. Rex of the Sea, Crowning Another King of the Cretaceous" [ref=e1164]:
+        - generic [ref=e1165]:
+          - heading "Paleontologists Discover an Ancient Marine Reptile They've Dubbed the T. Rex of the Sea, Crowning Another King of the Cretaceous" [level=2] [ref=e1166]:
+            - link "Paleontologists Discover an Ancient Marine Reptile They've Dubbed the T. Rex of the Sea, Crowning Another King of the Cretaceous" [ref=e1167] [cursor=pointer]:
+              - /url: /history/entry/13297
+          - link "Science" [ref=e1169] [cursor=pointer]:
+            - /url: /category/5/entries
+        - generic [ref=e1170]:
+          - list [ref=e1171]:
+            - listitem [ref=e1172]:
+              - link "Latest articles | Smithsonian" [ref=e1173] [cursor=pointer]:
+                - /url: /feed/27/entries
+              - text: "|"
+            - listitem [ref=e1174]:
+              - time [ref=e1175]: 20 hours ago
+          - list [ref=e1176]:
+            - listitem [ref=e1177]:
+              - button "Change entry status" [ref=e1178] [cursor=pointer]:
+                - img [ref=e1179]
+            - listitem [ref=e1181]:
+              - button [ref=e1182] [cursor=pointer]:
+                - img [ref=e1183]
+            - listitem [ref=e1185]:
+              - link [ref=e1186] [cursor=pointer]:
+                - /url: https://www.smithsonianmag.com/smart-news/paleontologists-discover-an-ancient-marine-reptile-theyve-dubbed-the-t-rex-of-the-sea-crowning-another-king-of-the-cretaceous-180988792/
+                - img [ref=e1187]
+      - article "★ The Fonts of the U.S. Federal Courts" [ref=e1189]:
+        - generic [ref=e1190]:
+          - heading "★ The Fonts of the U.S. Federal Courts" [level=2] [ref=e1191]:
+            - link "★ The Fonts of the U.S. Federal Courts" [ref=e1192] [cursor=pointer]:
+              - /url: /history/entry/13299
+          - link "Tech News" [ref=e1194] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1195]:
+          - list [ref=e1196]:
+            - listitem [ref=e1197]:
+              - link "Daring Fireball" [ref=e1198] [cursor=pointer]:
+                - /url: /feed/44/entries
+              - text: "|"
+            - listitem [ref=e1199]:
+              - time [ref=e1200]: 21 hours ago
+          - list [ref=e1201]:
+            - listitem [ref=e1202]:
+              - button "Change entry status" [ref=e1203] [cursor=pointer]:
+                - img [ref=e1204]
+            - listitem [ref=e1206]:
+              - button [ref=e1207] [cursor=pointer]:
+                - img [ref=e1208]
+            - listitem [ref=e1210]:
+              - link [ref=e1211] [cursor=pointer]:
+                - /url: https://daringfireball.net/2026/05/the_fonts_of_the_us_federal_courts
+                - img [ref=e1212]
+      - article "Gaze into the Stunning Crystal Ball Nebula" [ref=e1214]:
+        - generic [ref=e1215]:
+          - heading "Gaze into the Stunning Crystal Ball Nebula" [level=2] [ref=e1216]:
+            - link "Gaze into the Stunning Crystal Ball Nebula" [ref=e1217] [cursor=pointer]:
+              - /url: /history/entry/13296
+          - link "Art & Culture" [ref=e1219] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e1220]:
+          - list [ref=e1221]:
+            - listitem [ref=e1222]:
+              - link "Nautilus" [ref=e1223] [cursor=pointer]:
+                - /url: /feed/5/entries
+              - text: "|"
+            - listitem [ref=e1224]:
+              - time [ref=e1225]: 21 hours ago
+          - list [ref=e1226]:
+            - listitem [ref=e1227]:
+              - button "Change entry status" [ref=e1228] [cursor=pointer]:
+                - img [ref=e1229]
+            - listitem [ref=e1231]:
+              - button [ref=e1232] [cursor=pointer]:
+                - img [ref=e1233]
+            - listitem [ref=e1235]:
+              - link [ref=e1236] [cursor=pointer]:
+                - /url: https://nautil.us/gaze-into-the-stunning-crystal-ball-nebula-1281222/
+                - img [ref=e1237]
+      - article "Apple Asks Supreme Court to Review Epic Ruling" [ref=e1239]:
+        - generic [ref=e1240]:
+          - heading "Apple Asks Supreme Court to Review Epic Ruling" [level=2] [ref=e1241]:
+            - link "Apple Asks Supreme Court to Review Epic Ruling" [ref=e1242] [cursor=pointer]:
+              - /url: /history/entry/13292
+          - link "Tech News" [ref=e1244] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1245]:
+          - list [ref=e1246]:
+            - listitem [ref=e1247]:
+              - link "Michael Tsai" [ref=e1248] [cursor=pointer]:
+                - /url: /feed/92/entries
+              - text: "|"
+            - listitem [ref=e1249]:
+              - time [ref=e1250]: 21 hours ago
+          - list [ref=e1251]:
+            - listitem [ref=e1252]:
+              - button "Change entry status" [ref=e1253] [cursor=pointer]:
+                - img [ref=e1254]
+            - listitem [ref=e1256]:
+              - button [ref=e1257] [cursor=pointer]:
+                - img [ref=e1258]
+            - listitem [ref=e1260]:
+              - link [ref=e1261] [cursor=pointer]:
+                - /url: https://mjtsai.com/blog/2026/05/22/apple-asks-supreme-court-to-review-epic-ruling/
+                - img [ref=e1262]
+            - listitem [ref=e1264]:
+              - link "View Comments" [ref=e1265] [cursor=pointer]:
+                - /url: https://mjtsai.com/blog/2026/05/22/apple-asks-supreme-court-to-review-epic-ruling/#respond
+                - img [ref=e1266]
+      - article "Stats Visualization in Apple Sports" [ref=e1268]:
+        - generic [ref=e1269]:
+          - heading "Stats Visualization in Apple Sports" [level=2] [ref=e1270]:
+            - link "Stats Visualization in Apple Sports" [ref=e1271] [cursor=pointer]:
+              - /url: /history/entry/13291
+          - link "Tech News" [ref=e1273] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1274]:
+          - list [ref=e1275]:
+            - listitem [ref=e1276]:
+              - link "Michael Tsai" [ref=e1277] [cursor=pointer]:
+                - /url: /feed/92/entries
+              - text: "|"
+            - listitem [ref=e1278]:
+              - time [ref=e1279]: 21 hours ago
+          - list [ref=e1280]:
+            - listitem [ref=e1281]:
+              - button "Change entry status" [ref=e1282] [cursor=pointer]:
+                - img [ref=e1283]
+            - listitem [ref=e1285]:
+              - button [ref=e1286] [cursor=pointer]:
+                - img [ref=e1287]
+            - listitem [ref=e1289]:
+              - link [ref=e1290] [cursor=pointer]:
+                - /url: https://mjtsai.com/blog/2026/05/22/stats-visualization-in-apple-sports/
+                - img [ref=e1291]
+            - listitem [ref=e1293]:
+              - link "View Comments" [ref=e1294] [cursor=pointer]:
+                - /url: https://mjtsai.com/blog/2026/05/22/stats-visualization-in-apple-sports/#comments
+                - img [ref=e1295]
+      - article "Cleve Moler, RIP" [ref=e1297]:
+        - generic [ref=e1298]:
+          - heading "Cleve Moler, RIP" [level=2] [ref=e1299]:
+            - link "Cleve Moler, RIP" [ref=e1300] [cursor=pointer]:
+              - /url: /history/entry/13290
+          - link "Tech News" [ref=e1302] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1303]:
+          - list [ref=e1304]:
+            - listitem [ref=e1305]:
+              - link "Michael Tsai" [ref=e1306] [cursor=pointer]:
+                - /url: /feed/92/entries
+              - text: "|"
+            - listitem [ref=e1307]:
+              - time [ref=e1308]: 21 hours ago
+          - list [ref=e1309]:
+            - listitem [ref=e1310]:
+              - button "Change entry status" [ref=e1311] [cursor=pointer]:
+                - img [ref=e1312]
+            - listitem [ref=e1314]:
+              - button [ref=e1315] [cursor=pointer]:
+                - img [ref=e1316]
+            - listitem [ref=e1318]:
+              - link [ref=e1319] [cursor=pointer]:
+                - /url: https://mjtsai.com/blog/2026/05/22/cleve-moler-rip/
+                - img [ref=e1320]
+            - listitem [ref=e1322]:
+              - link "View Comments" [ref=e1323] [cursor=pointer]:
+                - /url: https://mjtsai.com/blog/2026/05/22/cleve-moler-rip/#respond
+                - img [ref=e1324]
+      - article "To Mark America's 250th Birthday, See the Country's 'Most Endangered Historic Places' You've Probably Never Heard Of" [ref=e1326]:
+        - generic [ref=e1327]:
+          - heading "To Mark America's 250th Birthday, See the Country's 'Most Endangered Historic Places' You've Probably Never Heard Of" [level=2] [ref=e1328]:
+            - link "To Mark America's 250th Birthday, See the Country's 'Most Endangered Historic Places' You've Probably Never Heard Of" [ref=e1329] [cursor=pointer]:
+              - /url: /history/entry/13295
+          - link "Science" [ref=e1331] [cursor=pointer]:
+            - /url: /category/5/entries
+        - generic [ref=e1332]:
+          - list [ref=e1333]:
+            - listitem [ref=e1334]:
+              - link "Latest articles | Smithsonian" [ref=e1335] [cursor=pointer]:
+                - /url: /feed/27/entries
+              - text: "|"
+            - listitem [ref=e1336]:
+              - time [ref=e1337]: 21 hours ago
+          - list [ref=e1338]:
+            - listitem [ref=e1339]:
+              - button "Change entry status" [ref=e1340] [cursor=pointer]:
+                - img [ref=e1341]
+            - listitem [ref=e1343]:
+              - button [ref=e1344] [cursor=pointer]:
+                - img [ref=e1345]
+            - listitem [ref=e1347]:
+              - link [ref=e1348] [cursor=pointer]:
+                - /url: https://www.smithsonianmag.com/smart-news/to-mark-americas-250th-birthday-see-the-countrys-most-endangered-places-that-youve-probably-never-heard-of-180988789/
+                - img [ref=e1349]
+      - article "Google's AI Overviews are failing to provide search summaries for specific command-style terms including \"disregard\", \"ignore\", and \"skip\" (Jay Peters/The Verge)" [ref=e1351]:
+        - generic [ref=e1352]:
+          - heading "Google's AI Overviews are failing to provide search summaries for specific command-style terms including \"disregard\", \"ignore\", and \"skip\" (Jay Peters/The Verge)" [level=2] [ref=e1353]:
+            - link "Google's AI Overviews are failing to provide search summaries for specific command-style terms including \"disregard\", \"ignore\", and \"skip\" (Jay Peters/The Verge)" [ref=e1354] [cursor=pointer]:
+              - /url: /history/entry/13288
+          - link "Tech News" [ref=e1356] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1357]:
+          - list [ref=e1358]:
+            - listitem [ref=e1359]:
+              - link "Techmeme" [ref=e1360] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1361]:
+              - time [ref=e1362]: 21 hours ago
+          - list [ref=e1363]:
+            - listitem [ref=e1364]:
+              - button "Change entry status" [ref=e1365] [cursor=pointer]:
+                - img [ref=e1366]
+            - listitem [ref=e1368]:
+              - button [ref=e1369] [cursor=pointer]:
+                - img [ref=e1370]
+            - listitem [ref=e1372]:
+              - link [ref=e1373] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p24#a260522p24
+                - img [ref=e1374]
+      - article "See NASA's Stunning New Images of Mars Captured During an Asteroid-Bound Spacecraft's Strategic Flyby" [ref=e1376]:
+        - generic [ref=e1377]:
+          - heading "See NASA's Stunning New Images of Mars Captured During an Asteroid-Bound Spacecraft's Strategic Flyby" [level=2] [ref=e1378]:
+            - link "See NASA's Stunning New Images of Mars Captured During an Asteroid-Bound Spacecraft's Strategic Flyby" [ref=e1379] [cursor=pointer]:
+              - /url: /history/entry/13294
+          - link "Science" [ref=e1381] [cursor=pointer]:
+            - /url: /category/5/entries
+        - generic [ref=e1382]:
+          - list [ref=e1383]:
+            - listitem [ref=e1384]:
+              - link "Latest articles | Smithsonian" [ref=e1385] [cursor=pointer]:
+                - /url: /feed/27/entries
+              - text: "|"
+            - listitem [ref=e1386]:
+              - time [ref=e1387]: 21 hours ago
+          - list [ref=e1388]:
+            - listitem [ref=e1389]:
+              - button "Change entry status" [ref=e1390] [cursor=pointer]:
+                - img [ref=e1391]
+            - listitem [ref=e1393]:
+              - button [ref=e1394] [cursor=pointer]:
+                - img [ref=e1395]
+            - listitem [ref=e1397]:
+              - link [ref=e1398] [cursor=pointer]:
+                - /url: https://www.smithsonianmag.com/smart-news/see-nasas-stunning-new-images-of-mars-captured-during-an-asteroid-bound-spacecrafts-strategic-flyby-180988788/
+                - img [ref=e1399]
+      - article "France’s Terrible Copyright Law, Hadopi, Is Not Quite Dead" [ref=e1401]:
+        - generic [ref=e1402]:
+          - heading "France’s Terrible Copyright Law, Hadopi, Is Not Quite Dead" [level=2] [ref=e1403]:
+            - link "France’s Terrible Copyright Law, Hadopi, Is Not Quite Dead" [ref=e1404] [cursor=pointer]:
+              - /url: /history/entry/13281
+          - link "Tech News" [ref=e1406] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1407]:
+          - list [ref=e1408]:
+            - listitem [ref=e1409]:
+              - link "Techdirt." [ref=e1410] [cursor=pointer]:
+                - /url: /feed/43/entries
+              - text: "|"
+            - listitem [ref=e1411]:
+              - time [ref=e1412]: 21 hours ago
+          - list [ref=e1413]:
+            - listitem [ref=e1414]:
+              - button "Change entry status" [ref=e1415] [cursor=pointer]:
+                - img [ref=e1416]
+            - listitem [ref=e1418]:
+              - button [ref=e1419] [cursor=pointer]:
+                - img [ref=e1420]
+            - listitem [ref=e1422]:
+              - link [ref=e1423] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/22/frances-terrible-copyright-law-hadopi-is-not-quite-dead/
+                - img [ref=e1424]
+            - listitem [ref=e1426]:
+              - link "View Comments" [ref=e1427] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/22/frances-terrible-copyright-law-hadopi-is-not-quite-dead/#respond
+                - img [ref=e1428]
+      - article "What Did Jackson Pollock Hope to Accomplish With This Dizzying Drip Painting, Which Just Sold for a Record-Breaking $181 Million?" [ref=e1430]:
+        - generic [ref=e1431]:
+          - heading "What Did Jackson Pollock Hope to Accomplish With This Dizzying Drip Painting, Which Just Sold for a Record-Breaking $181 Million?" [level=2] [ref=e1432]:
+            - link "What Did Jackson Pollock Hope to Accomplish With This Dizzying Drip Painting, Which Just Sold for a Record-Breaking $181 Million?" [ref=e1433] [cursor=pointer]:
+              - /url: /history/entry/13283
+          - link "Science" [ref=e1435] [cursor=pointer]:
+            - /url: /category/5/entries
+        - generic [ref=e1436]:
+          - list [ref=e1437]:
+            - listitem [ref=e1438]:
+              - link "Latest articles | Smithsonian" [ref=e1439] [cursor=pointer]:
+                - /url: /feed/27/entries
+              - text: "|"
+            - listitem [ref=e1440]:
+              - time [ref=e1441]: 22 hours ago
+          - list [ref=e1442]:
+            - listitem [ref=e1443]:
+              - button "Change entry status" [ref=e1444] [cursor=pointer]:
+                - img [ref=e1445]
+            - listitem [ref=e1447]:
+              - button [ref=e1448] [cursor=pointer]:
+                - img [ref=e1449]
+            - listitem [ref=e1451]:
+              - link [ref=e1452] [cursor=pointer]:
+                - /url: https://www.smithsonianmag.com/smart-news/what-did-jackson-pollock-hope-to-accomplish-with-this-dizzying-drip-painting-which-just-sold-for-a-record-breaking-181-million-180988794/
+                - img [ref=e1453]
+      - article "US scrambles to stop Internet users re-creating dead pilots’ voices" [ref=e1455]:
+        - generic [ref=e1456]:
+          - heading "US scrambles to stop Internet users re-creating dead pilots’ voices" [level=2] [ref=e1457]:
+            - link "US scrambles to stop Internet users re-creating dead pilots’ voices" [ref=e1458] [cursor=pointer]:
+              - /url: /history/entry/13285
+          - link "Tech News" [ref=e1460] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1461]:
+          - list [ref=e1462]:
+            - listitem [ref=e1463]:
+              - link "Ars Technica" [ref=e1464] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e1465]:
+              - time [ref=e1466]: 22 hours ago
+          - list [ref=e1467]:
+            - listitem [ref=e1468]:
+              - button "Change entry status" [ref=e1469] [cursor=pointer]:
+                - img [ref=e1470]
+            - listitem [ref=e1472]:
+              - button [ref=e1473] [cursor=pointer]:
+                - img [ref=e1474]
+            - listitem [ref=e1476]:
+              - link [ref=e1477] [cursor=pointer]:
+                - /url: https://arstechnica.com/ai/2026/05/ai-users-re-create-dead-pilots-voices-from-crash-investigation-docs/
+                - img [ref=e1478]
+            - listitem [ref=e1480]:
+              - link "View Comments" [ref=e1481] [cursor=pointer]:
+                - /url: https://arstechnica.com/ai/2026/05/ai-users-re-create-dead-pilots-voices-from-crash-investigation-docs/#comments
+                - img [ref=e1482]
+      - 'article "Sources: the SEC has delayed the release of a plan for an \"innovation exemption\" that would allow crypto firms to trade tokenized versions of US stocks (Scott Patterson/Bloomberg)" [ref=e1484]':
+        - generic [ref=e1485]:
+          - 'heading "Sources: the SEC has delayed the release of a plan for an \"innovation exemption\" that would allow crypto firms to trade tokenized versions of US stocks (Scott Patterson/Bloomberg)" [level=2] [ref=e1486]':
+            - 'link "Sources: the SEC has delayed the release of a plan for an \"innovation exemption\" that would allow crypto firms to trade tokenized versions of US stocks (Scott Patterson/Bloomberg)" [ref=e1487] [cursor=pointer]':
+              - /url: /history/entry/13287
+          - link "Tech News" [ref=e1489] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1490]:
+          - list [ref=e1491]:
+            - listitem [ref=e1492]:
+              - link "Techmeme" [ref=e1493] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1494]:
+              - time [ref=e1495]: 22 hours ago
+          - list [ref=e1496]:
+            - listitem [ref=e1497]:
+              - button "Change entry status" [ref=e1498] [cursor=pointer]:
+                - img [ref=e1499]
+            - listitem [ref=e1501]:
+              - button [ref=e1502] [cursor=pointer]:
+                - img [ref=e1503]
+            - listitem [ref=e1505]:
+              - link [ref=e1506] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p23#a260522p23
+                - img [ref=e1507]
+      - article "Reddit stock fell 5%+ on Friday after Meta launched a standalone app for online forums, called Forum; Reddit's stock is now down almost 40% this year (Jonathan Vanian/CNBC)" [ref=e1509]:
+        - generic [ref=e1510]:
+          - heading "Reddit stock fell 5%+ on Friday after Meta launched a standalone app for online forums, called Forum; Reddit's stock is now down almost 40% this year (Jonathan Vanian/CNBC)" [level=2] [ref=e1511]:
+            - link "Reddit stock fell 5%+ on Friday after Meta launched a standalone app for online forums, called Forum; Reddit's stock is now down almost 40% this year (Jonathan Vanian/CNBC)" [ref=e1512] [cursor=pointer]:
+              - /url: /history/entry/13286
+          - link "Tech News" [ref=e1514] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1515]:
+          - list [ref=e1516]:
+            - listitem [ref=e1517]:
+              - link "Techmeme" [ref=e1518] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1519]:
+              - time [ref=e1520]: 22 hours ago
+          - list [ref=e1521]:
+            - listitem [ref=e1522]:
+              - button "Change entry status" [ref=e1523] [cursor=pointer]:
+                - img [ref=e1524]
+            - listitem [ref=e1526]:
+              - button [ref=e1527] [cursor=pointer]:
+                - img [ref=e1528]
+            - listitem [ref=e1530]:
+              - link [ref=e1531] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p22#a260522p22
+                - img [ref=e1532]
+      - article "The Boys is dead. Long live Vought Rising." [ref=e1534]:
+        - generic [ref=e1535]:
+          - heading "The Boys is dead. Long live Vought Rising." [level=2] [ref=e1536]:
+            - link "The Boys is dead. Long live Vought Rising." [ref=e1537] [cursor=pointer]:
+              - /url: /history/entry/13284
+          - link "Tech News" [ref=e1539] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1540]:
+          - list [ref=e1541]:
+            - listitem [ref=e1542]:
+              - link "Ars Technica" [ref=e1543] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e1544]:
+              - time [ref=e1545]: 22 hours ago
+          - list [ref=e1546]:
+            - listitem [ref=e1547]:
+              - button "Change entry status" [ref=e1548] [cursor=pointer]:
+                - img [ref=e1549]
+            - listitem [ref=e1551]:
+              - button [ref=e1552] [cursor=pointer]:
+                - img [ref=e1553]
+            - listitem [ref=e1555]:
+              - link [ref=e1556] [cursor=pointer]:
+                - /url: https://arstechnica.com/culture/2026/05/the-boys-is-dead-long-live-vought-rising/
+                - img [ref=e1557]
+            - listitem [ref=e1559]:
+              - link "View Comments" [ref=e1560] [cursor=pointer]:
+                - /url: https://arstechnica.com/culture/2026/05/the-boys-is-dead-long-live-vought-rising/#comments
+                - img [ref=e1561]
+      - article "Finally a Commencement Speech That Gets AI Right" [ref=e1563]:
+        - generic [ref=e1564]:
+          - heading "Finally a Commencement Speech That Gets AI Right" [level=2] [ref=e1565]:
+            - link "Finally a Commencement Speech That Gets AI Right" [ref=e1566] [cursor=pointer]:
+              - /url: /history/entry/13282
+          - link "Art & Culture" [ref=e1568] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e1569]:
+          - list [ref=e1570]:
+            - listitem [ref=e1571]:
+              - link "Nautilus" [ref=e1572] [cursor=pointer]:
+                - /url: /feed/5/entries
+              - text: "|"
+            - listitem [ref=e1573]:
+              - time [ref=e1574]: 22 hours ago
+          - list [ref=e1575]:
+            - listitem [ref=e1576]:
+              - button "Change entry status" [ref=e1577] [cursor=pointer]:
+                - img [ref=e1578]
+            - listitem [ref=e1580]:
+              - button [ref=e1581] [cursor=pointer]:
+                - img [ref=e1582]
+            - listitem [ref=e1584]:
+              - link [ref=e1585] [cursor=pointer]:
+                - /url: https://nautil.us/finally-a-commencement-speech-that-gets-ai-right-1281182/
+                - img [ref=e1586]
+      - article "On Alexander Kluge (1932–2026)" [ref=e1588]:
+        - generic [ref=e1589]:
+          - heading "On Alexander Kluge (1932–2026)" [level=2] [ref=e1590]:
+            - link "On Alexander Kluge (1932–2026)" [ref=e1591] [cursor=pointer]:
+              - /url: /history/entry/13280
+          - link "Art & Culture" [ref=e1593] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e1594]:
+          - list [ref=e1595]:
+            - listitem [ref=e1596]:
+              - link "n+1 » Articles" [ref=e1597] [cursor=pointer]:
+                - /url: /feed/11/entries
+              - text: "|"
+            - listitem [ref=e1598]:
+              - time [ref=e1599]: 22 hours ago
+          - list [ref=e1600]:
+            - listitem [ref=e1601]:
+              - button "Change entry status" [ref=e1602] [cursor=pointer]:
+                - img [ref=e1603]
+            - listitem [ref=e1605]:
+              - button [ref=e1606] [cursor=pointer]:
+                - img [ref=e1607]
+            - listitem [ref=e1609]:
+              - link [ref=e1610] [cursor=pointer]:
+                - /url: https://www.nplusonemag.com/online-only/online-only/on-alexander-kluge-1932-2026/
+                - img [ref=e1611]
+            - listitem [ref=e1613]:
+              - link "View Comments" [ref=e1614] [cursor=pointer]:
+                - /url: https://www.nplusonemag.com/online-only/online-only/on-alexander-kluge-1932-2026/#respond
+                - img [ref=e1615]
+      - article "Megalodon chums the waters in 5.5K+ GitHub repo poisonings" [ref=e1617]:
+        - generic [ref=e1618]:
+          - heading "Megalodon chums the waters in 5.5K+ GitHub repo poisonings" [level=2] [ref=e1619]:
+            - link "Megalodon chums the waters in 5.5K+ GitHub repo poisonings" [ref=e1620] [cursor=pointer]:
+              - /url: /history/entry/13272
+          - link "Infosec" [ref=e1622] [cursor=pointer]:
+            - /url: /category/6/entries
+        - generic [ref=e1623]:
+          - list [ref=e1624]:
+            - listitem [ref=e1625]:
+              - link "The Register - Security" [ref=e1626] [cursor=pointer]:
+                - /url: /feed/30/entries
+              - text: "|"
+            - listitem [ref=e1627]:
+              - time [ref=e1628]: 22 hours ago
+          - list [ref=e1629]:
+            - listitem [ref=e1630]:
+              - button "Change entry status" [ref=e1631] [cursor=pointer]:
+                - img [ref=e1632]
+            - listitem [ref=e1634]:
+              - button [ref=e1635] [cursor=pointer]:
+                - img [ref=e1636]
+            - listitem [ref=e1638]:
+              - link [ref=e1639] [cursor=pointer]:
+                - /url: https://www.theregister.com/security/2026/05/22/megalodon-chums-the-waters-in-55k-github-repo-poisonings/5245342
+                - img [ref=e1640]
+      - article "Police boast of hacking VPN where criminals \"believed themselves to be safe\"" [ref=e1642]:
+        - generic [ref=e1643]:
+          - heading "Police boast of hacking VPN where criminals \"believed themselves to be safe\"" [level=2] [ref=e1644]:
+            - link "Police boast of hacking VPN where criminals \"believed themselves to be safe\"" [ref=e1645] [cursor=pointer]:
+              - /url: /history/entry/13278
+          - link "Tech News" [ref=e1647] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1648]:
+          - list [ref=e1649]:
+            - listitem [ref=e1650]:
+              - link "Ars Technica" [ref=e1651] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e1652]:
+              - time [ref=e1653]: 23 hours ago
+          - list [ref=e1654]:
+            - listitem [ref=e1655]:
+              - button "Change entry status" [ref=e1656] [cursor=pointer]:
+                - img [ref=e1657]
+            - listitem [ref=e1659]:
+              - button [ref=e1660] [cursor=pointer]:
+                - img [ref=e1661]
+            - listitem [ref=e1663]:
+              - link [ref=e1664] [cursor=pointer]:
+                - /url: https://arstechnica.com/tech-policy/2026/05/police-boast-of-hacking-vpn-where-criminals-believed-themselves-to-be-safe/
+                - img [ref=e1665]
+            - listitem [ref=e1667]:
+              - link "View Comments" [ref=e1668] [cursor=pointer]:
+                - /url: https://arstechnica.com/tech-policy/2026/05/police-boast-of-hacking-vpn-where-criminals-believed-themselves-to-be-safe/#comments
+                - img [ref=e1669]
+      - 'article "Review: The Mandalorian and Grogu is ... fine" [ref=e1671]':
+        - generic [ref=e1672]:
+          - 'heading "Review: The Mandalorian and Grogu is ... fine" [level=2] [ref=e1673]':
+            - 'link "Review: The Mandalorian and Grogu is ... fine" [ref=e1674] [cursor=pointer]':
+              - /url: /history/entry/13277
+          - link "Tech News" [ref=e1676] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1677]:
+          - list [ref=e1678]:
+            - listitem [ref=e1679]:
+              - link "Ars Technica" [ref=e1680] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e1681]:
+              - time [ref=e1682]: 23 hours ago
+          - list [ref=e1683]:
+            - listitem [ref=e1684]:
+              - button "Change entry status" [ref=e1685] [cursor=pointer]:
+                - img [ref=e1686]
+            - listitem [ref=e1688]:
+              - button [ref=e1689] [cursor=pointer]:
+                - img [ref=e1690]
+            - listitem [ref=e1692]:
+              - link [ref=e1693] [cursor=pointer]:
+                - /url: https://arstechnica.com/culture/2026/05/review-the-mandalorian-and-grogu-is-average-star-wars-no-more-no-less/
+                - img [ref=e1694]
+            - listitem [ref=e1696]:
+              - link "View Comments" [ref=e1697] [cursor=pointer]:
+                - /url: https://arstechnica.com/culture/2026/05/review-the-mandalorian-and-grogu-is-average-star-wars-no-more-no-less/#comments
+                - img [ref=e1698]
+      - article "What Trends Are Shaping the Dental and Vision Benefits Market?" [ref=e1700]:
+        - generic [ref=e1701]:
+          - heading "What Trends Are Shaping the Dental and Vision Benefits Market?" [level=2] [ref=e1702]:
+            - link "What Trends Are Shaping the Dental and Vision Benefits Market?" [ref=e1703] [cursor=pointer]:
+              - /url: /history/entry/13265
+          - link "Healthcare" [ref=e1705] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e1706]:
+          - list [ref=e1707]:
+            - listitem [ref=e1708]:
+              - link "MedCity News" [ref=e1709] [cursor=pointer]:
+                - /url: /feed/48/entries
+              - text: "|"
+            - listitem [ref=e1710]:
+              - time [ref=e1711]: 23 hours ago
+          - list [ref=e1712]:
+            - listitem [ref=e1713]:
+              - button "Change entry status" [ref=e1714] [cursor=pointer]:
+                - img [ref=e1715]
+            - listitem [ref=e1717]:
+              - button [ref=e1718] [cursor=pointer]:
+                - img [ref=e1719]
+            - listitem [ref=e1721]:
+              - link [ref=e1722] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/what-trends-are-shaping-the-dental-and-vision-benefits-market/
+                - img [ref=e1723]
+            - listitem [ref=e1725]:
+              - link "View Comments" [ref=e1726] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/what-trends-are-shaping-the-dental-and-vision-benefits-market/#respond
+                - img [ref=e1727]
+      - article "Ancient Egyptian Engineering Choices Helped the Great Pyramid of Giza Survive Earthquakes, New Research Finds" [ref=e1729]:
+        - generic [ref=e1730]:
+          - heading "Ancient Egyptian Engineering Choices Helped the Great Pyramid of Giza Survive Earthquakes, New Research Finds" [level=2] [ref=e1731]:
+            - link "Ancient Egyptian Engineering Choices Helped the Great Pyramid of Giza Survive Earthquakes, New Research Finds" [ref=e1732] [cursor=pointer]:
+              - /url: /history/entry/13271
+          - link "Science" [ref=e1734] [cursor=pointer]:
+            - /url: /category/5/entries
+        - generic [ref=e1735]:
+          - list [ref=e1736]:
+            - listitem [ref=e1737]:
+              - link "Latest articles | Smithsonian" [ref=e1738] [cursor=pointer]:
+                - /url: /feed/27/entries
+              - text: "|"
+            - listitem [ref=e1739]:
+              - time [ref=e1740]: 23 hours ago
+          - list [ref=e1741]:
+            - listitem [ref=e1742]:
+              - button "Change entry status" [ref=e1743] [cursor=pointer]:
+                - img [ref=e1744]
+            - listitem [ref=e1746]:
+              - button [ref=e1747] [cursor=pointer]:
+                - img [ref=e1748]
+            - listitem [ref=e1750]:
+              - link [ref=e1751] [cursor=pointer]:
+                - /url: https://www.smithsonianmag.com/smart-news/ancient-egyptian-engineering-choices-helped-the-great-pyramid-of-giza-survive-earthquakes-new-research-finds-180988790/
+                - img [ref=e1752]
+      - article "Texas AG sues Meta over claims that WhatsApp doesn't provide end-to-end encryption" [ref=e1754]:
+        - generic [ref=e1755]:
+          - heading "Texas AG sues Meta over claims that WhatsApp doesn't provide end-to-end encryption" [level=2] [ref=e1756]:
+            - link "Texas AG sues Meta over claims that WhatsApp doesn't provide end-to-end encryption" [ref=e1757] [cursor=pointer]:
+              - /url: /history/entry/13276
+          - link "Tech News" [ref=e1759] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1760]:
+          - list [ref=e1761]:
+            - listitem [ref=e1762]:
+              - link "Ars Technica" [ref=e1763] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e1764]:
+              - time [ref=e1765]: 23 hours ago
+          - list [ref=e1766]:
+            - listitem [ref=e1767]:
+              - button "Change entry status" [ref=e1768] [cursor=pointer]:
+                - img [ref=e1769]
+            - listitem [ref=e1771]:
+              - button [ref=e1772] [cursor=pointer]:
+                - img [ref=e1773]
+            - listitem [ref=e1775]:
+              - link [ref=e1776] [cursor=pointer]:
+                - /url: https://arstechnica.com/security/2026/05/texas-ag-sues-meta-over-claims-that-whatsapp-doesnt-provide-end-to-end-encryption/
+                - img [ref=e1777]
+            - listitem [ref=e1779]:
+              - link "View Comments" [ref=e1780] [cursor=pointer]:
+                - /url: https://arstechnica.com/security/2026/05/texas-ag-sues-meta-over-claims-that-whatsapp-doesnt-provide-end-to-end-encryption/#comments
+                - img [ref=e1781]
+      - article "Faye Emerson Became the ‘First Lady of Television’ During the Medium’s Early Days. But Her Groundbreaking Success as a Late-Night Host Is Largely Forgotten Today" [ref=e1783]:
+        - generic [ref=e1784]:
+          - heading "Faye Emerson Became the ‘First Lady of Television’ During the Medium’s Early Days. But Her Groundbreaking Success as a Late-Night Host Is Largely Forgotten Today" [level=2] [ref=e1785]:
+            - link "Faye Emerson Became the ‘First Lady of Television’ During the Medium’s Early Days. But Her Groundbreaking Success as a Late-Night Host Is Largely Forgotten Today" [ref=e1786] [cursor=pointer]:
+              - /url: /history/entry/13270
+          - link "Science" [ref=e1788] [cursor=pointer]:
+            - /url: /category/5/entries
+        - generic [ref=e1789]:
+          - list [ref=e1790]:
+            - listitem [ref=e1791]:
+              - link "Latest articles | Smithsonian" [ref=e1792] [cursor=pointer]:
+                - /url: /feed/27/entries
+              - text: "|"
+            - listitem [ref=e1793]:
+              - time [ref=e1794]: 23 hours ago
+          - list [ref=e1795]:
+            - listitem [ref=e1796]:
+              - button "Change entry status" [ref=e1797] [cursor=pointer]:
+                - img [ref=e1798]
+            - listitem [ref=e1800]:
+              - button [ref=e1801] [cursor=pointer]:
+                - img [ref=e1802]
+            - listitem [ref=e1804]:
+              - link [ref=e1805] [cursor=pointer]:
+                - /url: https://www.smithsonianmag.com/smithsonian-institution/faye-emerson-became-the-first-lady-of-television-during-the-mediums-early-days-but-her-groundbreaking-success-as-a-late-night-host-is-largely-forgotten-today-180988786/
+                - img [ref=e1806]
+      - article "How Your Brain Decides What Matters" [ref=e1808]:
+        - generic [ref=e1809]:
+          - heading "How Your Brain Decides What Matters" [level=2] [ref=e1810]:
+            - link "How Your Brain Decides What Matters" [ref=e1811] [cursor=pointer]:
+              - /url: /history/entry/13268
+          - link "Art & Culture" [ref=e1813] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e1814]:
+          - list [ref=e1815]:
+            - listitem [ref=e1816]:
+              - link "Nautilus" [ref=e1817] [cursor=pointer]:
+                - /url: /feed/5/entries
+              - text: "|"
+            - listitem [ref=e1818]:
+              - time [ref=e1819]: 23 hours ago
+          - list [ref=e1820]:
+            - listitem [ref=e1821]:
+              - button "Change entry status" [ref=e1822] [cursor=pointer]:
+                - img [ref=e1823]
+            - listitem [ref=e1825]:
+              - button [ref=e1826] [cursor=pointer]:
+                - img [ref=e1827]
+            - listitem [ref=e1829]:
+              - link [ref=e1830] [cursor=pointer]:
+                - /url: https://nautil.us/how-your-brain-decides-what-matters-1281159/
+                - img [ref=e1831]
+      - article "Google rolls out a Google Wallet redesign, including \"dynamic quick access\" for favourites, a \"View more\" floating action button, and more (Abner Li/9to5Google)" [ref=e1833]:
+        - generic [ref=e1834]:
+          - heading "Google rolls out a Google Wallet redesign, including \"dynamic quick access\" for favourites, a \"View more\" floating action button, and more (Abner Li/9to5Google)" [level=2] [ref=e1835]:
+            - link "Google rolls out a Google Wallet redesign, including \"dynamic quick access\" for favourites, a \"View more\" floating action button, and more (Abner Li/9to5Google)" [ref=e1836] [cursor=pointer]:
+              - /url: /history/entry/13279
+          - link "Tech News" [ref=e1838] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1839]:
+          - list [ref=e1840]:
+            - listitem [ref=e1841]:
+              - link "Techmeme" [ref=e1842] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1843]:
+              - time [ref=e1844]: 23 hours ago
+          - list [ref=e1845]:
+            - listitem [ref=e1846]:
+              - button "Change entry status" [ref=e1847] [cursor=pointer]:
+                - img [ref=e1848]
+            - listitem [ref=e1850]:
+              - button [ref=e1851] [cursor=pointer]:
+                - img [ref=e1852]
+            - listitem [ref=e1854]:
+              - link [ref=e1855] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p21#a260522p21
+                - img [ref=e1856]
+      - article "A FEMA Insider Says Morale Has Never Been Lower at the Embattled Agency" [ref=e1858]:
+        - generic [ref=e1859]:
+          - heading "A FEMA Insider Says Morale Has Never Been Lower at the Embattled Agency" [level=2] [ref=e1860]:
+            - link "A FEMA Insider Says Morale Has Never Been Lower at the Embattled Agency" [ref=e1861] [cursor=pointer]:
+              - /url: /history/entry/13267
+          - link "Art & Culture" [ref=e1863] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e1864]:
+          - list [ref=e1865]:
+            - listitem [ref=e1866]:
+              - link "The New Yorker" [ref=e1867] [cursor=pointer]:
+                - /url: /feed/19/entries
+              - text: "|"
+            - listitem [ref=e1868]:
+              - time [ref=e1869]: 23 hours ago
+          - list [ref=e1870]:
+            - listitem [ref=e1871]:
+              - button "Change entry status" [ref=e1872] [cursor=pointer]:
+                - img [ref=e1873]
+            - listitem [ref=e1875]:
+              - button [ref=e1876] [cursor=pointer]:
+                - img [ref=e1877]
+            - listitem [ref=e1879]:
+              - link [ref=e1880] [cursor=pointer]:
+                - /url: https://www.newyorker.com/podcast/the-new-yorker-radio-hour/a-fema-insider-says-morale-has-never-been-lower-at-the-embattled-agency
+                - img [ref=e1881]
+      - article "Dana White Thinks Everyone’s a Fighter" [ref=e1883]:
+        - generic [ref=e1884]:
+          - heading "Dana White Thinks Everyone’s a Fighter" [level=2] [ref=e1885]:
+            - link "Dana White Thinks Everyone’s a Fighter" [ref=e1886] [cursor=pointer]:
+              - /url: /history/entry/13266
+          - link "Art & Culture" [ref=e1888] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e1889]:
+          - list [ref=e1890]:
+            - listitem [ref=e1891]:
+              - link "The New Yorker" [ref=e1892] [cursor=pointer]:
+                - /url: /feed/19/entries
+              - text: "|"
+            - listitem [ref=e1893]:
+              - time [ref=e1894]: 23 hours ago
+          - list [ref=e1895]:
+            - listitem [ref=e1896]:
+              - button "Change entry status" [ref=e1897] [cursor=pointer]:
+                - img [ref=e1898]
+            - listitem [ref=e1900]:
+              - button [ref=e1901] [cursor=pointer]:
+                - img [ref=e1902]
+            - listitem [ref=e1904]:
+              - link [ref=e1905] [cursor=pointer]:
+                - /url: https://www.newyorker.com/culture/the-new-yorker-interview/dana-white-thinks-everyones-a-fighter
+                - img [ref=e1906]
+      - article "Journalists Identify Murder Victims Of Trump’s Boat Strike Program" [ref=e1908]:
+        - generic [ref=e1909]:
+          - heading "Journalists Identify Murder Victims Of Trump’s Boat Strike Program" [level=2] [ref=e1910]:
+            - link "Journalists Identify Murder Victims Of Trump’s Boat Strike Program" [ref=e1911] [cursor=pointer]:
+              - /url: /history/entry/13264
+          - link "Tech News" [ref=e1913] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1914]:
+          - list [ref=e1915]:
+            - listitem [ref=e1916]:
+              - link "Techdirt." [ref=e1917] [cursor=pointer]:
+                - /url: /feed/43/entries
+              - text: "|"
+            - listitem [ref=e1918]:
+              - time [ref=e1919]: 23 hours ago
+          - list [ref=e1920]:
+            - listitem [ref=e1921]:
+              - button "Change entry status" [ref=e1922] [cursor=pointer]:
+                - img [ref=e1923]
+            - listitem [ref=e1925]:
+              - button [ref=e1926] [cursor=pointer]:
+                - img [ref=e1927]
+            - listitem [ref=e1929]:
+              - link [ref=e1930] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/22/journalists-identify-murder-victims-of-trumps-boat-strike-program/
+                - img [ref=e1931]
+            - listitem [ref=e1933]:
+              - link "View Comments" [ref=e1934] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/22/journalists-identify-murder-victims-of-trumps-boat-strike-program/#respond
+                - img [ref=e1935]
+      - article "Before it comes down, what should be saved from the International Space Station?" [ref=e1937]:
+        - generic [ref=e1938]:
+          - heading "Before it comes down, what should be saved from the International Space Station?" [level=2] [ref=e1939]:
+            - link "Before it comes down, what should be saved from the International Space Station?" [ref=e1940] [cursor=pointer]:
+              - /url: /history/entry/13275
+          - link "Tech News" [ref=e1942] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1943]:
+          - list [ref=e1944]:
+            - listitem [ref=e1945]:
+              - link "Ars Technica" [ref=e1946] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e1947]:
+              - time [ref=e1948]: 23 hours ago
+          - list [ref=e1949]:
+            - listitem [ref=e1950]:
+              - button "Change entry status" [ref=e1951] [cursor=pointer]:
+                - img [ref=e1952]
+            - listitem [ref=e1954]:
+              - button [ref=e1955] [cursor=pointer]:
+                - img [ref=e1956]
+            - listitem [ref=e1958]:
+              - link [ref=e1959] [cursor=pointer]:
+                - /url: https://arstechnica.com/space/2026/05/before-it-comes-down-what-should-be-saved-from-the-international-space-station/
+                - img [ref=e1960]
+            - listitem [ref=e1962]:
+              - link "View Comments" [ref=e1963] [cursor=pointer]:
+                - /url: https://arstechnica.com/space/2026/05/before-it-comes-down-what-should-be-saved-from-the-international-space-station/#comments
+                - img [ref=e1964]
+      - article "Eric Rodenbeck on AI as a Design Medium . “In my..." [ref=e1966]:
+        - generic [ref=e1967]:
+          - heading "Eric Rodenbeck on AI as a Design Medium . “In my..." [level=2] [ref=e1968]:
+            - link "Eric Rodenbeck on AI as a Design Medium . “In my..." [ref=e1969] [cursor=pointer]:
+              - /url: /history/entry/13273
+          - link "Art & Culture" [ref=e1971] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e1972]:
+          - list [ref=e1973]:
+            - listitem [ref=e1974]:
+              - link "kottke.org" [ref=e1975] [cursor=pointer]:
+                - /url: /feed/12/entries
+              - text: "|"
+            - listitem [ref=e1976]:
+              - time [ref=e1977]: 23 hours ago
+          - list [ref=e1978]:
+            - listitem [ref=e1979]:
+              - button "Change entry status" [ref=e1980] [cursor=pointer]:
+                - img [ref=e1981]
+            - listitem [ref=e1983]:
+              - button [ref=e1984] [cursor=pointer]:
+                - img [ref=e1985]
+            - listitem [ref=e1987]:
+              - link [ref=e1988] [cursor=pointer]:
+                - /url: https://kottke.org/26/05/0048999-eric-rodenbeck-on-ai-as-a
+                - img [ref=e1989]
+      - 'article "Daily Deal: Headway Premium Memorial Day Sale" [ref=e1991]':
+        - generic [ref=e1992]:
+          - 'heading "Daily Deal: Headway Premium Memorial Day Sale" [level=2] [ref=e1993]':
+            - 'link "Daily Deal: Headway Premium Memorial Day Sale" [ref=e1994] [cursor=pointer]':
+              - /url: /history/entry/13263
+          - link "Tech News" [ref=e1996] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1997]:
+          - list [ref=e1998]:
+            - listitem [ref=e1999]:
+              - link "Techdirt." [ref=e2000] [cursor=pointer]:
+                - /url: /feed/43/entries
+              - text: "|"
+            - listitem [ref=e2001]:
+              - time [ref=e2002]: 23 hours ago
+          - list [ref=e2003]:
+            - listitem [ref=e2004]:
+              - button "Change entry status" [ref=e2005] [cursor=pointer]:
+                - img [ref=e2006]
+            - listitem [ref=e2008]:
+              - button [ref=e2009] [cursor=pointer]:
+                - img [ref=e2010]
+            - listitem [ref=e2012]:
+              - link [ref=e2013] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/22/daily-deal-headway-premium-memorial-day-sale/
+                - img [ref=e2014]
+            - listitem [ref=e2016]:
+              - link "View Comments" [ref=e2017] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/22/daily-deal-headway-premium-memorial-day-sale/#respond
+                - img [ref=e2018]
+      - article "This Pill Can Prevent You From Getting Covid-19 After Exposure to the Disease-Causing Virus, According to a Clinical Trial" [ref=e2020]:
+        - generic [ref=e2021]:
+          - heading "This Pill Can Prevent You From Getting Covid-19 After Exposure to the Disease-Causing Virus, According to a Clinical Trial" [level=2] [ref=e2022]:
+            - link "This Pill Can Prevent You From Getting Covid-19 After Exposure to the Disease-Causing Virus, According to a Clinical Trial" [ref=e2023] [cursor=pointer]:
+              - /url: /history/entry/13269
+          - link "Science" [ref=e2025] [cursor=pointer]:
+            - /url: /category/5/entries
+        - generic [ref=e2026]:
+          - list [ref=e2027]:
+            - listitem [ref=e2028]:
+              - link "Latest articles | Smithsonian" [ref=e2029] [cursor=pointer]:
+                - /url: /feed/27/entries
+              - text: "|"
+            - listitem [ref=e2030]:
+              - time [ref=e2031]: 23 hours ago
+          - list [ref=e2032]:
+            - listitem [ref=e2033]:
+              - button "Change entry status" [ref=e2034] [cursor=pointer]:
+                - img [ref=e2035]
+            - listitem [ref=e2037]:
+              - button [ref=e2038] [cursor=pointer]:
+                - img [ref=e2039]
+            - listitem [ref=e2041]:
+              - link [ref=e2042] [cursor=pointer]:
+                - /url: https://www.smithsonianmag.com/smart-news/this-pill-can-prevent-you-from-getting-covid-19-after-exposure-to-thedisease-causing-virus-according-to-a-clinical-trial-180988784/
+                - img [ref=e2043]
+      - article "Marketer that claimed it could tap devices for ad targeting will pay $880K settlement" [ref=e2045]:
+        - generic [ref=e2046]:
+          - heading "Marketer that claimed it could tap devices for ad targeting will pay $880K settlement" [level=2] [ref=e2047]:
+            - link "Marketer that claimed it could tap devices for ad targeting will pay $880K settlement" [ref=e2048] [cursor=pointer]:
+              - /url: /history/entry/13274
+          - link "Tech News" [ref=e2050] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2051]:
+          - list [ref=e2052]:
+            - listitem [ref=e2053]:
+              - link "Ars Technica" [ref=e2054] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e2055]:
+              - time [ref=e2056]: yesterday
+          - list [ref=e2057]:
+            - listitem [ref=e2058]:
+              - button "Change entry status" [ref=e2059] [cursor=pointer]:
+                - img [ref=e2060]
+            - listitem [ref=e2062]:
+              - button [ref=e2063] [cursor=pointer]:
+                - img [ref=e2064]
+            - listitem [ref=e2066]:
+              - link [ref=e2067] [cursor=pointer]:
+                - /url: https://arstechnica.com/tech-policy/2026/05/marketer-that-claimed-it-could-tap-devices-for-ad-targeting-will-pay-880k-settlement/
+                - img [ref=e2068]
+            - listitem [ref=e2070]:
+              - link "View Comments" [ref=e2071] [cursor=pointer]:
+                - /url: https://arstechnica.com/tech-policy/2026/05/marketer-that-claimed-it-could-tap-devices-for-ad-targeting-will-pay-880k-settlement/#comments
+                - img [ref=e2072]
+      - article "Neutrino Project" [ref=e2074]:
+        - generic [ref=e2075]:
+          - heading "Neutrino Project" [level=2] [ref=e2076]:
+            - link "Neutrino Project" [ref=e2077] [cursor=pointer]:
+              - /url: /history/entry/13262
+          - link "Art & Culture" [ref=e2079] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e2080]:
+          - list [ref=e2081]:
+            - listitem [ref=e2082]:
+              - link "xkcd.com" [ref=e2083] [cursor=pointer]:
+                - /url: /feed/2/entries
+              - text: "|"
+            - listitem [ref=e2084]:
+              - time [ref=e2085]: yesterday
+          - list [ref=e2086]:
+            - listitem [ref=e2087]:
+              - button "Change entry status" [ref=e2088] [cursor=pointer]:
+                - img [ref=e2089]
+            - listitem [ref=e2091]:
+              - button [ref=e2092] [cursor=pointer]:
+                - img [ref=e2093]
+            - listitem [ref=e2095]:
+              - link [ref=e2096] [cursor=pointer]:
+                - /url: https://xkcd.com/3249/
+                - img [ref=e2097]
+      - 'article "STAT+: Congress slashed Medicaid funding to providers. The Trump administration wants to cut even further" [ref=e2099]':
+        - generic [ref=e2100]:
+          - 'heading "STAT+: Congress slashed Medicaid funding to providers. The Trump administration wants to cut even further" [level=2] [ref=e2101]':
+            - 'link "STAT+: Congress slashed Medicaid funding to providers. The Trump administration wants to cut even further" [ref=e2102] [cursor=pointer]':
+              - /url: /history/entry/13258
+          - link "Healthcare" [ref=e2104] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e2105]:
+          - list [ref=e2106]:
+            - listitem [ref=e2107]:
+              - link "STAT" [ref=e2108] [cursor=pointer]:
+                - /url: /feed/50/entries
+              - text: "|"
+            - listitem [ref=e2109]:
+              - time [ref=e2110]: yesterday
+          - list [ref=e2111]:
+            - listitem [ref=e2112]:
+              - button "Change entry status" [ref=e2113] [cursor=pointer]:
+                - img [ref=e2114]
+            - listitem [ref=e2116]:
+              - button [ref=e2117] [cursor=pointer]:
+                - img [ref=e2118]
+            - listitem [ref=e2120]:
+              - link [ref=e2121] [cursor=pointer]:
+                - /url: https://www.statnews.com/2026/05/22/medicaid-state-directed-payments-trump-proposes-more-cuts/
+                - img [ref=e2122]
+      - article "Lawmakers Demand Answers as CISA Tries to Contain Data Leak" [ref=e2124]:
+        - generic [ref=e2125]:
+          - heading "Lawmakers Demand Answers as CISA Tries to Contain Data Leak" [level=2] [ref=e2126]:
+            - link "Lawmakers Demand Answers as CISA Tries to Contain Data Leak" [ref=e2127] [cursor=pointer]:
+              - /url: /history/entry/13251
+          - link "Infosec" [ref=e2129] [cursor=pointer]:
+            - /url: /category/6/entries
+        - generic [ref=e2130]:
+          - list [ref=e2131]:
+            - listitem [ref=e2132]:
+              - link "Krebs on Security" [ref=e2133] [cursor=pointer]:
+                - /url: /feed/33/entries
+              - text: "|"
+            - listitem [ref=e2134]:
+              - time [ref=e2135]: yesterday
+          - list [ref=e2136]:
+            - listitem [ref=e2137]:
+              - button "Change entry status" [ref=e2138] [cursor=pointer]:
+                - img [ref=e2139]
+            - listitem [ref=e2141]:
+              - button [ref=e2142] [cursor=pointer]:
+                - img [ref=e2143]
+            - listitem [ref=e2145]:
+              - link [ref=e2146] [cursor=pointer]:
+                - /url: https://krebsonsecurity.com/2026/05/lawmakers-demand-answers-as-cisa-tries-to-contain-data-leak/
+                - img [ref=e2147]
+            - listitem [ref=e2149]:
+              - link "View Comments" [ref=e2150] [cursor=pointer]:
+                - /url: https://krebsonsecurity.com/2026/05/lawmakers-demand-answers-as-cisa-tries-to-contain-data-leak/#respond
+                - img [ref=e2151]
+      - article "IT is Easy – Fun Friday" [ref=e2153]:
+        - generic [ref=e2154]:
+          - heading "IT is Easy – Fun Friday" [level=2] [ref=e2155]:
+            - link "IT is Easy – Fun Friday" [ref=e2156] [cursor=pointer]:
+              - /url: /history/entry/13247
+          - link "Healthcare" [ref=e2158] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e2159]:
+          - list [ref=e2160]:
+            - listitem [ref=e2161]:
+              - link "Healthcare IT Today" [ref=e2162] [cursor=pointer]:
+                - /url: /feed/52/entries
+              - text: "|"
+            - listitem [ref=e2163]:
+              - time [ref=e2164]: yesterday
+          - list [ref=e2165]:
+            - listitem [ref=e2166]:
+              - button "Change entry status" [ref=e2167] [cursor=pointer]:
+                - img [ref=e2168]
+            - listitem [ref=e2170]:
+              - button [ref=e2171] [cursor=pointer]:
+                - img [ref=e2172]
+            - listitem [ref=e2174]:
+              - link [ref=e2175] [cursor=pointer]:
+                - /url: https://www.healthcareittoday.com/2026/05/22/it-is-easy-fun-friday/
+                - img [ref=e2176]
+      - article "Amy Wallace And Hockey" [ref=e2178]:
+        - generic [ref=e2179]:
+          - heading "Amy Wallace And Hockey" [level=2] [ref=e2180]:
+            - link "Amy Wallace And Hockey" [ref=e2181] [cursor=pointer]:
+              - /url: /history/entry/13241
+          - link "Newsletters" [ref=e2183] [cursor=pointer]:
+            - /url: /category/11/entries
+        - generic [ref=e2184]:
+          - list [ref=e2185]:
+            - listitem [ref=e2186]:
+              - link "The Browser" [ref=e2187] [cursor=pointer]:
+                - /url: /feed/93/entries
+              - text: "|"
+            - listitem [ref=e2188]:
+              - time [ref=e2189]: yesterday
+          - list [ref=e2190]:
+            - listitem [ref=e2191]:
+              - button "Change entry status" [ref=e2192] [cursor=pointer]:
+                - img [ref=e2193]
+            - listitem [ref=e2195]:
+              - button [ref=e2196] [cursor=pointer]:
+                - img [ref=e2197]
+            - listitem [ref=e2199]:
+              - link [ref=e2200] [cursor=pointer]:
+                - /url: https://thebrowser.com/free/amy-wallace-and-hockey/
+                - img [ref=e2201]
+      - 'article "Jack Ryan: Ghost War — Insubstantial" [ref=e2203]':
+        - generic [ref=e2204]:
+          - 'heading "Jack Ryan: Ghost War — Insubstantial" [level=2] [ref=e2205]':
+            - 'link "Jack Ryan: Ghost War — Insubstantial" [ref=e2206] [cursor=pointer]':
+              - /url: /history/entry/13260
+          - link "Blogroll" [ref=e2208] [cursor=pointer]:
+            - /url: /category/12/entries
+        - generic [ref=e2209]:
+          - list [ref=e2210]:
+            - listitem [ref=e2211]:
+              - link "Derrick Bang on Film" [ref=e2212] [cursor=pointer]:
+                - /url: /feed/67/entries
+              - text: "|"
+            - listitem [ref=e2213]:
+              - time [ref=e2214]: yesterday
+          - list [ref=e2215]:
+            - listitem [ref=e2216]:
+              - button "Change entry status" [ref=e2217] [cursor=pointer]:
+                - img [ref=e2218]
+            - listitem [ref=e2220]:
+              - button [ref=e2221] [cursor=pointer]:
+                - img [ref=e2222]
+            - listitem [ref=e2224]:
+              - link [ref=e2225] [cursor=pointer]:
+                - /url: https://derrickbang.blogspot.com/2026/05/jack-ryan-ghost-war-insubstantial.html
+                - img [ref=e2226]
+      - article "My Typical Day According to My Thirteen-Year-Old" [ref=e2228]:
+        - generic [ref=e2229]:
+          - heading "My Typical Day According to My Thirteen-Year-Old" [level=2] [ref=e2230]:
+            - link "My Typical Day According to My Thirteen-Year-Old" [ref=e2231] [cursor=pointer]:
+              - /url: /history/entry/13254
+          - link "Art & Culture" [ref=e2233] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e2234]:
+          - list [ref=e2235]:
+            - listitem [ref=e2236]:
+              - link "McSweeney’s" [ref=e2237] [cursor=pointer]:
+                - /url: /feed/16/entries
+              - text: "|"
+            - listitem [ref=e2238]:
+              - time [ref=e2239]: yesterday
+          - list [ref=e2240]:
+            - listitem [ref=e2241]:
+              - button "Change entry status" [ref=e2242] [cursor=pointer]:
+                - img [ref=e2243]
+            - listitem [ref=e2245]:
+              - button [ref=e2246] [cursor=pointer]:
+                - img [ref=e2247]
+            - listitem [ref=e2249]:
+              - link [ref=e2250] [cursor=pointer]:
+                - /url: https://www.mcsweeneys.net/articles/my-typical-day-according-to-my-thirteen-year-old
+                - img [ref=e2251]
+      - article "Art But Make It Sports is now available in book form...." [ref=e2253]:
+        - generic [ref=e2254]:
+          - heading "Art But Make It Sports is now available in book form...." [level=2] [ref=e2255]:
+            - link "Art But Make It Sports is now available in book form...." [ref=e2256] [cursor=pointer]:
+              - /url: /history/entry/13246
+          - link "Art & Culture" [ref=e2258] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e2259]:
+          - list [ref=e2260]:
+            - listitem [ref=e2261]:
+              - link "kottke.org" [ref=e2262] [cursor=pointer]:
+                - /url: /feed/12/entries
+              - text: "|"
+            - listitem [ref=e2263]:
+              - time [ref=e2264]: yesterday
+          - list [ref=e2265]:
+            - listitem [ref=e2266]:
+              - button "Change entry status" [ref=e2267] [cursor=pointer]:
+                - img [ref=e2268]
+            - listitem [ref=e2270]:
+              - button [ref=e2271] [cursor=pointer]:
+                - img [ref=e2272]
+            - listitem [ref=e2274]:
+              - link [ref=e2275] [cursor=pointer]:
+                - /url: https://kottke.org/26/05/0048993-art-but-make-it-sports
+                - img [ref=e2276]
+      - 'article "Daily Cartoon: Friday, May 22nd" [ref=e2278]':
+        - generic [ref=e2279]:
+          - 'heading "Daily Cartoon: Friday, May 22nd" [level=2] [ref=e2280]':
+            - 'link "Daily Cartoon: Friday, May 22nd" [ref=e2281] [cursor=pointer]':
+              - /url: /history/entry/13243
+          - link "Art & Culture" [ref=e2283] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e2284]:
+          - list [ref=e2285]:
+            - listitem [ref=e2286]:
+              - link "The New Yorker" [ref=e2287] [cursor=pointer]:
+                - /url: /feed/19/entries
+              - text: "|"
+            - listitem [ref=e2288]:
+              - time [ref=e2289]: yesterday
+          - list [ref=e2290]:
+            - listitem [ref=e2291]:
+              - button "Change entry status" [ref=e2292] [cursor=pointer]:
+                - img [ref=e2293]
+            - listitem [ref=e2295]:
+              - button [ref=e2296] [cursor=pointer]:
+                - img [ref=e2297]
+            - listitem [ref=e2299]:
+              - link [ref=e2300] [cursor=pointer]:
+                - /url: https://www.newyorker.com/cartoons/daily-cartoon/friday-may-22nd-alien-commencement-address
+                - img [ref=e2301]
+      - 'article "MUBI Podcast: Encuentros | “In Praise of the Useless”" [ref=e2303]':
+        - generic [ref=e2304]:
+          - 'heading "MUBI Podcast: Encuentros | “In Praise of the Useless”" [level=2] [ref=e2305]':
+            - 'link "MUBI Podcast: Encuentros | “In Praise of the Useless”" [ref=e2306] [cursor=pointer]':
+              - /url: /history/entry/13259
+          - link "Art & Culture" [ref=e2308] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e2309]:
+          - list [ref=e2310]:
+            - listitem [ref=e2311]:
+              - link "The Daily Notebook" [ref=e2312] [cursor=pointer]:
+                - /url: /feed/15/entries
+              - text: "|"
+            - listitem [ref=e2313]:
+              - time [ref=e2314]: 2 days ago
+          - list [ref=e2315]:
+            - listitem [ref=e2316]:
+              - button "Change entry status" [ref=e2317] [cursor=pointer]:
+                - img [ref=e2318]
+            - listitem [ref=e2320]:
+              - button [ref=e2321] [cursor=pointer]:
+                - img [ref=e2322]
+            - listitem [ref=e2324]:
+              - link [ref=e2325] [cursor=pointer]:
+                - /url: https://mubi.com/en/notebook/posts/mubi-podcast-encuentros-in-praise-of-the-useless
+                - img [ref=e2326]
+      - article "Marked Down" [ref=e2328]:
+        - generic [ref=e2329]:
+          - heading "Marked Down" [level=2] [ref=e2330]:
+            - link "Marked Down" [ref=e2331] [cursor=pointer]:
+              - /url: /history/entry/13248
+          - link "Art & Culture" [ref=e2333] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e2334]:
+          - list [ref=e2335]:
+            - listitem [ref=e2336]:
+              - link "n+1 » Articles" [ref=e2337] [cursor=pointer]:
+                - /url: /feed/11/entries
+              - text: "|"
+            - listitem [ref=e2338]:
+              - time [ref=e2339]: yesterday
+          - list [ref=e2340]:
+            - listitem [ref=e2341]:
+              - button "Change entry status" [ref=e2342] [cursor=pointer]:
+                - img [ref=e2343]
+            - listitem [ref=e2345]:
+              - button [ref=e2346] [cursor=pointer]:
+                - img [ref=e2347]
+            - listitem [ref=e2349]:
+              - link [ref=e2350] [cursor=pointer]:
+                - /url: https://www.nplusonemag.com/online-only/online-only/marked-down/
+                - img [ref=e2351]
+            - listitem [ref=e2353]:
+              - link "View Comments" [ref=e2354] [cursor=pointer]:
+                - /url: https://www.nplusonemag.com/online-only/online-only/marked-down/#respond
+                - img [ref=e2355]
+      - article "The Ninth Circuit Appeal Ruling in ‘Epic v. Apple’ That Apple Is Seeking to Overturn at the Supreme Court (PDF)" [ref=e2357]:
+        - generic [ref=e2358]:
+          - heading "The Ninth Circuit Appeal Ruling in ‘Epic v. Apple’ That Apple Is Seeking to Overturn at the Supreme Court (PDF)" [level=2] [ref=e2359]:
+            - link "The Ninth Circuit Appeal Ruling in ‘Epic v. Apple’ That Apple Is Seeking to Overturn at the Supreme Court (PDF)" [ref=e2360] [cursor=pointer]:
+              - /url: /history/entry/13257
+          - link "Tech News" [ref=e2362] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2363]:
+          - list [ref=e2364]:
+            - listitem [ref=e2365]:
+              - link "Daring Fireball" [ref=e2366] [cursor=pointer]:
+                - /url: /feed/44/entries
+              - text: "|"
+            - listitem [ref=e2367]:
+              - time [ref=e2368]: yesterday
+          - list [ref=e2369]:
+            - listitem [ref=e2370]:
+              - button "Change entry status" [ref=e2371] [cursor=pointer]:
+                - img [ref=e2372]
+            - listitem [ref=e2374]:
+              - button [ref=e2375] [cursor=pointer]:
+                - img [ref=e2376]
+            - listitem [ref=e2378]:
+              - link [ref=e2379] [cursor=pointer]:
+                - /url: https://cdn.ca9.uscourts.gov/datastore/opinions/2025/12/11/25-2935.pdf
+                - img [ref=e2380]
+      - article "Soaring solar and a surge in hydro push more coal off the US grid" [ref=e2382]:
+        - generic [ref=e2383]:
+          - heading "Soaring solar and a surge in hydro push more coal off the US grid" [level=2] [ref=e2384]:
+            - link "Soaring solar and a surge in hydro push more coal off the US grid" [ref=e2385] [cursor=pointer]:
+              - /url: /history/entry/13253
+          - link "Tech News" [ref=e2387] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2388]:
+          - list [ref=e2389]:
+            - listitem [ref=e2390]:
+              - link "Ars Technica" [ref=e2391] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e2392]:
+              - time [ref=e2393]: yesterday
+          - list [ref=e2394]:
+            - listitem [ref=e2395]:
+              - button "Change entry status" [ref=e2396] [cursor=pointer]:
+                - img [ref=e2397]
+            - listitem [ref=e2399]:
+              - button [ref=e2400] [cursor=pointer]:
+                - img [ref=e2401]
+            - listitem [ref=e2403]:
+              - link [ref=e2404] [cursor=pointer]:
+                - /url: https://arstechnica.com/science/2026/05/soaring-solar-and-a-surge-in-hydro-push-more-coal-off-the-us-grid/
+                - img [ref=e2405]
+            - listitem [ref=e2407]:
+              - link "View Comments" [ref=e2408] [cursor=pointer]:
+                - /url: https://arstechnica.com/science/2026/05/soaring-solar-and-a-surge-in-hydro-push-more-coal-off-the-us-grid/#comments
+                - img [ref=e2409]
+      - article "Zero Sum Problems and Apple Sports" [ref=e2411]:
+        - generic [ref=e2412]:
+          - heading "Zero Sum Problems and Apple Sports" [level=2] [ref=e2413]:
+            - link "Zero Sum Problems and Apple Sports" [ref=e2414] [cursor=pointer]:
+              - /url: /history/entry/13256
+          - link "Tech News" [ref=e2416] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2417]:
+          - list [ref=e2418]:
+            - listitem [ref=e2419]:
+              - link "Daring Fireball" [ref=e2420] [cursor=pointer]:
+                - /url: /feed/44/entries
+              - text: "|"
+            - listitem [ref=e2421]:
+              - time [ref=e2422]: yesterday
+          - list [ref=e2423]:
+            - listitem [ref=e2424]:
+              - button "Change entry status" [ref=e2425] [cursor=pointer]:
+                - img [ref=e2426]
+            - listitem [ref=e2428]:
+              - button [ref=e2429] [cursor=pointer]:
+                - img [ref=e2430]
+            - listitem [ref=e2432]:
+              - link [ref=e2433] [cursor=pointer]:
+                - /url: https://kieranhealy.org/blog/archives/2026/05/21/zero-sum-problems/
+                - img [ref=e2434]
+      - 'article "2026.21: The Data Center Veto" [ref=e2436]':
+        - generic [ref=e2437]:
+          - 'heading "2026.21: The Data Center Veto" [level=2] [ref=e2438]':
+            - 'link "2026.21: The Data Center Veto" [ref=e2439] [cursor=pointer]':
+              - /url: /history/entry/13250
+          - link "Tech News" [ref=e2441] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2442]:
+          - list [ref=e2443]:
+            - listitem [ref=e2444]:
+              - 'link "Feed: » stratechery by Ben Thompso…" [ref=e2445] [cursor=pointer]':
+                - /url: /feed/45/entries
+              - text: "|"
+            - listitem [ref=e2446]:
+              - time [ref=e2447]: yesterday
+          - list [ref=e2448]:
+            - listitem [ref=e2449]:
+              - button "Change entry status" [ref=e2450] [cursor=pointer]:
+                - img [ref=e2451]
+            - listitem [ref=e2453]:
+              - button [ref=e2454] [cursor=pointer]:
+                - img [ref=e2455]
+            - listitem [ref=e2457]:
+              - link [ref=e2458] [cursor=pointer]:
+                - /url: https://stratechery.com/2026/the-data-center-veto/
+                - img [ref=e2459]
+      - article "Stephen Colbert’s ‘The Late Show’ Finale" [ref=e2461]:
+        - generic [ref=e2462]:
+          - heading "Stephen Colbert’s ‘The Late Show’ Finale" [level=2] [ref=e2463]:
+            - link "Stephen Colbert’s ‘The Late Show’ Finale" [ref=e2464] [cursor=pointer]:
+              - /url: /history/entry/13255
+          - link "Tech News" [ref=e2466] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2467]:
+          - list [ref=e2468]:
+            - listitem [ref=e2469]:
+              - link "Daring Fireball" [ref=e2470] [cursor=pointer]:
+                - /url: /feed/44/entries
+              - text: "|"
+            - listitem [ref=e2471]:
+              - time [ref=e2472]: yesterday
+          - list [ref=e2473]:
+            - listitem [ref=e2474]:
+              - button "Change entry status" [ref=e2475] [cursor=pointer]:
+                - img [ref=e2476]
+            - listitem [ref=e2478]:
+              - button [ref=e2479] [cursor=pointer]:
+                - img [ref=e2480]
+            - listitem [ref=e2482]:
+              - link [ref=e2483] [cursor=pointer]:
+                - /url: https://www.nytimes.com/2026/05/22/arts/television/colbert-last-late-show.html?unlocked_article_code=1.kVA.GO3I.gVq9KeUrHEyM
+                - img [ref=e2484]
+      - article "Trump abruptly cancels EO signing event after top AI firm CEOs declined to go" [ref=e2486]:
+        - generic [ref=e2487]:
+          - heading "Trump abruptly cancels EO signing event after top AI firm CEOs declined to go" [level=2] [ref=e2488]:
+            - link "Trump abruptly cancels EO signing event after top AI firm CEOs declined to go" [ref=e2489] [cursor=pointer]:
+              - /url: /history/entry/13252
+          - link "Tech News" [ref=e2491] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2492]:
+          - list [ref=e2493]:
+            - listitem [ref=e2494]:
+              - link "Ars Technica" [ref=e2495] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e2496]:
+              - time [ref=e2497]: yesterday
+          - list [ref=e2498]:
+            - listitem [ref=e2499]:
+              - button "Change entry status" [ref=e2500] [cursor=pointer]:
+                - img [ref=e2501]
+            - listitem [ref=e2503]:
+              - button [ref=e2504] [cursor=pointer]:
+                - img [ref=e2505]
+            - listitem [ref=e2507]:
+              - link [ref=e2508] [cursor=pointer]:
+                - /url: https://arstechnica.com/tech-policy/2026/05/trump-canceled-ai-safety-testing-eo-after-snub-from-tech-ceos/
+                - img [ref=e2509]
+            - listitem [ref=e2511]:
+              - link "View Comments" [ref=e2512] [cursor=pointer]:
+                - /url: https://arstechnica.com/tech-policy/2026/05/trump-canceled-ai-safety-testing-eo-after-snub-from-tech-ceos/#comments
+                - img [ref=e2513]
+      - article "Activision shareholders reach a $250M settlement over allegations that Microsoft and Activision underpaid them during Microsoft's 2023 acquisition of Activision (Tom Hals/Reuters)" [ref=e2515]:
+        - generic [ref=e2516]:
+          - heading "Activision shareholders reach a $250M settlement over allegations that Microsoft and Activision underpaid them during Microsoft's 2023 acquisition of Activision (Tom Hals/Reuters)" [level=2] [ref=e2517]:
+            - link "Activision shareholders reach a $250M settlement over allegations that Microsoft and Activision underpaid them during Microsoft's 2023 acquisition of Activision (Tom Hals/Reuters)" [ref=e2518] [cursor=pointer]:
+              - /url: /history/entry/13261
+          - link "Tech News" [ref=e2520] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2521]:
+          - list [ref=e2522]:
+            - listitem [ref=e2523]:
+              - link "Techmeme" [ref=e2524] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e2525]:
+              - time [ref=e2526]: yesterday
+          - list [ref=e2527]:
+            - listitem [ref=e2528]:
+              - button "Change entry status" [ref=e2529] [cursor=pointer]:
+                - img [ref=e2530]
+            - listitem [ref=e2532]:
+              - button [ref=e2533] [cursor=pointer]:
+                - img [ref=e2534]
+            - listitem [ref=e2536]:
+              - link [ref=e2537] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p20#a260522p20
+                - img [ref=e2538]
+      - article "SpaceX’s IPO Filing Shows Elon’s Twitter ‘Business Genius’ Was A Fantasy" [ref=e2540]:
+        - generic [ref=e2541]:
+          - heading "SpaceX’s IPO Filing Shows Elon’s Twitter ‘Business Genius’ Was A Fantasy" [level=2] [ref=e2542]:
+            - link "SpaceX’s IPO Filing Shows Elon’s Twitter ‘Business Genius’ Was A Fantasy" [ref=e2543] [cursor=pointer]:
+              - /url: /history/entry/13242
+          - link "Tech News" [ref=e2545] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2546]:
+          - list [ref=e2547]:
+            - listitem [ref=e2548]:
+              - link "Techdirt." [ref=e2549] [cursor=pointer]:
+                - /url: /feed/43/entries
+              - text: "|"
+            - listitem [ref=e2550]:
+              - time [ref=e2551]: yesterday
+          - list [ref=e2552]:
+            - listitem [ref=e2553]:
+              - button "Change entry status" [ref=e2554] [cursor=pointer]:
+                - img [ref=e2555]
+            - listitem [ref=e2557]:
+              - button [ref=e2558] [cursor=pointer]:
+                - img [ref=e2559]
+            - listitem [ref=e2561]:
+              - link [ref=e2562] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/22/spacexs-ipo-filing-shows-elons-twitter-business-genius-was-a-fantasy/
+                - img [ref=e2563]
+            - listitem [ref=e2565]:
+              - link "View Comments" [ref=e2566] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/22/spacexs-ipo-filing-shows-elons-twitter-business-genius-was-a-fantasy/#respond
+                - img [ref=e2567]
+      - 'article "PSA: The Steam Controller’s magnetic charger can be a fire hazard" [ref=e2569]':
+        - generic [ref=e2570]:
+          - 'heading "PSA: The Steam Controller’s magnetic charger can be a fire hazard" [level=2] [ref=e2571]':
+            - 'link "PSA: The Steam Controller’s magnetic charger can be a fire hazard" [ref=e2572] [cursor=pointer]':
+              - /url: /history/entry/13245
+          - link "Tech News" [ref=e2574] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2575]:
+          - list [ref=e2576]:
+            - listitem [ref=e2577]:
+              - link "Ars Technica" [ref=e2578] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e2579]:
+              - time [ref=e2580]: yesterday
+          - list [ref=e2581]:
+            - listitem [ref=e2582]:
+              - button "Change entry status" [ref=e2583] [cursor=pointer]:
+                - img [ref=e2584]
+            - listitem [ref=e2586]:
+              - button [ref=e2587] [cursor=pointer]:
+                - img [ref=e2588]
+            - listitem [ref=e2590]:
+              - link [ref=e2591] [cursor=pointer]:
+                - /url: https://arstechnica.com/gaming/2026/05/psa-the-steam-controllers-magnetic-charger-can-be-a-fire-hazard/
+                - img [ref=e2592]
+      - article "How the global memory chip crunch, driven by AI demand, is hurting China's car industry, squeezing automakers already hit by a price war and razor-thin margins (Nikkei Asia)" [ref=e2594]:
+        - generic [ref=e2595]:
+          - heading "How the global memory chip crunch, driven by AI demand, is hurting China's car industry, squeezing automakers already hit by a price war and razor-thin margins (Nikkei Asia)" [level=2] [ref=e2596]:
+            - link "How the global memory chip crunch, driven by AI demand, is hurting China's car industry, squeezing automakers already hit by a price war and razor-thin margins (Nikkei Asia)" [ref=e2597] [cursor=pointer]:
+              - /url: /history/entry/13249
+          - link "Tech News" [ref=e2599] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2600]:
+          - list [ref=e2601]:
+            - listitem [ref=e2602]:
+              - link "Techmeme" [ref=e2603] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e2604]:
+              - time [ref=e2605]: yesterday
+          - list [ref=e2606]:
+            - listitem [ref=e2607]:
+              - button "Change entry status" [ref=e2608] [cursor=pointer]:
+                - img [ref=e2609]
+            - listitem [ref=e2611]:
+              - button [ref=e2612] [cursor=pointer]:
+                - img [ref=e2613]
+            - listitem [ref=e2615]:
+              - link [ref=e2616] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p19#a260522p19
+                - img [ref=e2617]
+      - article "NASA undertakes major reorganization to reduce bureaucracy and move faster" [ref=e2619]:
+        - generic [ref=e2620]:
+          - heading "NASA undertakes major reorganization to reduce bureaucracy and move faster" [level=2] [ref=e2621]:
+            - link "NASA undertakes major reorganization to reduce bureaucracy and move faster" [ref=e2622] [cursor=pointer]:
+              - /url: /history/entry/13244
+          - link "Tech News" [ref=e2624] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2625]:
+          - list [ref=e2626]:
+            - listitem [ref=e2627]:
+              - link "Ars Technica" [ref=e2628] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e2629]:
+              - time [ref=e2630]: yesterday
+          - list [ref=e2631]:
+            - listitem [ref=e2632]:
+              - button "Change entry status" [ref=e2633] [cursor=pointer]:
+                - img [ref=e2634]
+            - listitem [ref=e2636]:
+              - button [ref=e2637] [cursor=pointer]:
+                - img [ref=e2638]
+            - listitem [ref=e2640]:
+              - link [ref=e2641] [cursor=pointer]:
+                - /url: https://arstechnica.com/space/2026/05/to-achieve-major-goals-nasa-seeks-to-streamline-its-organization/
+                - img [ref=e2642]
+            - listitem [ref=e2644]:
+              - link "View Comments" [ref=e2645] [cursor=pointer]:
+                - /url: https://arstechnica.com/space/2026/05/to-achieve-major-goals-nasa-seeks-to-streamline-its-organization/#comments
+                - img [ref=e2646]
+      - article "Using Brain Waves to Translate Thoughts into Pictures" [ref=e2648]:
+        - generic [ref=e2649]:
+          - heading "Using Brain Waves to Translate Thoughts into Pictures" [level=2] [ref=e2650]:
+            - link "Using Brain Waves to Translate Thoughts into Pictures" [ref=e2651] [cursor=pointer]:
+              - /url: /history/entry/13236
+          - link "Art & Culture" [ref=e2653] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e2654]:
+          - list [ref=e2655]:
+            - listitem [ref=e2656]:
+              - link "Nautilus" [ref=e2657] [cursor=pointer]:
+                - /url: /feed/5/entries
+              - text: "|"
+            - listitem [ref=e2658]:
+              - time [ref=e2659]: yesterday
+          - list [ref=e2660]:
+            - listitem [ref=e2661]:
+              - button "Change entry status" [ref=e2662] [cursor=pointer]:
+                - img [ref=e2663]
+            - listitem [ref=e2665]:
+              - button [ref=e2666] [cursor=pointer]:
+                - img [ref=e2667]
+            - listitem [ref=e2669]:
+              - link [ref=e2670] [cursor=pointer]:
+                - /url: https://nautil.us/using-brain-waves-to-translate-thoughts-into-pictures-1281151/
+                - img [ref=e2671]
+    - generic [ref=e2674]:
+      - generic [ref=e2675]:
+        - generic [ref=e2676]: « First
+        - generic [ref=e2677]: ‹ Previous
+      - link "Back to top" [ref=e2678] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=e2679]
+        - text: Back to top
+      - generic [ref=e2681]:
+        - generic [ref=e2682]:
+          - link "Next" [ref=e2683] [cursor=pointer]:
+            - /url: /history?offset=100
+          - text: ›
+        - generic [ref=e2684]:
+          - link "Last" [ref=e2685] [cursor=pointer]:
+            - /url: /history?offset=13000
+          - text: »

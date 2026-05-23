@@ -1,0 +1,2960 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - navigation [ref=e4]:
+      - list [ref=e5]:
+        - 'listitem "Keyboard Shortcut: g u" [ref=e6] [cursor=pointer]':
+          - link "Unread, 28 unread entries" [ref=e7]:
+            - /url: /unread
+            - img [ref=e8]
+            - text: Unread
+            - generic [ref=e10]: (28)
+        - 'listitem "Keyboard Shortcut: g b" [ref=e11] [cursor=pointer]':
+          - link "Starred" [ref=e12]:
+            - /url: /starred
+            - img [ref=e13]
+            - text: Starred
+        - 'listitem "Keyboard Shortcut: g h" [ref=e15] [cursor=pointer]':
+          - link "History" [ref=e16]:
+            - /url: /history
+            - img [ref=e17]
+            - text: History
+        - 'listitem "Keyboard Shortcut: g f" [ref=e19] [cursor=pointer]':
+          - link "Feeds" [ref=e20]:
+            - /url: /feeds
+            - img [ref=e21]
+            - text: Feeds
+        - 'listitem "Keyboard Shortcut: g c" [ref=e23] [cursor=pointer]':
+          - link "Categories" [ref=e24]:
+            - /url: /categories
+            - img [ref=e25]
+            - text: Categories
+        - 'listitem "Keyboard Shortcut: /" [ref=e27] [cursor=pointer]':
+          - link "Search" [ref=e28]:
+            - /url: /search
+            - img [ref=e29]
+            - text: Search
+        - 'listitem "Keyboard Shortcut: g s" [ref=e31] [cursor=pointer]':
+          - link "Settings" [ref=e32]:
+            - /url: /settings
+            - img [ref=e33]
+            - text: Settings
+        - listitem [ref=e35] [cursor=pointer]:
+          - link "Logout" [ref=e36]:
+            - /url: /logout
+            - img [ref=e37]
+            - text: Logout
+  - region "Search Results (2504)"
+  - main [ref=e39]:
+    - search [ref=e40]:
+      - form [ref=e41]:
+        - generic [ref=e42]:
+          - searchbox "Search" [ref=e43]: AI
+          - button "Search" [ref=e44] [cursor=pointer]
+        - generic [ref=e45] [cursor=pointer]:
+          - checkbox "Show only unread entries" [ref=e46]
+          - text: Show only unread entries
+    - text: « ‹ › »
+    - generic [ref=e47]:
+      - article "Techmeme Q&A with Sundar Pichai on the future of Google Search, Google's place in the AI race, public skepticism toward AI, AI agents, AI safety, TPUs, and more (New York Times)" [ref=e48]:
+        - generic [ref=e49]:
+          - heading "Techmeme Q&A with Sundar Pichai on the future of Google Search, Google's place in the AI race, public skepticism toward AI, AI agents, AI safety, TPUs, and more (New York Times)" [level=2] [ref=e50]:
+            - link "Techmeme Q&A with Sundar Pichai on the future of Google Search, Google's place in the AI race, public skepticism toward AI, AI agents, AI safety, TPUs, and more (New York Times)" [ref=e51] [cursor=pointer]:
+              - /url: /search/entry/13342?q=AI
+              - img "Techmeme" [ref=e52]
+              - text: Q&A with Sundar Pichai on the future of Google Search, Google's place in the AI race, public skepticism toward AI, AI agents, AI safety, TPUs, and more (New York Times)
+          - link "Tech News" [ref=e54] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e55]:
+          - list [ref=e56]:
+            - listitem [ref=e57]:
+              - link "Techmeme" [ref=e58] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e59]:
+              - time [ref=e60]: 11 hours ago
+          - list [ref=e61]:
+            - listitem [ref=e62]:
+              - button "Change entry status" [ref=e63] [cursor=pointer]:
+                - img [ref=e64]
+            - listitem [ref=e66]:
+              - button [ref=e67] [cursor=pointer]:
+                - img [ref=e68]
+            - listitem [ref=e70]:
+              - link [ref=e71] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260523/p4#a260523p4
+                - img [ref=e72]
+      - article "Techmeme A look at a new class of jobs created by AI companies, including AI storytellers or \"evangelists\", forward deployed engineers, AI chiefs, and AI gig workers (Brent D. Griffiths/Business Insider)" [ref=e74]:
+        - generic [ref=e75]:
+          - heading "Techmeme A look at a new class of jobs created by AI companies, including AI storytellers or \"evangelists\", forward deployed engineers, AI chiefs, and AI gig workers (Brent D. Griffiths/Business Insider)" [level=2] [ref=e76]:
+            - link "Techmeme A look at a new class of jobs created by AI companies, including AI storytellers or \"evangelists\", forward deployed engineers, AI chiefs, and AI gig workers (Brent D. Griffiths/Business Insider)" [ref=e77] [cursor=pointer]:
+              - /url: /search/entry/12213?q=AI
+              - img "Techmeme" [ref=e78]
+              - text: A look at a new class of jobs created by AI companies, including AI storytellers or "evangelists", forward deployed engineers, AI chiefs, and AI gig workers (Brent D. Griffiths/Business Insider)
+          - link "Tech News" [ref=e80] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e81]:
+          - list [ref=e82]:
+            - listitem [ref=e83]:
+              - link "Techmeme" [ref=e84] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e85]:
+              - time [ref=e86]: 5 days ago
+          - list [ref=e87]:
+            - listitem [ref=e88]:
+              - button "Change entry status" [ref=e89] [cursor=pointer]:
+                - img [ref=e90]
+            - listitem [ref=e92]:
+              - button [ref=e93] [cursor=pointer]:
+                - img [ref=e94]
+            - listitem [ref=e96]:
+              - link [ref=e97] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260518/p9#a260518p9
+                - img [ref=e98]
+      - article "Techmeme AMD says its Mac Mini-sized Ryzen AI Halo PC starts at $3,999 with Ryzen AI Max 300 chips, for pre-order in June, and unveils AI Max 400 chips, available in Q3 (Devindra Hardawar/Engadget)" [ref=e100]:
+        - generic [ref=e101]:
+          - heading "Techmeme AMD says its Mac Mini-sized Ryzen AI Halo PC starts at $3,999 with Ryzen AI Max 300 chips, for pre-order in June, and unveils AI Max 400 chips, available in Q3 (Devindra Hardawar/Engadget)" [level=2] [ref=e102]:
+            - link "Techmeme AMD says its Mac Mini-sized Ryzen AI Halo PC starts at $3,999 with Ryzen AI Max 300 chips, for pre-order in June, and unveils AI Max 400 chips, available in Q3 (Devindra Hardawar/Engadget)" [ref=e103] [cursor=pointer]:
+              - /url: /search/entry/12875?q=AI
+              - img "Techmeme" [ref=e104]
+              - text: AMD says its Mac Mini-sized Ryzen AI Halo PC starts at $3,999 with Ryzen AI Max 300 chips, for pre-order in June, and unveils AI Max 400 chips, available in Q3 (Devindra Hardawar/Engadget)
+          - link "Tech News" [ref=e106] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e107]:
+          - list [ref=e108]:
+            - listitem [ref=e109]:
+              - link "Techmeme" [ref=e110] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e111]:
+              - time [ref=e112]: 2 days ago
+          - list [ref=e113]:
+            - listitem [ref=e114]:
+              - button "Change entry status" [ref=e115] [cursor=pointer]:
+                - img [ref=e116]
+            - listitem [ref=e118]:
+              - button [ref=e119] [cursor=pointer]:
+                - img [ref=e120]
+            - listitem [ref=e122]:
+              - link [ref=e123] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260520/p57#a260520p57
+                - img [ref=e124]
+      - article "Techmeme Higgsfield AI premieres Hell Grind, a 95-minute fully AI-generated film, at Cannes and says it took two weeks and cost $500K to make, of which $400K was on AI (Isabelle Bousquette/Wall Street Journal)" [ref=e126]:
+        - generic [ref=e127]:
+          - heading "Techmeme Higgsfield AI premieres Hell Grind, a 95-minute fully AI-generated film, at Cannes and says it took two weeks and cost $500K to make, of which $400K was on AI (Isabelle Bousquette/Wall Street Journal)" [level=2] [ref=e128]:
+            - link "Techmeme Higgsfield AI premieres Hell Grind, a 95-minute fully AI-generated film, at Cannes and says it took two weeks and cost $500K to make, of which $400K was on AI (Isabelle Bousquette/Wall Street Journal)" [ref=e129] [cursor=pointer]:
+              - /url: /search/entry/12925?q=AI
+              - img "Techmeme" [ref=e130]
+              - text: Higgsfield AI premieres Hell Grind, a 95-minute fully AI-generated film, at Cannes and says it took two weeks and cost $500K to make, of which $400K was on AI (Isabelle Bousquette/Wall Street Journal)
+          - link "Tech News" [ref=e132] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e133]:
+          - list [ref=e134]:
+            - listitem [ref=e135]:
+              - link "Techmeme" [ref=e136] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e137]:
+              - time [ref=e138]: 2 days ago
+          - list [ref=e139]:
+            - listitem [ref=e140]:
+              - button "Change entry status" [ref=e141] [cursor=pointer]:
+                - img [ref=e142]
+            - listitem [ref=e144]:
+              - button [ref=e145] [cursor=pointer]:
+                - img [ref=e146]
+            - listitem [ref=e148]:
+              - link [ref=e149] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260521/p12#a260521p12
+                - img [ref=e150]
+      - article "Techmeme Q&A with Harvey CEO Winston Weinberg on launching the legal AI startup in 2022, how AI could shake up law firm business models, legal AI competition, and more (George Hammond/Financial Times)" [ref=e152]:
+        - generic [ref=e153]:
+          - heading "Techmeme Q&A with Harvey CEO Winston Weinberg on launching the legal AI startup in 2022, how AI could shake up law firm business models, legal AI competition, and more (George Hammond/Financial Times)" [level=2] [ref=e154]:
+            - link "Techmeme Q&A with Harvey CEO Winston Weinberg on launching the legal AI startup in 2022, how AI could shake up law firm business models, legal AI competition, and more (George Hammond/Financial Times)" [ref=e155] [cursor=pointer]:
+              - /url: /search/entry/12669?q=AI
+              - img "Techmeme" [ref=e156]
+              - text: Q&A with Harvey CEO Winston Weinberg on launching the legal AI startup in 2022, how AI could shake up law firm business models, legal AI competition, and more (George Hammond/Financial Times)
+          - link "Tech News" [ref=e158] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e159]:
+          - list [ref=e160]:
+            - listitem [ref=e161]:
+              - link "Techmeme" [ref=e162] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e163]:
+              - time [ref=e164]: 3 days ago
+          - list [ref=e165]:
+            - listitem [ref=e166]:
+              - button "Change entry status" [ref=e167] [cursor=pointer]:
+                - img [ref=e168]
+            - listitem [ref=e170]:
+              - button [ref=e171] [cursor=pointer]:
+                - img [ref=e172]
+            - listitem [ref=e174]:
+              - link [ref=e175] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260520/p12#a260520p12
+                - img [ref=e176]
+      - article "Techmeme Singapore announces a National AI Partnership with Google and an MoU with OpenAI, which will set up an AI lab and commit $234M+ to the city-state's AI ecosystem (Dylan Butts/CNBC)" [ref=e178]:
+        - generic [ref=e179]:
+          - heading "Techmeme Singapore announces a National AI Partnership with Google and an MoU with OpenAI, which will set up an AI lab and commit $234M+ to the city-state's AI ecosystem (Dylan Butts/CNBC)" [level=2] [ref=e180]:
+            - link "Techmeme Singapore announces a National AI Partnership with Google and an MoU with OpenAI, which will set up an AI lab and commit $234M+ to the city-state's AI ecosystem (Dylan Butts/CNBC)" [ref=e181] [cursor=pointer]:
+              - /url: /search/entry/12658?q=AI
+              - img "Techmeme" [ref=e182]
+              - text: Singapore announces a National AI Partnership with Google and an MoU with OpenAI, which will set up an AI lab and commit $234M+ to the city-state's AI ecosystem (Dylan Butts/CNBC)
+          - link "Tech News" [ref=e184] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e185]:
+          - list [ref=e186]:
+            - listitem [ref=e187]:
+              - link "Techmeme" [ref=e188] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e189]:
+              - time [ref=e190]: 3 days ago
+          - list [ref=e191]:
+            - listitem [ref=e192]:
+              - button "Change entry status" [ref=e193] [cursor=pointer]:
+                - img [ref=e194]
+            - listitem [ref=e196]:
+              - button [ref=e197] [cursor=pointer]:
+                - img [ref=e198]
+            - listitem [ref=e200]:
+              - link [ref=e201] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260520/p3#a260520p3
+                - img [ref=e202]
+      - article "Techdirt. AI Fabricated Quotes In A Book About AI Undermining Truth. The Author Says This Proves His Point." [ref=e204]:
+        - generic [ref=e205]:
+          - heading "Techdirt. AI Fabricated Quotes In A Book About AI Undermining Truth. The Author Says This Proves His Point." [level=2] [ref=e206]:
+            - link "Techdirt. AI Fabricated Quotes In A Book About AI Undermining Truth. The Author Says This Proves His Point." [ref=e207] [cursor=pointer]:
+              - /url: /search/entry/13021?q=AI
+              - img "Techdirt." [ref=e208]
+              - text: AI Fabricated Quotes In A Book About AI Undermining Truth. The Author Says This Proves His Point.
+          - link "Tech News" [ref=e210] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e211]:
+          - list [ref=e212]:
+            - listitem [ref=e213]:
+              - link "Techdirt." [ref=e214] [cursor=pointer]:
+                - /url: /feed/43/entries
+              - text: "|"
+            - listitem [ref=e215]:
+              - time [ref=e216]: yesterday
+          - list [ref=e217]:
+            - listitem [ref=e218]:
+              - button "Change entry status" [ref=e219] [cursor=pointer]:
+                - img [ref=e220]
+            - listitem [ref=e222]:
+              - button [ref=e223] [cursor=pointer]:
+                - img [ref=e224]
+            - listitem [ref=e226]:
+              - link [ref=e227] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/21/ai-fabricated-quotes-in-a-book-about-ai-undermining-truth-the-author-says-this-proves-his-point/
+                - img [ref=e228]
+            - listitem [ref=e230]:
+              - link "View Comments" [ref=e231] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/21/ai-fabricated-quotes-in-a-book-about-ai-undermining-truth-the-author-says-this-proves-his-point/#comments
+                - img [ref=e232]
+      - article "Techmeme How Amazon, which took a measured tone to AI, went from an AI also-ran to a real contender, thanks to $200B in spending, custom AI chips, and savvy deals (Tim Higgins/Wall Street Journal)" [ref=e234]:
+        - generic [ref=e235]:
+          - heading "Techmeme How Amazon, which took a measured tone to AI, went from an AI also-ran to a real contender, thanks to $200B in spending, custom AI chips, and savvy deals (Tim Higgins/Wall Street Journal)" [level=2] [ref=e236]:
+            - link "Techmeme How Amazon, which took a measured tone to AI, went from an AI also-ran to a real contender, thanks to $200B in spending, custom AI chips, and savvy deals (Tim Higgins/Wall Street Journal)" [ref=e237] [cursor=pointer]:
+              - /url: /search/entry/12227?q=AI
+              - img "Techmeme" [ref=e238]
+              - text: How Amazon, which took a measured tone to AI, went from an AI also-ran to a real contender, thanks to $200B in spending, custom AI chips, and savvy deals (Tim Higgins/Wall Street Journal)
+          - link "Tech News" [ref=e240] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e241]:
+          - list [ref=e242]:
+            - listitem [ref=e243]:
+              - link "Techmeme" [ref=e244] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e245]:
+              - time [ref=e246]: 5 days ago
+          - list [ref=e247]:
+            - listitem [ref=e248]:
+              - button "Change entry status" [ref=e249] [cursor=pointer]:
+                - img [ref=e250]
+            - listitem [ref=e252]:
+              - button [ref=e253] [cursor=pointer]:
+                - img [ref=e254]
+            - listitem [ref=e256]:
+              - link [ref=e257] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260518/p13#a260518p13
+                - img [ref=e258]
+      - 'article "Import AI Import AI 457: AI stuxnet; cursed Muon optimizer; and positive alignment" [ref=e260]':
+        - generic [ref=e261]:
+          - 'heading "Import AI Import AI 457: AI stuxnet; cursed Muon optimizer; and positive alignment" [level=2] [ref=e262]':
+            - 'link "Import AI Import AI 457: AI stuxnet; cursed Muon optimizer; and positive alignment" [ref=e263] [cursor=pointer]':
+              - /url: /search/entry/12283?q=AI
+              - img "Import AI" [ref=e264]
+              - text: "Import AI 457: AI stuxnet; cursed Muon optimizer; and positive alignment"
+          - link "Artificial Intelligence" [ref=e266] [cursor=pointer]:
+            - /url: /category/4/entries
+        - generic [ref=e267]:
+          - list [ref=e268]:
+            - listitem [ref=e269]:
+              - link "Import AI" [ref=e270] [cursor=pointer]:
+                - /url: /feed/26/entries
+              - text: "|"
+            - listitem [ref=e271]:
+              - time [ref=e272]: 5 days ago
+          - list [ref=e273]:
+            - listitem [ref=e274]:
+              - button "Change entry status" [ref=e275] [cursor=pointer]:
+                - img [ref=e276]
+            - listitem [ref=e278]:
+              - button [ref=e279] [cursor=pointer]:
+                - img [ref=e280]
+            - listitem [ref=e282]:
+              - link [ref=e283] [cursor=pointer]:
+                - /url: https://jack-clark.net/2026/05/18/import-ai-457-ai-stuxnet-cursed-muon-optimizer-and-positive-alignment/
+                - img [ref=e284]
+            - listitem [ref=e286]:
+              - link "View Comments" [ref=e287] [cursor=pointer]:
+                - /url: https://jack-clark.net/2026/05/18/import-ai-457-ai-stuxnet-cursed-muon-optimizer-and-positive-alignment/#respond
+                - img [ref=e288]
+      - article "Techmeme A look at a copy of the AI EO that President Trump was expected to sign on Thursday; the unsigned EO emphasized that government AI reviews would be voluntary (Sophia Cai/Politico)" [ref=e290]:
+        - generic [ref=e291]:
+          - heading "Techmeme A look at a copy of the AI EO that President Trump was expected to sign on Thursday; the unsigned EO emphasized that government AI reviews would be voluntary (Sophia Cai/Politico)" [level=2] [ref=e292]:
+            - link "Techmeme A look at a copy of the AI EO that President Trump was expected to sign on Thursday; the unsigned EO emphasized that government AI reviews would be voluntary (Sophia Cai/Politico)" [ref=e293] [cursor=pointer]:
+              - /url: /search/entry/13364?q=AI
+              - img "Techmeme" [ref=e294]
+              - text: A look at a copy of the AI EO that President Trump was expected to sign on Thursday; the unsigned EO emphasized that government AI reviews would be voluntary (Sophia Cai/Politico)
+          - link "Tech News" [ref=e296] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e297]:
+          - list [ref=e298]:
+            - listitem [ref=e299]:
+              - link "Techmeme" [ref=e300] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e301]:
+              - time [ref=e302]: 3 hours ago
+          - list [ref=e303]:
+            - listitem [ref=e304]:
+              - button "Change entry status" [ref=e305] [cursor=pointer]:
+                - img [ref=e306]
+            - listitem [ref=e308]:
+              - button [ref=e309] [cursor=pointer]:
+                - img [ref=e310]
+            - listitem [ref=e312]:
+              - link [ref=e313] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260523/p7#a260523p7
+                - img [ref=e314]
+      - article "Techmeme Modal Labs, which offers a serverless cloud platform to build AI apps and run AI inference, raised a $355M Series C at a $4.65B valuation, up from $1.1B in 2025 (Deepa Seetharaman/Reuters)" [ref=e316]:
+        - generic [ref=e317]:
+          - heading "Techmeme Modal Labs, which offers a serverless cloud platform to build AI apps and run AI inference, raised a $355M Series C at a $4.65B valuation, up from $1.1B in 2025 (Deepa Seetharaman/Reuters)" [level=2] [ref=e318]:
+            - link "Techmeme Modal Labs, which offers a serverless cloud platform to build AI apps and run AI inference, raised a $355M Series C at a $4.65B valuation, up from $1.1B in 2025 (Deepa Seetharaman/Reuters)" [ref=e319] [cursor=pointer]:
+              - /url: /search/entry/13034?q=AI
+              - img "Techmeme" [ref=e320]
+              - text: Modal Labs, which offers a serverless cloud platform to build AI apps and run AI inference, raised a $355M Series C at a $4.65B valuation, up from $1.1B in 2025 (Deepa Seetharaman/Reuters)
+          - link "Tech News" [ref=e322] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e323]:
+          - list [ref=e324]:
+            - listitem [ref=e325]:
+              - link "Techmeme" [ref=e326] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e327]:
+              - time [ref=e328]: yesterday
+          - list [ref=e329]:
+            - listitem [ref=e330]:
+              - button "Change entry status" [ref=e331] [cursor=pointer]:
+                - img [ref=e332]
+            - listitem [ref=e334]:
+              - button [ref=e335] [cursor=pointer]:
+                - img [ref=e336]
+            - listitem [ref=e338]:
+              - link [ref=e339] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260521/p37#a260521p37
+                - img [ref=e340]
+      - 'article "Techmeme Zero2IPO Research: Chinese AI startups raised $16.2B in Q1 2026, up 185% YoY, led by top AI labs including Moonshot, Z.ai, and MiniMax (Karen Tian/South China Morning Post)" [ref=e342]':
+        - generic [ref=e343]:
+          - 'heading "Techmeme Zero2IPO Research: Chinese AI startups raised $16.2B in Q1 2026, up 185% YoY, led by top AI labs including Moonshot, Z.ai, and MiniMax (Karen Tian/South China Morning Post)" [level=2] [ref=e344]':
+            - 'link "Techmeme Zero2IPO Research: Chinese AI startups raised $16.2B in Q1 2026, up 185% YoY, led by top AI labs including Moonshot, Z.ai, and MiniMax (Karen Tian/South China Morning Post)" [ref=e345] [cursor=pointer]':
+              - /url: /search/entry/13229?q=AI
+              - img "Techmeme" [ref=e346]
+              - text: "Zero2IPO Research: Chinese AI startups raised $16.2B in Q1 2026, up 185% YoY, led by top AI labs including Moonshot, Z.ai, and MiniMax (Karen Tian/South China Morning Post)"
+          - link "Tech News" [ref=e348] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e349]:
+          - list [ref=e350]:
+            - listitem [ref=e351]:
+              - link "Techmeme" [ref=e352] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e353]:
+              - time [ref=e354]: yesterday
+          - list [ref=e355]:
+            - listitem [ref=e356]:
+              - button "Change entry status" [ref=e357] [cursor=pointer]:
+                - img [ref=e358]
+            - listitem [ref=e360]:
+              - button [ref=e361] [cursor=pointer]:
+                - img [ref=e362]
+            - listitem [ref=e364]:
+              - link [ref=e365] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p16#a260522p16
+                - img [ref=e366]
+      - article "Techmeme AMD CEO Lisa Su projects the CPU market will grow over 35% annually through 2031, up from 3% to 4% historically, driven by AI inference and agentic AI demand (Cheng Ting-Fang/Nikkei Asia)" [ref=e368]:
+        - generic [ref=e369]:
+          - heading "Techmeme AMD CEO Lisa Su projects the CPU market will grow over 35% annually through 2031, up from 3% to 4% historically, driven by AI inference and agentic AI demand (Cheng Ting-Fang/Nikkei Asia)" [level=2] [ref=e370]:
+            - link "Techmeme AMD CEO Lisa Su projects the CPU market will grow over 35% annually through 2031, up from 3% to 4% historically, driven by AI inference and agentic AI demand (Cheng Ting-Fang/Nikkei Asia)" [ref=e371] [cursor=pointer]:
+              - /url: /search/entry/13137?q=AI
+              - img "Techmeme" [ref=e372]
+              - text: AMD CEO Lisa Su projects the CPU market will grow over 35% annually through 2031, up from 3% to 4% historically, driven by AI inference and agentic AI demand (Cheng Ting-Fang/Nikkei Asia)
+          - link "Tech News" [ref=e374] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e375]:
+          - list [ref=e376]:
+            - listitem [ref=e377]:
+              - link "Techmeme" [ref=e378] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e379]:
+              - time [ref=e380]: yesterday
+          - list [ref=e381]:
+            - listitem [ref=e382]:
+              - button "Change entry status" [ref=e383] [cursor=pointer]:
+                - img [ref=e384]
+            - listitem [ref=e386]:
+              - button [ref=e387] [cursor=pointer]:
+                - img [ref=e388]
+            - listitem [ref=e390]:
+              - link [ref=e391] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p6#a260522p6
+                - img [ref=e392]
+      - 'article "Techmeme Sources: David Sacks told President Trump that federal reviews of AI models before release would slow down innovation and hurt the US in its AI race with China (Politico)" [ref=e394]':
+        - generic [ref=e395]:
+          - 'heading "Techmeme Sources: David Sacks told President Trump that federal reviews of AI models before release would slow down innovation and hurt the US in its AI race with China (Politico)" [level=2] [ref=e396]':
+            - 'link "Techmeme Sources: David Sacks told President Trump that federal reviews of AI models before release would slow down innovation and hurt the US in its AI race with China (Politico)" [ref=e397] [cursor=pointer]':
+              - /url: /search/entry/13111?q=AI
+              - img "Techmeme" [ref=e398]
+              - text: "Sources: David Sacks told President Trump that federal reviews of AI models before release would slow down innovation and hurt the US in its AI race with China (Politico)"
+          - link "Tech News" [ref=e400] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e401]:
+          - list [ref=e402]:
+            - listitem [ref=e403]:
+              - link "Techmeme" [ref=e404] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e405]:
+              - time [ref=e406]: yesterday
+          - list [ref=e407]:
+            - listitem [ref=e408]:
+              - button "Change entry status" [ref=e409] [cursor=pointer]:
+                - img [ref=e410]
+            - listitem [ref=e412]:
+              - button [ref=e413] [cursor=pointer]:
+                - img [ref=e414]
+            - listitem [ref=e416]:
+              - link [ref=e417] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p2#a260522p2
+                - img [ref=e418]
+      - article "Healthcare IT Today Bonus Features – May 17, 2026 – Just 59% of healthcare orgs track the performance of their AI agents, 60% of nurses lack confidence in their org’s AI oversight, plus 31 more stories" [ref=e420]:
+        - generic [ref=e421]:
+          - heading "Healthcare IT Today Bonus Features – May 17, 2026 – Just 59% of healthcare orgs track the performance of their AI agents, 60% of nurses lack confidence in their org’s AI oversight, plus 31 more stories" [level=2] [ref=e422]:
+            - link "Healthcare IT Today Bonus Features – May 17, 2026 – Just 59% of healthcare orgs track the performance of their AI agents, 60% of nurses lack confidence in their org’s AI oversight, plus 31 more stories" [ref=e423] [cursor=pointer]:
+              - /url: /search/entry/12158?q=AI
+              - img "Healthcare IT Today" [ref=e424]
+              - text: Bonus Features – May 17, 2026 – Just 59% of healthcare orgs track the performance of their AI agents, 60% of nurses lack confidence in their org’s AI oversight, plus 31 more stories
+          - link "Healthcare" [ref=e426] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e427]:
+          - list [ref=e428]:
+            - listitem [ref=e429]:
+              - link "Healthcare IT Today" [ref=e430] [cursor=pointer]:
+                - /url: /feed/52/entries
+              - text: "|"
+            - listitem [ref=e431]:
+              - time [ref=e432]: 6 days ago
+          - list [ref=e433]:
+            - listitem [ref=e434]:
+              - button "Change entry status" [ref=e435] [cursor=pointer]:
+                - img [ref=e436]
+            - listitem [ref=e438]:
+              - button [ref=e439] [cursor=pointer]:
+                - img [ref=e440]
+            - listitem [ref=e442]:
+              - link [ref=e443] [cursor=pointer]:
+                - /url: https://www.healthcareittoday.com/2026/05/17/bonus-features-may-17-2026-just-59-of-healthcare-orgs-track-the-performance-of-their-ai-agents-60-of-nurses-lack-confidence-in-their-orgs-ai-oversight-plus-31-more-stories/
+                - img [ref=e444]
+      - article "Techmeme Google says it is testing new ad formats in search results and AI Mode, including Conversational Discovery ads, Highlighted Answers, and AI-powered Shopping ads (Anu Adegbola/Search Engine Land)" [ref=e446]:
+        - generic [ref=e447]:
+          - heading "Techmeme Google says it is testing new ad formats in search results and AI Mode, including Conversational Discovery ads, Highlighted Answers, and AI-powered Shopping ads (Anu Adegbola/Search Engine Land)" [level=2] [ref=e448]:
+            - link "Techmeme Google says it is testing new ad formats in search results and AI Mode, including Conversational Discovery ads, Highlighted Answers, and AI-powered Shopping ads (Anu Adegbola/Search Engine Land)" [ref=e449] [cursor=pointer]:
+              - /url: /search/entry/12794?q=AI
+              - img "Techmeme" [ref=e450]
+              - text: Google says it is testing new ad formats in search results and AI Mode, including Conversational Discovery ads, Highlighted Answers, and AI-powered Shopping ads (Anu Adegbola/Search Engine Land)
+          - link "Tech News" [ref=e452] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e453]:
+          - list [ref=e454]:
+            - listitem [ref=e455]:
+              - link "Techmeme" [ref=e456] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e457]:
+              - time [ref=e458]: 2 days ago
+          - list [ref=e459]:
+            - listitem [ref=e460]:
+              - button "Change entry status" [ref=e461] [cursor=pointer]:
+                - img [ref=e462]
+            - listitem [ref=e464]:
+              - button [ref=e465] [cursor=pointer]:
+                - img [ref=e466]
+            - listitem [ref=e468]:
+              - link [ref=e469] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260520/p41#a260520p41
+                - img [ref=e470]
+      - article "Techmeme Gavin Newsom signs an EO mandating state agencies work with the AI industry and others to study subsidies for companies that don't replace workers with AI (Cecilia Kang/New York Times)" [ref=e472]:
+        - generic [ref=e473]:
+          - heading "Techmeme Gavin Newsom signs an EO mandating state agencies work with the AI industry and others to study subsidies for companies that don't replace workers with AI (Cecilia Kang/New York Times)" [level=2] [ref=e474]:
+            - link "Techmeme Gavin Newsom signs an EO mandating state agencies work with the AI industry and others to study subsidies for companies that don't replace workers with AI (Cecilia Kang/New York Times)" [ref=e475] [cursor=pointer]:
+              - /url: /search/entry/13033?q=AI
+              - img "Techmeme" [ref=e476]
+              - text: Gavin Newsom signs an EO mandating state agencies work with the AI industry and others to study subsidies for companies that don't replace workers with AI (Cecilia Kang/New York Times)
+          - link "Tech News" [ref=e478] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e479]:
+          - list [ref=e480]:
+            - listitem [ref=e481]:
+              - link "Techmeme" [ref=e482] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e483]:
+              - time [ref=e484]: yesterday
+          - list [ref=e485]:
+            - listitem [ref=e486]:
+              - button "Change entry status" [ref=e487] [cursor=pointer]:
+                - img [ref=e488]
+            - listitem [ref=e490]:
+              - button [ref=e491] [cursor=pointer]:
+                - img [ref=e492]
+            - listitem [ref=e494]:
+              - link [ref=e495] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260521/p36#a260521p36
+                - img [ref=e496]
+      - article "Techmeme Hark, founded by Figure AI CEO Brett Adcock to build AI-powered devices, raised a $700M+ Series A led by Parkway Venture at a $6B post-money valuation (Samantha Kelly/Bloomberg)" [ref=e498]:
+        - generic [ref=e499]:
+          - heading "Techmeme Hark, founded by Figure AI CEO Brett Adcock to build AI-powered devices, raised a $700M+ Series A led by Parkway Venture at a $6B post-money valuation (Samantha Kelly/Bloomberg)" [level=2] [ref=e500]:
+            - link "Techmeme Hark, founded by Figure AI CEO Brett Adcock to build AI-powered devices, raised a $700M+ Series A led by Parkway Venture at a $6B post-money valuation (Samantha Kelly/Bloomberg)" [ref=e501] [cursor=pointer]:
+              - /url: /search/entry/12958?q=AI
+              - img "Techmeme" [ref=e502]
+              - text: Hark, founded by Figure AI CEO Brett Adcock to build AI-powered devices, raised a $700M+ Series A led by Parkway Venture at a $6B post-money valuation (Samantha Kelly/Bloomberg)
+          - link "Tech News" [ref=e504] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e505]:
+          - list [ref=e506]:
+            - listitem [ref=e507]:
+              - link "Techmeme" [ref=e508] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e509]:
+              - time [ref=e510]: 2 days ago
+          - list [ref=e511]:
+            - listitem [ref=e512]:
+              - button "Change entry status" [ref=e513] [cursor=pointer]:
+                - img [ref=e514]
+            - listitem [ref=e516]:
+              - button [ref=e517] [cursor=pointer]:
+                - img [ref=e518]
+            - listitem [ref=e520]:
+              - link [ref=e521] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260521/p21#a260521p21
+                - img [ref=e522]
+      - article "Techmeme Google restructures its AI plans, introducing a $100/month AI Ultra plan for developers and cutting the top-tier Ultra subscription from $250 to $200/month (Lance Whitney/ZDNET)" [ref=e524]:
+        - generic [ref=e525]:
+          - heading "Techmeme Google restructures its AI plans, introducing a $100/month AI Ultra plan for developers and cutting the top-tier Ultra subscription from $250 to $200/month (Lance Whitney/ZDNET)" [level=2] [ref=e526]:
+            - link "Techmeme Google restructures its AI plans, introducing a $100/month AI Ultra plan for developers and cutting the top-tier Ultra subscription from $250 to $200/month (Lance Whitney/ZDNET)" [ref=e527] [cursor=pointer]:
+              - /url: /search/entry/12558?q=AI
+              - img "Techmeme" [ref=e528]
+              - text: Google restructures its AI plans, introducing a $100/month AI Ultra plan for developers and cutting the top-tier Ultra subscription from $250 to $200/month (Lance Whitney/ZDNET)
+          - link "Tech News" [ref=e530] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e531]:
+          - list [ref=e532]:
+            - listitem [ref=e533]:
+              - link "Techmeme" [ref=e534] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e535]:
+              - time [ref=e536]: 3 days ago
+          - list [ref=e537]:
+            - listitem [ref=e538]:
+              - button "Change entry status" [ref=e539] [cursor=pointer]:
+                - img [ref=e540]
+            - listitem [ref=e542]:
+              - button [ref=e543] [cursor=pointer]:
+                - img [ref=e544]
+            - listitem [ref=e546]:
+              - link [ref=e547] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260519/p38#a260519p38
+                - img [ref=e548]
+      - article "Techmeme Granta and the Commonwealth Foundation say they can't determine yet if AI was used to write a prize-winning short story after critics pointed to signs of AI use (The Guardian)" [ref=e550]:
+        - generic [ref=e551]:
+          - heading "Techmeme Granta and the Commonwealth Foundation say they can't determine yet if AI was used to write a prize-winning short story after critics pointed to signs of AI use (The Guardian)" [level=2] [ref=e552]:
+            - link "Techmeme Granta and the Commonwealth Foundation say they can't determine yet if AI was used to write a prize-winning short story after critics pointed to signs of AI use (The Guardian)" [ref=e553] [cursor=pointer]:
+              - /url: /search/entry/12815?q=AI
+              - img "Techmeme" [ref=e554]
+              - text: Granta and the Commonwealth Foundation say they can't determine yet if AI was used to write a prize-winning short story after critics pointed to signs of AI use (The Guardian)
+          - link "Tech News" [ref=e556] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e557]:
+          - list [ref=e558]:
+            - listitem [ref=e559]:
+              - link "Techmeme" [ref=e560] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e561]:
+              - time [ref=e562]: 2 days ago
+          - list [ref=e563]:
+            - listitem [ref=e564]:
+              - button "Change entry status" [ref=e565] [cursor=pointer]:
+                - img [ref=e566]
+            - listitem [ref=e568]:
+              - button [ref=e569] [cursor=pointer]:
+                - img [ref=e570]
+            - listitem [ref=e572]:
+              - link [ref=e573] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260520/p42#a260520p42
+                - img [ref=e574]
+      - article "Techmeme Vietnam introduces Decree 142 to implement its AI law, requiring companies to classify AI models by risk level, label deepfakes, and disclose chatbot use (Lien Hoang/Nikkei Asia)" [ref=e576]:
+        - generic [ref=e577]:
+          - heading "Techmeme Vietnam introduces Decree 142 to implement its AI law, requiring companies to classify AI models by risk level, label deepfakes, and disclose chatbot use (Lien Hoang/Nikkei Asia)" [level=2] [ref=e578]:
+            - link "Techmeme Vietnam introduces Decree 142 to implement its AI law, requiring companies to classify AI models by risk level, label deepfakes, and disclose chatbot use (Lien Hoang/Nikkei Asia)" [ref=e579] [cursor=pointer]:
+              - /url: /search/entry/12662?q=AI
+              - img "Techmeme" [ref=e580]
+              - text: Vietnam introduces Decree 142 to implement its AI law, requiring companies to classify AI models by risk level, label deepfakes, and disclose chatbot use (Lien Hoang/Nikkei Asia)
+          - link "Tech News" [ref=e582] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e583]:
+          - list [ref=e584]:
+            - listitem [ref=e585]:
+              - link "Techmeme" [ref=e586] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e587]:
+              - time [ref=e588]: 3 days ago
+          - list [ref=e589]:
+            - listitem [ref=e590]:
+              - button "Change entry status" [ref=e591] [cursor=pointer]:
+                - img [ref=e592]
+            - listitem [ref=e594]:
+              - button [ref=e595] [cursor=pointer]:
+                - img [ref=e596]
+            - listitem [ref=e598]:
+              - link [ref=e599] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260520/p7#a260520p7
+                - img [ref=e600]
+      - article "Techmeme Q&A with Google SVP James Manyika on AI's ability to automate tasks versus occupations, his optimism about the labor market despite AI-driven layoffs, and more (Casey Newton/Platformer)" [ref=e602]:
+        - generic [ref=e603]:
+          - heading "Techmeme Q&A with Google SVP James Manyika on AI's ability to automate tasks versus occupations, his optimism about the labor market despite AI-driven layoffs, and more (Casey Newton/Platformer)" [level=2] [ref=e604]:
+            - link "Techmeme Q&A with Google SVP James Manyika on AI's ability to automate tasks versus occupations, his optimism about the labor market despite AI-driven layoffs, and more (Casey Newton/Platformer)" [ref=e605] [cursor=pointer]:
+              - /url: /search/entry/12646?q=AI
+              - img "Techmeme" [ref=e606]
+              - text: Q&A with Google SVP James Manyika on AI's ability to automate tasks versus occupations, his optimism about the labor market despite AI-driven layoffs, and more (Casey Newton/Platformer)
+          - link "Tech News" [ref=e608] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e609]:
+          - list [ref=e610]:
+            - listitem [ref=e611]:
+              - link "Techmeme" [ref=e612] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e613]:
+              - time [ref=e614]: 3 days ago
+          - list [ref=e615]:
+            - listitem [ref=e616]:
+              - button "Change entry status" [ref=e617] [cursor=pointer]:
+                - img [ref=e618]
+            - listitem [ref=e620]:
+              - button [ref=e621] [cursor=pointer]:
+                - img [ref=e622]
+            - listitem [ref=e624]:
+              - link [ref=e625] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260519/p76#a260519p76
+                - img [ref=e626]
+      - article "Techmeme Meta begins laying off 8,000 employees, or 10% of staff, in a push to become an AI-first company; another 7,000 workers will be reassigned to AI initiatives (New York Times)" [ref=e628]:
+        - generic [ref=e629]:
+          - heading "Techmeme Meta begins laying off 8,000 employees, or 10% of staff, in a push to become an AI-first company; another 7,000 workers will be reassigned to AI initiatives (New York Times)" [level=2] [ref=e630]:
+            - link "Techmeme Meta begins laying off 8,000 employees, or 10% of staff, in a push to become an AI-first company; another 7,000 workers will be reassigned to AI initiatives (New York Times)" [ref=e631] [cursor=pointer]:
+              - /url: /search/entry/12594?q=AI
+              - img "Techmeme" [ref=e632]
+              - text: Meta begins laying off 8,000 employees, or 10% of staff, in a push to become an AI-first company; another 7,000 workers will be reassigned to AI initiatives (New York Times)
+          - link "Tech News" [ref=e634] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e635]:
+          - list [ref=e636]:
+            - listitem [ref=e637]:
+              - link "Techmeme" [ref=e638] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e639]:
+              - time [ref=e640]: 3 days ago
+          - list [ref=e641]:
+            - listitem [ref=e642]:
+              - button "Change entry status" [ref=e643] [cursor=pointer]:
+                - img [ref=e644]
+            - listitem [ref=e646]:
+              - button [ref=e647] [cursor=pointer]:
+                - img [ref=e648]
+            - listitem [ref=e650]:
+              - link [ref=e651] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260519/p56#a260519p56
+                - img [ref=e652]
+      - article "Techmeme Google unveils Pics, an AI image editor in Workspace that lets users edit specific elements and modify text, rolling out this summer to AI Pro and Ultra users (Mat Smith/Engadget)" [ref=e654]:
+        - generic [ref=e655]:
+          - heading "Techmeme Google unveils Pics, an AI image editor in Workspace that lets users edit specific elements and modify text, rolling out this summer to AI Pro and Ultra users (Mat Smith/Engadget)" [level=2] [ref=e656]:
+            - link "Techmeme Google unveils Pics, an AI image editor in Workspace that lets users edit specific elements and modify text, rolling out this summer to AI Pro and Ultra users (Mat Smith/Engadget)" [ref=e657] [cursor=pointer]:
+              - /url: /search/entry/12591?q=AI
+              - img "Techmeme" [ref=e658]
+              - text: Google unveils Pics, an AI image editor in Workspace that lets users edit specific elements and modify text, rolling out this summer to AI Pro and Ultra users (Mat Smith/Engadget)
+          - link "Tech News" [ref=e660] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e661]:
+          - list [ref=e662]:
+            - listitem [ref=e663]:
+              - link "Techmeme" [ref=e664] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e665]:
+              - time [ref=e666]: 3 days ago
+          - list [ref=e667]:
+            - listitem [ref=e668]:
+              - button "Change entry status" [ref=e669] [cursor=pointer]:
+                - img [ref=e670]
+            - listitem [ref=e672]:
+              - button [ref=e673] [cursor=pointer]:
+                - img [ref=e674]
+            - listitem [ref=e676]:
+              - link [ref=e677] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260519/p53#a260519p53
+                - img [ref=e678]
+      - article "Techmeme Amazon's Alexa+ now produces AI-generated \"podcasts\" on various topics in the US, featuring chats between two AI \"co-hosts\", using content from media outlets (Todd Spangler/Variety)" [ref=e680]:
+        - generic [ref=e681]:
+          - heading "Techmeme Amazon's Alexa+ now produces AI-generated \"podcasts\" on various topics in the US, featuring chats between two AI \"co-hosts\", using content from media outlets (Todd Spangler/Variety)" [level=2] [ref=e682]:
+            - link "Techmeme Amazon's Alexa+ now produces AI-generated \"podcasts\" on various topics in the US, featuring chats between two AI \"co-hosts\", using content from media outlets (Todd Spangler/Variety)" [ref=e683] [cursor=pointer]:
+              - /url: /search/entry/12313?q=AI
+              - img "Techmeme" [ref=e684]
+              - text: Amazon's Alexa+ now produces AI-generated "podcasts" on various topics in the US, featuring chats between two AI "co-hosts", using content from media outlets (Todd Spangler/Variety)
+          - link "Tech News" [ref=e686] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e687]:
+          - list [ref=e688]:
+            - listitem [ref=e689]:
+              - link "Techmeme" [ref=e690] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e691]:
+              - time [ref=e692]: 5 days ago
+          - list [ref=e693]:
+            - listitem [ref=e694]:
+              - button "Change entry status" [ref=e695] [cursor=pointer]:
+                - img [ref=e696]
+            - listitem [ref=e698]:
+              - button [ref=e699] [cursor=pointer]:
+                - img [ref=e700]
+            - listitem [ref=e702]:
+              - link [ref=e703] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260518/p26#a260518p26
+                - img [ref=e704]
+      - article "Techmeme Companies running bug bounty programs are tightening background checks and building AI agents to triage a flood of low-quality reports generated by AI (Jamie John/Financial Times)" [ref=e706]:
+        - generic [ref=e707]:
+          - heading "Techmeme Companies running bug bounty programs are tightening background checks and building AI agents to triage a flood of low-quality reports generated by AI (Jamie John/Financial Times)" [level=2] [ref=e708]:
+            - link "Techmeme Companies running bug bounty programs are tightening background checks and building AI agents to triage a flood of low-quality reports generated by AI (Jamie John/Financial Times)" [ref=e709] [cursor=pointer]:
+              - /url: /search/entry/12212?q=AI
+              - img "Techmeme" [ref=e710]
+              - text: Companies running bug bounty programs are tightening background checks and building AI agents to triage a flood of low-quality reports generated by AI (Jamie John/Financial Times)
+          - link "Tech News" [ref=e712] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e713]:
+          - list [ref=e714]:
+            - listitem [ref=e715]:
+              - link "Techmeme" [ref=e716] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e717]:
+              - time [ref=e718]: 5 days ago
+          - list [ref=e719]:
+            - listitem [ref=e720]:
+              - button "Change entry status" [ref=e721] [cursor=pointer]:
+                - img [ref=e722]
+            - listitem [ref=e724]:
+              - button [ref=e725] [cursor=pointer]:
+                - img [ref=e726]
+            - listitem [ref=e728]:
+              - link [ref=e729] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260518/p8#a260518p8
+                - img [ref=e730]
+      - article "Techdirt. South Africa Used AI To Write Its Now Withdrawn AI Policy. The Citations Were Fake." [ref=e732]:
+        - generic [ref=e733]:
+          - heading "Techdirt. South Africa Used AI To Write Its Now Withdrawn AI Policy. The Citations Were Fake." [level=2] [ref=e734]:
+            - link "Techdirt. South Africa Used AI To Write Its Now Withdrawn AI Policy. The Citations Were Fake." [ref=e735] [cursor=pointer]:
+              - /url: /search/entry/11624?q=AI
+              - img "Techdirt." [ref=e736]
+              - text: South Africa Used AI To Write Its Now Withdrawn AI Policy. The Citations Were Fake.
+          - link "Tech News" [ref=e738] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e739]:
+          - list [ref=e740]:
+            - listitem [ref=e741]:
+              - link "Techdirt." [ref=e742] [cursor=pointer]:
+                - /url: /feed/43/entries
+              - text: "|"
+            - listitem [ref=e743]:
+              - time [ref=e744]: 9 days ago
+          - list [ref=e745]:
+            - listitem [ref=e746]:
+              - button "Change entry status" [ref=e747] [cursor=pointer]:
+                - img [ref=e748]
+            - listitem [ref=e750]:
+              - button [ref=e751] [cursor=pointer]:
+                - img [ref=e752]
+            - listitem [ref=e754]:
+              - link [ref=e755] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/13/south-africa-used-ai-to-write-its-now-withdrawn-ai-policy-the-citations-were-fake/
+                - img [ref=e756]
+            - listitem [ref=e758]:
+              - link "View Comments" [ref=e759] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/13/south-africa-used-ai-to-write-its-now-withdrawn-ai-policy-the-citations-were-fake/#respond
+                - img [ref=e760]
+      - 'article "Techmeme A college senior at Stanford describes how AI changed classes: cheating using AI \"has become omnipresent\" with students \"fudging just about everything\" (Theo Baker/New York Times)" [ref=e762]':
+        - generic [ref=e763]:
+          - 'heading "Techmeme A college senior at Stanford describes how AI changed classes: cheating using AI \"has become omnipresent\" with students \"fudging just about everything\" (Theo Baker/New York Times)" [level=2] [ref=e764]':
+            - 'link "Techmeme A college senior at Stanford describes how AI changed classes: cheating using AI \"has become omnipresent\" with students \"fudging just about everything\" (Theo Baker/New York Times)" [ref=e765] [cursor=pointer]':
+              - /url: /search/entry/12235?q=AI
+              - img "Techmeme" [ref=e766]
+              - text: "A college senior at Stanford describes how AI changed classes: cheating using AI \"has become omnipresent\" with students \"fudging just about everything\" (Theo Baker/New York Times)"
+          - link "Tech News" [ref=e768] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e769]:
+          - list [ref=e770]:
+            - listitem [ref=e771]:
+              - link "Techmeme" [ref=e772] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e773]:
+              - time [ref=e774]: 5 days ago
+          - list [ref=e775]:
+            - listitem [ref=e776]:
+              - button "Change entry status" [ref=e777] [cursor=pointer]:
+                - img [ref=e778]
+            - listitem [ref=e780]:
+              - button [ref=e781] [cursor=pointer]:
+                - img [ref=e782]
+            - listitem [ref=e784]:
+              - link [ref=e785] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260518/p14#a260518p14
+                - img [ref=e786]
+      - article "Techmeme In his weekly Linux kernel post, Linus Torvalds says \"AI tools are great\" but the flood of duplicate AI bug reports has made the security list \"unmanageable\" (Simon Sharwood/The Register)" [ref=e788]:
+        - generic [ref=e789]:
+          - heading "Techmeme In his weekly Linux kernel post, Linus Torvalds says \"AI tools are great\" but the flood of duplicate AI bug reports has made the security list \"unmanageable\" (Simon Sharwood/The Register)" [level=2] [ref=e790]:
+            - link "Techmeme In his weekly Linux kernel post, Linus Torvalds says \"AI tools are great\" but the flood of duplicate AI bug reports has made the security list \"unmanageable\" (Simon Sharwood/The Register)" [ref=e791] [cursor=pointer]:
+              - /url: /search/entry/12214?q=AI
+              - img "Techmeme" [ref=e792]
+              - text: In his weekly Linux kernel post, Linus Torvalds says "AI tools are great" but the flood of duplicate AI bug reports has made the security list "unmanageable" (Simon Sharwood/The Register)
+          - link "Tech News" [ref=e794] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e795]:
+          - list [ref=e796]:
+            - listitem [ref=e797]:
+              - link "Techmeme" [ref=e798] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e799]:
+              - time [ref=e800]: 5 days ago
+          - list [ref=e801]:
+            - listitem [ref=e802]:
+              - button "Change entry status" [ref=e803] [cursor=pointer]:
+                - img [ref=e804]
+            - listitem [ref=e806]:
+              - button [ref=e807] [cursor=pointer]:
+                - img [ref=e808]
+            - listitem [ref=e810]:
+              - link [ref=e811] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260518/p10#a260518p10
+                - img [ref=e812]
+      - article "Ars Technica AI put \"synthetic quotes\" in his book. But this author wants to keep using it." [ref=e814]:
+        - generic [ref=e815]:
+          - heading "Ars Technica AI put \"synthetic quotes\" in his book. But this author wants to keep using it." [level=2] [ref=e816]:
+            - link "Ars Technica AI put \"synthetic quotes\" in his book. But this author wants to keep using it." [ref=e817] [cursor=pointer]:
+              - /url: /search/entry/13231?q=AI
+              - img "Ars Technica" [ref=e818]
+              - text: AI put "synthetic quotes" in his book. But this author wants to keep using it.
+          - link "Tech News" [ref=e820] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e821]:
+          - list [ref=e822]:
+            - listitem [ref=e823]:
+              - link "Ars Technica" [ref=e824] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e825]:
+              - time [ref=e826]: yesterday
+          - list [ref=e827]:
+            - listitem [ref=e828]:
+              - button "Change entry status" [ref=e829] [cursor=pointer]:
+                - img [ref=e830]
+            - listitem [ref=e832]:
+              - button [ref=e833] [cursor=pointer]:
+                - img [ref=e834]
+            - listitem [ref=e836]:
+              - link [ref=e837] [cursor=pointer]:
+                - /url: https://arstechnica.com/ai/2026/05/ai-put-synthetic-quotes-in-his-book-but-this-author-wants-to-keep-using-it/
+                - img [ref=e838]
+            - listitem [ref=e840]:
+              - link "View Comments" [ref=e841] [cursor=pointer]:
+                - /url: https://arstechnica.com/ai/2026/05/ai-put-synthetic-quotes-in-his-book-but-this-author-wants-to-keep-using-it/#comments
+                - img [ref=e842]
+      - article "Ars Technica Trump abruptly cancels EO signing event after top AI firm CEOs declined to go" [ref=e844]:
+        - generic [ref=e845]:
+          - heading "Ars Technica Trump abruptly cancels EO signing event after top AI firm CEOs declined to go" [level=2] [ref=e846]:
+            - link "Ars Technica Trump abruptly cancels EO signing event after top AI firm CEOs declined to go" [ref=e847] [cursor=pointer]:
+              - /url: /search/entry/13252?q=AI
+              - img "Ars Technica" [ref=e848]
+              - text: Trump abruptly cancels EO signing event after top AI firm CEOs declined to go
+          - link "Tech News" [ref=e850] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e851]:
+          - list [ref=e852]:
+            - listitem [ref=e853]:
+              - link "Ars Technica" [ref=e854] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e855]:
+              - time [ref=e856]: yesterday
+          - list [ref=e857]:
+            - listitem [ref=e858]:
+              - button "Change entry status" [ref=e859] [cursor=pointer]:
+                - img [ref=e860]
+            - listitem [ref=e862]:
+              - button [ref=e863] [cursor=pointer]:
+                - img [ref=e864]
+            - listitem [ref=e866]:
+              - link [ref=e867] [cursor=pointer]:
+                - /url: https://arstechnica.com/tech-policy/2026/05/trump-canceled-ai-safety-testing-eo-after-snub-from-tech-ceos/
+                - img [ref=e868]
+            - listitem [ref=e870]:
+              - link "View Comments" [ref=e871] [cursor=pointer]:
+                - /url: https://arstechnica.com/tech-policy/2026/05/trump-canceled-ai-safety-testing-eo-after-snub-from-tech-ceos/#comments
+                - img [ref=e872]
+      - article "Techmeme Executives at Palantir, whose stock is up ~16x since its AI platform's 2023 debut, often decry other AI as slop, as competition from frontier AI labs stiffens (Heather Somerville/Wall Street Journal)" [ref=e874]:
+        - generic [ref=e875]:
+          - heading "Techmeme Executives at Palantir, whose stock is up ~16x since its AI platform's 2023 debut, often decry other AI as slop, as competition from frontier AI labs stiffens (Heather Somerville/Wall Street Journal)" [level=2] [ref=e876]:
+            - link "Techmeme Executives at Palantir, whose stock is up ~16x since its AI platform's 2023 debut, often decry other AI as slop, as competition from frontier AI labs stiffens (Heather Somerville/Wall Street Journal)" [ref=e877] [cursor=pointer]:
+              - /url: /search/entry/10913?q=AI
+              - img "Techmeme" [ref=e878]
+              - text: Executives at Palantir, whose stock is up ~16x since its AI platform's 2023 debut, often decry other AI as slop, as competition from frontier AI labs stiffens (Heather Somerville/Wall Street Journal)
+          - link "Tech News" [ref=e880] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e881]:
+          - list [ref=e882]:
+            - listitem [ref=e883]:
+              - link "Techmeme" [ref=e884] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e885]:
+              - time [ref=e886]: 13 days ago
+          - list [ref=e887]:
+            - listitem [ref=e888]:
+              - button "Change entry status" [ref=e889] [cursor=pointer]:
+                - img [ref=e890]
+            - listitem [ref=e892]:
+              - button [ref=e893] [cursor=pointer]:
+                - img [ref=e894]
+            - listitem [ref=e896]:
+              - link [ref=e897] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260509/p15#a260509p15
+                - img [ref=e898]
+      - article "Techmeme OpenAI partners with Malta's AI for All initiative to give citizens a free year of ChatGPT Plus if they complete a University of Malta AI literacy course (Cointelegraph)" [ref=e900]:
+        - generic [ref=e901]:
+          - heading "Techmeme OpenAI partners with Malta's AI for All initiative to give citizens a free year of ChatGPT Plus if they complete a University of Malta AI literacy course (Cointelegraph)" [level=2] [ref=e902]:
+            - link "Techmeme OpenAI partners with Malta's AI for All initiative to give citizens a free year of ChatGPT Plus if they complete a University of Malta AI literacy course (Cointelegraph)" [ref=e903] [cursor=pointer]:
+              - /url: /search/entry/12127?q=AI
+              - img "Techmeme" [ref=e904]
+              - text: OpenAI partners with Malta's AI for All initiative to give citizens a free year of ChatGPT Plus if they complete a University of Malta AI literacy course (Cointelegraph)
+          - link "Tech News" [ref=e906] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e907]:
+          - list [ref=e908]:
+            - listitem [ref=e909]:
+              - link "Techmeme" [ref=e910] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e911]:
+              - time [ref=e912]: 6 days ago
+          - list [ref=e913]:
+            - listitem [ref=e914]:
+              - button "Change entry status" [ref=e915] [cursor=pointer]:
+                - img [ref=e916]
+            - listitem [ref=e918]:
+              - button [ref=e919] [cursor=pointer]:
+                - img [ref=e920]
+            - listitem [ref=e922]:
+              - link [ref=e923] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260516/p13#a260516p13
+                - img [ref=e924]
+      - 'article "Finshots FPE #2: Economics can explain if AI can snatch your job" [ref=e926]':
+        - generic [ref=e927]:
+          - 'heading "Finshots FPE #2: Economics can explain if AI can snatch your job" [level=2] [ref=e928]':
+            - 'link "Finshots FPE #2: Economics can explain if AI can snatch your job" [ref=e929] [cursor=pointer]':
+              - /url: /search/entry/13321?q=AI
+              - img "Finshots" [ref=e930]
+              - text: "FPE #2: Economics can explain if AI can snatch your job"
+          - link "India" [ref=e932] [cursor=pointer]:
+            - /url: /category/8/entries
+        - generic [ref=e933]:
+          - list [ref=e934]:
+            - listitem [ref=e935]:
+              - link "Finshots" [ref=e936] [cursor=pointer]:
+                - /url: /feed/38/entries
+              - text: "|"
+            - listitem [ref=e937]:
+              - time [ref=e938]: 16 hours ago
+          - list [ref=e939]:
+            - listitem [ref=e940]:
+              - button "Change entry status" [ref=e941] [cursor=pointer]:
+                - img [ref=e942]
+            - listitem [ref=e944]:
+              - button [ref=e945] [cursor=pointer]:
+                - img [ref=e946]
+            - listitem [ref=e948]:
+              - link [ref=e949] [cursor=pointer]:
+                - /url: https://finshots.in/archive/fpe-2-luddite-fallacy-can-explain-if-ai-can-snatch-your-job/
+                - img [ref=e950]
+      - 'article "Healthcare IT Today The Workforce Readiness Gap: Why Most Health Systems Can’t Scale AI Past the Pilot" [ref=e952]':
+        - generic [ref=e953]:
+          - 'heading "Healthcare IT Today The Workforce Readiness Gap: Why Most Health Systems Can’t Scale AI Past the Pilot" [level=2] [ref=e954]':
+            - 'link "Healthcare IT Today The Workforce Readiness Gap: Why Most Health Systems Can’t Scale AI Past the Pilot" [ref=e955] [cursor=pointer]':
+              - /url: /search/entry/13226?q=AI
+              - img "Healthcare IT Today" [ref=e956]
+              - text: "The Workforce Readiness Gap: Why Most Health Systems Can’t Scale AI Past the Pilot"
+          - link "Healthcare" [ref=e958] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e959]:
+          - list [ref=e960]:
+            - listitem [ref=e961]:
+              - link "Healthcare IT Today" [ref=e962] [cursor=pointer]:
+                - /url: /feed/52/entries
+              - text: "|"
+            - listitem [ref=e963]:
+              - time [ref=e964]: yesterday
+          - list [ref=e965]:
+            - listitem [ref=e966]:
+              - button "Change entry status" [ref=e967] [cursor=pointer]:
+                - img [ref=e968]
+            - listitem [ref=e970]:
+              - button [ref=e971] [cursor=pointer]:
+                - img [ref=e972]
+            - listitem [ref=e974]:
+              - link [ref=e975] [cursor=pointer]:
+                - /url: https://www.healthcareittoday.com/2026/05/22/the-workforce-readiness-gap-why-most-health-systems-cant-scale-ai-past-the-pilot/
+                - img [ref=e976]
+      - 'article "Import AI Import AI 456: RSI and economic growth; radical optionality for AI regulation; and a neural computer" [ref=e978]':
+        - generic [ref=e979]:
+          - 'heading "Import AI Import AI 456: RSI and economic growth; radical optionality for AI regulation; and a neural computer" [level=2] [ref=e980]':
+            - 'link "Import AI Import AI 456: RSI and economic growth; radical optionality for AI regulation; and a neural computer" [ref=e981] [cursor=pointer]':
+              - /url: /search/entry/11041?q=AI
+              - img "Import AI" [ref=e982]
+              - text: "Import AI 456: RSI and economic growth; radical optionality for AI regulation; and a neural computer"
+          - link "Artificial Intelligence" [ref=e984] [cursor=pointer]:
+            - /url: /category/4/entries
+        - generic [ref=e985]:
+          - list [ref=e986]:
+            - listitem [ref=e987]:
+              - link "Import AI" [ref=e988] [cursor=pointer]:
+                - /url: /feed/26/entries
+              - text: "|"
+            - listitem [ref=e989]:
+              - time [ref=e990]: 12 days ago
+          - list [ref=e991]:
+            - listitem [ref=e992]:
+              - button "Change entry status" [ref=e993] [cursor=pointer]:
+                - img [ref=e994]
+            - listitem [ref=e996]:
+              - button [ref=e997] [cursor=pointer]:
+                - img [ref=e998]
+            - listitem [ref=e1000]:
+              - link [ref=e1001] [cursor=pointer]:
+                - /url: https://jack-clark.net/2026/05/11/import-ai-456-rsi-and-economic-growth-radical-optionality-for-ai-regulation-and-a-neural-computer/
+                - img [ref=e1002]
+            - listitem [ref=e1004]:
+              - link "View Comments" [ref=e1005] [cursor=pointer]:
+                - /url: https://jack-clark.net/2026/05/11/import-ai-456-rsi-and-economic-growth-radical-optionality-for-ai-regulation-and-a-neural-computer/#respond
+                - img [ref=e1006]
+      - article "Healthcare IT Today IKS Health Announces Acquisition of ARAI Solutions, an AI Management and Technology Company" [ref=e1008]:
+        - generic [ref=e1009]:
+          - heading "Healthcare IT Today IKS Health Announces Acquisition of ARAI Solutions, an AI Management and Technology Company" [level=2] [ref=e1010]:
+            - link "Healthcare IT Today IKS Health Announces Acquisition of ARAI Solutions, an AI Management and Technology Company" [ref=e1011] [cursor=pointer]:
+              - /url: /search/entry/13225?q=AI
+              - img "Healthcare IT Today" [ref=e1012]
+              - text: IKS Health Announces Acquisition of ARAI Solutions, an AI Management and Technology Company
+          - link "Healthcare" [ref=e1014] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e1015]:
+          - list [ref=e1016]:
+            - listitem [ref=e1017]:
+              - link "Healthcare IT Today" [ref=e1018] [cursor=pointer]:
+                - /url: /feed/52/entries
+              - text: "|"
+            - listitem [ref=e1019]:
+              - time [ref=e1020]: yesterday
+          - list [ref=e1021]:
+            - listitem [ref=e1022]:
+              - button "Change entry status" [ref=e1023] [cursor=pointer]:
+                - img [ref=e1024]
+            - listitem [ref=e1026]:
+              - button [ref=e1027] [cursor=pointer]:
+                - img [ref=e1028]
+            - listitem [ref=e1030]:
+              - link [ref=e1031] [cursor=pointer]:
+                - /url: https://www.healthcareittoday.com/2026/05/22/iks-health-announces-acquisition-of-arai-solutions-an-ai-management-and-technology-company/
+                - img [ref=e1032]
+      - article "Ars Technica As Grok flounders, SpaceX bets future on beating Big Tech at AI" [ref=e1034]:
+        - generic [ref=e1035]:
+          - heading "Ars Technica As Grok flounders, SpaceX bets future on beating Big Tech at AI" [level=2] [ref=e1036]:
+            - link "Ars Technica As Grok flounders, SpaceX bets future on beating Big Tech at AI" [ref=e1037] [cursor=pointer]:
+              - /url: /search/entry/13071?q=AI
+              - img "Ars Technica" [ref=e1038]
+              - text: As Grok flounders, SpaceX bets future on beating Big Tech at AI
+          - link "Tech News" [ref=e1040] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1041]:
+          - list [ref=e1042]:
+            - listitem [ref=e1043]:
+              - link "Ars Technica" [ref=e1044] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e1045]:
+              - time [ref=e1046]: yesterday
+          - list [ref=e1047]:
+            - listitem [ref=e1048]:
+              - button "Change entry status" [ref=e1049] [cursor=pointer]:
+                - img [ref=e1050]
+            - listitem [ref=e1052]:
+              - button [ref=e1053] [cursor=pointer]:
+                - img [ref=e1054]
+            - listitem [ref=e1056]:
+              - link [ref=e1057] [cursor=pointer]:
+                - /url: https://arstechnica.com/ai/2026/05/as-grok-flounders-spacex-bets-future-on-beating-big-tech-at-ai/
+                - img [ref=e1058]
+            - listitem [ref=e1060]:
+              - link "View Comments" [ref=e1061] [cursor=pointer]:
+                - /url: https://arstechnica.com/ai/2026/05/as-grok-flounders-spacex-bets-future-on-beating-big-tech-at-ai/#comments
+                - img [ref=e1062]
+      - article "STAT Are ‘AI co-scientist’ tools actually useful for scientists?" [ref=e1064]:
+        - generic [ref=e1065]:
+          - heading "STAT Are ‘AI co-scientist’ tools actually useful for scientists?" [level=2] [ref=e1066]:
+            - link "STAT Are ‘AI co-scientist’ tools actually useful for scientists?" [ref=e1067] [cursor=pointer]:
+              - /url: /search/entry/12892?q=AI
+              - img "STAT" [ref=e1068]
+              - text: Are ‘AI co-scientist’ tools actually useful for scientists?
+          - link "Healthcare" [ref=e1070] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e1071]:
+          - list [ref=e1072]:
+            - listitem [ref=e1073]:
+              - link "STAT" [ref=e1074] [cursor=pointer]:
+                - /url: /feed/50/entries
+              - text: "|"
+            - listitem [ref=e1075]:
+              - time [ref=e1076]: 2 days ago
+          - list [ref=e1077]:
+            - listitem [ref=e1078]:
+              - button "Change entry status" [ref=e1079] [cursor=pointer]:
+                - img [ref=e1080]
+            - listitem [ref=e1082]:
+              - button [ref=e1083] [cursor=pointer]:
+                - img [ref=e1084]
+            - listitem [ref=e1086]:
+              - link [ref=e1087] [cursor=pointer]:
+                - /url: https://www.statnews.com/2026/05/21/are-ai-scientist-tools-actually-useful-ai-prognosis/
+                - img [ref=e1088]
+      - article "MedCity News Why AI Fails in Healthcare Clinics (And What Actually Works)" [ref=e1090]:
+        - generic [ref=e1091]:
+          - heading "MedCity News Why AI Fails in Healthcare Clinics (And What Actually Works)" [level=2] [ref=e1092]:
+            - link "MedCity News Why AI Fails in Healthcare Clinics (And What Actually Works)" [ref=e1093] [cursor=pointer]:
+              - /url: /search/entry/12951?q=AI
+              - img "MedCity News" [ref=e1094]
+              - text: Why AI Fails in Healthcare Clinics (And What Actually Works)
+          - link "Healthcare" [ref=e1096] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e1097]:
+          - list [ref=e1098]:
+            - listitem [ref=e1099]:
+              - link "MedCity News" [ref=e1100] [cursor=pointer]:
+                - /url: /feed/48/entries
+              - text: "|"
+            - listitem [ref=e1101]:
+              - time [ref=e1102]: 2 days ago
+          - list [ref=e1103]:
+            - listitem [ref=e1104]:
+              - button "Change entry status" [ref=e1105] [cursor=pointer]:
+                - img [ref=e1106]
+            - listitem [ref=e1108]:
+              - button [ref=e1109] [cursor=pointer]:
+                - img [ref=e1110]
+            - listitem [ref=e1112]:
+              - link [ref=e1113] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/why-ai-fails-in-healthcare-clinics-and-what-actually-works/
+                - img [ref=e1114]
+            - listitem [ref=e1116]:
+              - link "View Comments" [ref=e1117] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/why-ai-fails-in-healthcare-clinics-and-what-actually-works/#respond
+                - img [ref=e1118]
+      - article "Techmeme Impressions of China's AI ecosystem after visiting many leading AI labs there, and the similarities and differences in working on LLMs in China and the West (Nathan Lambert/Interconnects AI)" [ref=e1120]:
+        - generic [ref=e1121]:
+          - heading "Techmeme Impressions of China's AI ecosystem after visiting many leading AI labs there, and the similarities and differences in working on LLMs in China and the West (Nathan Lambert/Interconnects AI)" [level=2] [ref=e1122]:
+            - link "Techmeme Impressions of China's AI ecosystem after visiting many leading AI labs there, and the similarities and differences in working on LLMs in China and the West (Nathan Lambert/Interconnects AI)" [ref=e1123] [cursor=pointer]:
+              - /url: /search/entry/10837?q=AI
+              - img "Techmeme" [ref=e1124]
+              - text: Impressions of China's AI ecosystem after visiting many leading AI labs there, and the similarities and differences in working on LLMs in China and the West (Nathan Lambert/Interconnects AI)
+          - link "Tech News" [ref=e1126] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1127]:
+          - list [ref=e1128]:
+            - listitem [ref=e1129]:
+              - link "Techmeme" [ref=e1130] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1131]:
+              - time [ref=e1132]: 14 days ago
+          - list [ref=e1133]:
+            - listitem [ref=e1134]:
+              - button "Change entry status" [ref=e1135] [cursor=pointer]:
+                - img [ref=e1136]
+            - listitem [ref=e1138]:
+              - button [ref=e1139] [cursor=pointer]:
+                - img [ref=e1140]
+            - listitem [ref=e1142]:
+              - link [ref=e1143] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260508/p31#a260508p31
+                - img [ref=e1144]
+      - article "Techdirt. Amazon Gets Into The AI Podcast Slop Business" [ref=e1146]:
+        - generic [ref=e1147]:
+          - heading "Techdirt. Amazon Gets Into The AI Podcast Slop Business" [level=2] [ref=e1148]:
+            - link "Techdirt. Amazon Gets Into The AI Podcast Slop Business" [ref=e1149] [cursor=pointer]:
+              - /url: /search/entry/13201?q=AI
+              - img "Techdirt." [ref=e1150]
+              - text: Amazon Gets Into The AI Podcast Slop Business
+          - link "Tech News" [ref=e1152] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1153]:
+          - list [ref=e1154]:
+            - listitem [ref=e1155]:
+              - link "Techdirt." [ref=e1156] [cursor=pointer]:
+                - /url: /feed/43/entries
+              - text: "|"
+            - listitem [ref=e1157]:
+              - time [ref=e1158]: yesterday
+          - list [ref=e1159]:
+            - listitem [ref=e1160]:
+              - button "Change entry status" [ref=e1161] [cursor=pointer]:
+                - img [ref=e1162]
+            - listitem [ref=e1164]:
+              - button [ref=e1165] [cursor=pointer]:
+                - img [ref=e1166]
+            - listitem [ref=e1168]:
+              - link [ref=e1169] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/22/amazon-gets-into-the-ai-podcast-slop-business/
+                - img [ref=e1170]
+            - listitem [ref=e1172]:
+              - link "View Comments" [ref=e1173] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/22/amazon-gets-into-the-ai-podcast-slop-business/#respond
+                - img [ref=e1174]
+      - 'article "Ars Technica Buckle up: Google is set to remake search with agentic AI in 2026" [ref=e1176]':
+        - generic [ref=e1177]:
+          - 'heading "Ars Technica Buckle up: Google is set to remake search with agentic AI in 2026" [level=2] [ref=e1178]':
+            - 'link "Ars Technica Buckle up: Google is set to remake search with agentic AI in 2026" [ref=e1179] [cursor=pointer]':
+              - /url: /search/entry/12785?q=AI
+              - img "Ars Technica" [ref=e1180]
+              - text: "Buckle up: Google is set to remake search with agentic AI in 2026"
+          - link "Tech News" [ref=e1182] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1183]:
+          - list [ref=e1184]:
+            - listitem [ref=e1185]:
+              - link "Ars Technica" [ref=e1186] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e1187]:
+              - time [ref=e1188]: 3 days ago
+          - list [ref=e1189]:
+            - listitem [ref=e1190]:
+              - button "Change entry status" [ref=e1191] [cursor=pointer]:
+                - img [ref=e1192]
+            - listitem [ref=e1194]:
+              - button [ref=e1195] [cursor=pointer]:
+                - img [ref=e1196]
+            - listitem [ref=e1198]:
+              - link [ref=e1199] [cursor=pointer]:
+                - /url: https://arstechnica.com/google/2026/05/buckle-up-google-is-set-to-remake-search-with-agentic-ai-in-2026/
+                - img [ref=e1200]
+      - article "McSweeney’s Thirteen Ways of Looking at AI" [ref=e1202]:
+        - generic [ref=e1203]:
+          - heading "McSweeney’s Thirteen Ways of Looking at AI" [level=2] [ref=e1204]:
+            - link "McSweeney’s Thirteen Ways of Looking at AI" [ref=e1205] [cursor=pointer]:
+              - /url: /search/entry/13010?q=AI
+              - img "McSweeney’s" [ref=e1206]
+              - text: Thirteen Ways of Looking at AI
+          - link "Art & Culture" [ref=e1208] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e1209]:
+          - list [ref=e1210]:
+            - listitem [ref=e1211]:
+              - link "McSweeney’s" [ref=e1212] [cursor=pointer]:
+                - /url: /feed/16/entries
+              - text: "|"
+            - listitem [ref=e1213]:
+              - time [ref=e1214]: 2 days ago
+          - list [ref=e1215]:
+            - listitem [ref=e1216]:
+              - button "Change entry status" [ref=e1217] [cursor=pointer]:
+                - img [ref=e1218]
+            - listitem [ref=e1220]:
+              - button [ref=e1221] [cursor=pointer]:
+                - img [ref=e1222]
+            - listitem [ref=e1224]:
+              - link [ref=e1225] [cursor=pointer]:
+                - /url: https://www.mcsweeneys.net/articles/thirteen-ways-of-looking-at-ai
+                - img [ref=e1226]
+      - article "Platformer Google's James Manyika is betting that doomers are wrong about AI and jobs" [ref=e1228]:
+        - generic [ref=e1229]:
+          - heading "Platformer Google's James Manyika is betting that doomers are wrong about AI and jobs" [level=2] [ref=e1230]:
+            - link "Platformer Google's James Manyika is betting that doomers are wrong about AI and jobs" [ref=e1231] [cursor=pointer]:
+              - /url: /search/entry/12611?q=AI
+              - img "Platformer" [ref=e1232]
+              - text: Google's James Manyika is betting that doomers are wrong about AI and jobs
+          - link "Tech News" [ref=e1234] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1235]:
+          - list [ref=e1236]:
+            - listitem [ref=e1237]:
+              - link "Platformer" [ref=e1238] [cursor=pointer]:
+                - /url: /feed/39/entries
+              - text: "|"
+            - listitem [ref=e1239]:
+              - time [ref=e1240]: 3 days ago
+          - list [ref=e1241]:
+            - listitem [ref=e1242]:
+              - button "Change entry status" [ref=e1243] [cursor=pointer]:
+                - img [ref=e1244]
+            - listitem [ref=e1246]:
+              - button [ref=e1247] [cursor=pointer]:
+                - img [ref=e1248]
+            - listitem [ref=e1250]:
+              - link [ref=e1251] [cursor=pointer]:
+                - /url: https://www.platformer.news/james-manyika-google-ai-jobs-io-2026/
+                - img [ref=e1252]
+      - article "Sidebar State of AI 2026 Survey Results" [ref=e1254]:
+        - generic [ref=e1255]:
+          - heading "Sidebar State of AI 2026 Survey Results" [level=2] [ref=e1256]:
+            - link "Sidebar State of AI 2026 Survey Results" [ref=e1257] [cursor=pointer]:
+              - /url: /search/entry/12672?q=AI
+              - img "Sidebar" [ref=e1258]
+              - text: State of AI 2026 Survey Results
+          - link "Design & Inspiration" [ref=e1260] [cursor=pointer]:
+            - /url: /category/3/entries
+        - generic [ref=e1261]:
+          - list [ref=e1262]:
+            - listitem [ref=e1263]:
+              - link "Sidebar" [ref=e1264] [cursor=pointer]:
+                - /url: /feed/21/entries
+              - text: "|"
+            - listitem [ref=e1265]:
+              - time [ref=e1266]: 3 days ago
+          - list [ref=e1267]:
+            - listitem [ref=e1268]:
+              - button "Change entry status" [ref=e1269] [cursor=pointer]:
+                - img [ref=e1270]
+            - listitem [ref=e1272]:
+              - button [ref=e1273] [cursor=pointer]:
+                - img [ref=e1274]
+            - listitem [ref=e1276]:
+              - link [ref=e1277] [cursor=pointer]:
+                - /url: https://2026.stateofai.dev/
+                - img [ref=e1278]
+      - article "Malwarebytes Unpacked Researchers left AI agents alone in a virtual town and watched it all unravel" [ref=e1280]:
+        - generic [ref=e1281]:
+          - heading "Malwarebytes Unpacked Researchers left AI agents alone in a virtual town and watched it all unravel" [level=2] [ref=e1282]:
+            - link "Malwarebytes Unpacked Researchers left AI agents alone in a virtual town and watched it all unravel" [ref=e1283] [cursor=pointer]:
+              - /url: /search/entry/12907?q=AI
+              - img "Malwarebytes Unpacked" [ref=e1284]
+              - text: Researchers left AI agents alone in a virtual town and watched it all unravel
+          - link "Infosec" [ref=e1286] [cursor=pointer]:
+            - /url: /category/6/entries
+        - generic [ref=e1287]:
+          - list [ref=e1288]:
+            - listitem [ref=e1289]:
+              - link "Malwarebytes Unpacked" [ref=e1290] [cursor=pointer]:
+                - /url: /feed/32/entries
+              - text: "|"
+            - listitem [ref=e1291]:
+              - time [ref=e1292]: 2 days ago
+          - list [ref=e1293]:
+            - listitem [ref=e1294]:
+              - button "Change entry status" [ref=e1295] [cursor=pointer]:
+                - img [ref=e1296]
+            - listitem [ref=e1298]:
+              - button [ref=e1299] [cursor=pointer]:
+                - img [ref=e1300]
+            - listitem [ref=e1302]:
+              - link [ref=e1303] [cursor=pointer]:
+                - /url: https://www.malwarebytes.com/blog/ai/2026/05/researchers-left-ai-agents-alone-in-a-virtual-town-and-watched-it-all-unravel
+                - img [ref=e1304]
+      - article "Techmeme Mythos Preview is the first AI model to complete both of AISI's cyber ranges, which measure models' cyberattack capabilities; GPT-5.5 solved only one of them (AI Security Institute)" [ref=e1306]:
+        - generic [ref=e1307]:
+          - heading "Techmeme Mythos Preview is the first AI model to complete both of AISI's cyber ranges, which measure models' cyberattack capabilities; GPT-5.5 solved only one of them (AI Security Institute)" [level=2] [ref=e1308]:
+            - link "Techmeme Mythos Preview is the first AI model to complete both of AISI's cyber ranges, which measure models' cyberattack capabilities; GPT-5.5 solved only one of them (AI Security Institute)" [ref=e1309] [cursor=pointer]:
+              - /url: /search/entry/11622?q=AI
+              - img "Techmeme" [ref=e1310]
+              - text: Mythos Preview is the first AI model to complete both of AISI's cyber ranges, which measure models' cyberattack capabilities; GPT-5.5 solved only one of them (AI Security Institute)
+          - link "Tech News" [ref=e1312] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1313]:
+          - list [ref=e1314]:
+            - listitem [ref=e1315]:
+              - link "Techmeme" [ref=e1316] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1317]:
+              - time [ref=e1318]: 9 days ago
+          - list [ref=e1319]:
+            - listitem [ref=e1320]:
+              - button "Change entry status" [ref=e1321] [cursor=pointer]:
+                - img [ref=e1322]
+            - listitem [ref=e1324]:
+              - button [ref=e1325] [cursor=pointer]:
+                - img [ref=e1326]
+            - listitem [ref=e1328]:
+              - link [ref=e1329] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260513/p46#a260513p46
+                - img [ref=e1330]
+      - article "Sidebar Your design system might be AI-ready. Your organisation probably isn’t." [ref=e1332]:
+        - generic [ref=e1333]:
+          - heading "Sidebar Your design system might be AI-ready. Your organisation probably isn’t." [level=2] [ref=e1334]:
+            - link "Sidebar Your design system might be AI-ready. Your organisation probably isn’t." [ref=e1335] [cursor=pointer]:
+              - /url: /search/entry/12673?q=AI
+              - img "Sidebar" [ref=e1336]
+              - text: Your design system might be AI-ready. Your organisation probably isn’t.
+          - link "Design & Inspiration" [ref=e1338] [cursor=pointer]:
+            - /url: /category/3/entries
+        - generic [ref=e1339]:
+          - list [ref=e1340]:
+            - listitem [ref=e1341]:
+              - link "Sidebar" [ref=e1342] [cursor=pointer]:
+                - /url: /feed/21/entries
+              - text: "|"
+            - listitem [ref=e1343]:
+              - time [ref=e1344]: 3 days ago
+          - list [ref=e1345]:
+            - listitem [ref=e1346]:
+              - button "Change entry status" [ref=e1347] [cursor=pointer]:
+                - img [ref=e1348]
+            - listitem [ref=e1350]:
+              - button [ref=e1351] [cursor=pointer]:
+                - img [ref=e1352]
+            - listitem [ref=e1354]:
+              - link [ref=e1355] [cursor=pointer]:
+                - /url: https://blog.murphytrueman.com/your-design-system-might-be-ai-ready/
+                - img [ref=e1356]
+      - article "MedCity News AI in Digital Health, From Early Detection to Responsible Deployment" [ref=e1358]:
+        - generic [ref=e1359]:
+          - heading "MedCity News AI in Digital Health, From Early Detection to Responsible Deployment" [level=2] [ref=e1360]:
+            - link "MedCity News AI in Digital Health, From Early Detection to Responsible Deployment" [ref=e1361] [cursor=pointer]:
+              - /url: /search/entry/13216?q=AI
+              - img "MedCity News" [ref=e1362]
+              - text: AI in Digital Health, From Early Detection to Responsible Deployment
+          - link "Healthcare" [ref=e1364] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e1365]:
+          - list [ref=e1366]:
+            - listitem [ref=e1367]:
+              - link "MedCity News" [ref=e1368] [cursor=pointer]:
+                - /url: /feed/48/entries
+              - text: "|"
+            - listitem [ref=e1369]:
+              - time [ref=e1370]: yesterday
+          - list [ref=e1371]:
+            - listitem [ref=e1372]:
+              - button "Change entry status" [ref=e1373] [cursor=pointer]:
+                - img [ref=e1374]
+            - listitem [ref=e1376]:
+              - button [ref=e1377] [cursor=pointer]:
+                - img [ref=e1378]
+            - listitem [ref=e1380]:
+              - link [ref=e1381] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/ai-in-digital-health-from-early-detection-to-responsible-deployment/
+                - img [ref=e1382]
+            - listitem [ref=e1384]:
+              - link "View Comments" [ref=e1385] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/ai-in-digital-health-from-early-detection-to-responsible-deployment/#respond
+                - img [ref=e1386]
+      - article "MedCity News How AI & CMS are Solving the $4 Trillion Healthcare Crisis" [ref=e1388]:
+        - generic [ref=e1389]:
+          - heading "MedCity News How AI & CMS are Solving the $4 Trillion Healthcare Crisis" [level=2] [ref=e1390]:
+            - link "MedCity News How AI & CMS are Solving the $4 Trillion Healthcare Crisis" [ref=e1391] [cursor=pointer]:
+              - /url: /search/entry/12711?q=AI
+              - img "MedCity News" [ref=e1392]
+              - text: How AI & CMS are Solving the $4 Trillion Healthcare Crisis
+          - link "Healthcare" [ref=e1394] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e1395]:
+          - list [ref=e1396]:
+            - listitem [ref=e1397]:
+              - link "MedCity News" [ref=e1398] [cursor=pointer]:
+                - /url: /feed/48/entries
+              - text: "|"
+            - listitem [ref=e1399]:
+              - time [ref=e1400]: 3 days ago
+          - list [ref=e1401]:
+            - listitem [ref=e1402]:
+              - button "Change entry status" [ref=e1403] [cursor=pointer]:
+                - img [ref=e1404]
+            - listitem [ref=e1406]:
+              - button [ref=e1407] [cursor=pointer]:
+                - img [ref=e1408]
+            - listitem [ref=e1410]:
+              - link [ref=e1411] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/how-ai-cms-are-solving-the-4-trillion-healthcare-crisis/
+                - img [ref=e1412]
+            - listitem [ref=e1414]:
+              - link "View Comments" [ref=e1415] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/how-ai-cms-are-solving-the-4-trillion-healthcare-crisis/#respond
+                - img [ref=e1416]
+      - article "Techmeme Tencent says it plans to spend significantly more on AI infrastructure in H2 2026 as more China-designed AI chips become available \"month by month\" (The Information)" [ref=e1418]:
+        - generic [ref=e1419]:
+          - heading "Techmeme Tencent says it plans to spend significantly more on AI infrastructure in H2 2026 as more China-designed AI chips become available \"month by month\" (The Information)" [level=2] [ref=e1420]:
+            - link "Techmeme Tencent says it plans to spend significantly more on AI infrastructure in H2 2026 as more China-designed AI chips become available \"month by month\" (The Information)" [ref=e1421] [cursor=pointer]:
+              - /url: /search/entry/11519?q=AI
+              - img "Techmeme" [ref=e1422]
+              - text: Tencent says it plans to spend significantly more on AI infrastructure in H2 2026 as more China-designed AI chips become available "month by month" (The Information)
+          - link "Tech News" [ref=e1424] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1425]:
+          - list [ref=e1426]:
+            - listitem [ref=e1427]:
+              - link "Techmeme" [ref=e1428] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1429]:
+              - time [ref=e1430]: 10 days ago
+          - list [ref=e1431]:
+            - listitem [ref=e1432]:
+              - button "Change entry status" [ref=e1433] [cursor=pointer]:
+                - img [ref=e1434]
+            - listitem [ref=e1436]:
+              - button [ref=e1437] [cursor=pointer]:
+                - img [ref=e1438]
+            - listitem [ref=e1440]:
+              - link [ref=e1441] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260513/p32#a260513p32
+                - img [ref=e1442]
+      - article "Techmeme WhatsApp launches Incognito Chat, an AI chat mode built on Private Processing that Meta says lets users talk to AI without Meta being able to access the chats (Lily Hay Newman/Wired)" [ref=e1444]:
+        - generic [ref=e1445]:
+          - heading "Techmeme WhatsApp launches Incognito Chat, an AI chat mode built on Private Processing that Meta says lets users talk to AI without Meta being able to access the chats (Lily Hay Newman/Wired)" [level=2] [ref=e1446]:
+            - link "Techmeme WhatsApp launches Incognito Chat, an AI chat mode built on Private Processing that Meta says lets users talk to AI without Meta being able to access the chats (Lily Hay Newman/Wired)" [ref=e1447] [cursor=pointer]:
+              - /url: /search/entry/11507?q=AI
+              - img "Techmeme" [ref=e1448]
+              - text: WhatsApp launches Incognito Chat, an AI chat mode built on Private Processing that Meta says lets users talk to AI without Meta being able to access the chats (Lily Hay Newman/Wired)
+          - link "Tech News" [ref=e1450] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1451]:
+          - list [ref=e1452]:
+            - listitem [ref=e1453]:
+              - link "Techmeme" [ref=e1454] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1455]:
+              - time [ref=e1456]: 10 days ago
+          - list [ref=e1457]:
+            - listitem [ref=e1458]:
+              - button "Change entry status" [ref=e1459] [cursor=pointer]:
+                - img [ref=e1460]
+            - listitem [ref=e1462]:
+              - button [ref=e1463] [cursor=pointer]:
+                - img [ref=e1464]
+            - listitem [ref=e1466]:
+              - link [ref=e1467] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260513/p28#a260513p28
+                - img [ref=e1468]
+      - article "The Register - Security Microsoft storms RAMPART, adds Clarity to agentic AI safety" [ref=e1470]:
+        - generic [ref=e1471]:
+          - heading "The Register - Security Microsoft storms RAMPART, adds Clarity to agentic AI safety" [level=2] [ref=e1472]:
+            - link "The Register - Security Microsoft storms RAMPART, adds Clarity to agentic AI safety" [ref=e1473] [cursor=pointer]:
+              - /url: /search/entry/12905?q=AI
+              - img "The Register - Security" [ref=e1474]
+              - text: Microsoft storms RAMPART, adds Clarity to agentic AI safety
+          - link "Infosec" [ref=e1476] [cursor=pointer]:
+            - /url: /category/6/entries
+        - generic [ref=e1477]:
+          - list [ref=e1478]:
+            - listitem [ref=e1479]:
+              - link "The Register - Security" [ref=e1480] [cursor=pointer]:
+                - /url: /feed/30/entries
+              - text: "|"
+            - listitem [ref=e1481]:
+              - time [ref=e1482]: 2 days ago
+          - list [ref=e1483]:
+            - listitem [ref=e1484]:
+              - button "Change entry status" [ref=e1485] [cursor=pointer]:
+                - img [ref=e1486]
+            - listitem [ref=e1488]:
+              - button [ref=e1489] [cursor=pointer]:
+                - img [ref=e1490]
+            - listitem [ref=e1492]:
+              - link [ref=e1493] [cursor=pointer]:
+                - /url: https://www.theregister.com/security/2026/05/21/microsoft-open-sources-agentic-ai-safety-tools/5243822
+                - img [ref=e1494]
+      - article "Techmeme Threads is testing a Meta AI integration similar to X's Grok, letting users mention Meta AI in a post or a reply to get more context, in five countries (Aisha Malik/TechCrunch)" [ref=e1496]:
+        - generic [ref=e1497]:
+          - heading "Techmeme Threads is testing a Meta AI integration similar to X's Grok, letting users mention Meta AI in a post or a reply to get more context, in five countries (Aisha Malik/TechCrunch)" [level=2] [ref=e1498]:
+            - link "Techmeme Threads is testing a Meta AI integration similar to X's Grok, letting users mention Meta AI in a post or a reply to get more context, in five countries (Aisha Malik/TechCrunch)" [ref=e1499] [cursor=pointer]:
+              - /url: /search/entry/11308?q=AI
+              - img "Techmeme" [ref=e1500]
+              - text: Threads is testing a Meta AI integration similar to X's Grok, letting users mention Meta AI in a post or a reply to get more context, in five countries (Aisha Malik/TechCrunch)
+          - link "Tech News" [ref=e1502] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1503]:
+          - list [ref=e1504]:
+            - listitem [ref=e1505]:
+              - link "Techmeme" [ref=e1506] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1507]:
+              - time [ref=e1508]: 11 days ago
+          - list [ref=e1509]:
+            - listitem [ref=e1510]:
+              - button "Change entry status" [ref=e1511] [cursor=pointer]:
+                - img [ref=e1512]
+            - listitem [ref=e1514]:
+              - button [ref=e1515] [cursor=pointer]:
+                - img [ref=e1516]
+            - listitem [ref=e1518]:
+              - link [ref=e1519] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260512/p32#a260512p32
+                - img [ref=e1520]
+      - 'article "MedCity News Timing Meets Context: Aligning Patients and Providers with AI-Enabled Omnichannel Engagement" [ref=e1522]':
+        - generic [ref=e1523]:
+          - 'heading "MedCity News Timing Meets Context: Aligning Patients and Providers with AI-Enabled Omnichannel Engagement" [level=2] [ref=e1524]':
+            - 'link "MedCity News Timing Meets Context: Aligning Patients and Providers with AI-Enabled Omnichannel Engagement" [ref=e1525] [cursor=pointer]':
+              - /url: /search/entry/13217?q=AI
+              - img "MedCity News" [ref=e1526]
+              - text: "Timing Meets Context: Aligning Patients and Providers with AI-Enabled Omnichannel Engagement"
+          - link "Healthcare" [ref=e1528] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e1529]:
+          - list [ref=e1530]:
+            - listitem [ref=e1531]:
+              - link "MedCity News" [ref=e1532] [cursor=pointer]:
+                - /url: /feed/48/entries
+              - text: "|"
+            - listitem [ref=e1533]:
+              - time [ref=e1534]: yesterday
+          - list [ref=e1535]:
+            - listitem [ref=e1536]:
+              - button "Change entry status" [ref=e1537] [cursor=pointer]:
+                - img [ref=e1538]
+            - listitem [ref=e1540]:
+              - button [ref=e1541] [cursor=pointer]:
+                - img [ref=e1542]
+            - listitem [ref=e1544]:
+              - link [ref=e1545] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/timing-meets-context-aligning-patients-and-providers-with-ai-enabled-omnichannel-engagement/
+                - img [ref=e1546]
+            - listitem [ref=e1548]:
+              - link "View Comments" [ref=e1549] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/timing-meets-context-aligning-patients-and-providers-with-ai-enabled-omnichannel-engagement/#respond
+                - img [ref=e1550]
+      - article "Techmeme EU legislators reach a deal to postpone restrictions on high-risk AI until December 2027 and to exempt the use of AI in industrial applications from the AI Act (Pieter Haeck/Politico)" [ref=e1552]:
+        - generic [ref=e1553]:
+          - heading "Techmeme EU legislators reach a deal to postpone restrictions on high-risk AI until December 2027 and to exempt the use of AI in industrial applications from the AI Act (Pieter Haeck/Politico)" [level=2] [ref=e1554]:
+            - link "Techmeme EU legislators reach a deal to postpone restrictions on high-risk AI until December 2027 and to exempt the use of AI in industrial applications from the AI Act (Pieter Haeck/Politico)" [ref=e1555] [cursor=pointer]:
+              - /url: /search/entry/10606?q=AI
+              - img "Techmeme" [ref=e1556]
+              - text: EU legislators reach a deal to postpone restrictions on high-risk AI until December 2027 and to exempt the use of AI in industrial applications from the AI Act (Pieter Haeck/Politico)
+          - link "Tech News" [ref=e1558] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1559]:
+          - list [ref=e1560]:
+            - listitem [ref=e1561]:
+              - link "Techmeme" [ref=e1562] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1563]:
+              - time [ref=e1564]: 15 days ago
+          - list [ref=e1565]:
+            - listitem [ref=e1566]:
+              - button "Change entry status" [ref=e1567] [cursor=pointer]:
+                - img [ref=e1568]
+            - listitem [ref=e1570]:
+              - button [ref=e1571] [cursor=pointer]:
+                - img [ref=e1572]
+            - listitem [ref=e1574]:
+              - link [ref=e1575] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260507/p36#a260507p36
+                - img [ref=e1576]
+      - article "Techmeme The Facebook House in Los Altos, Mark Zuckerberg's former residence, has become a hub for Chinese AI talent, who are a key part of Silicon Valley's AI boom (Viola Zhou/Rest of World)" [ref=e1578]:
+        - generic [ref=e1579]:
+          - heading "Techmeme The Facebook House in Los Altos, Mark Zuckerberg's former residence, has become a hub for Chinese AI talent, who are a key part of Silicon Valley's AI boom (Viola Zhou/Rest of World)" [level=2] [ref=e1580]:
+            - link "Techmeme The Facebook House in Los Altos, Mark Zuckerberg's former residence, has become a hub for Chinese AI talent, who are a key part of Silicon Valley's AI boom (Viola Zhou/Rest of World)" [ref=e1581] [cursor=pointer]:
+              - /url: /search/entry/11437?q=AI
+              - img "Techmeme" [ref=e1582]
+              - text: The Facebook House in Los Altos, Mark Zuckerberg's former residence, has become a hub for Chinese AI talent, who are a key part of Silicon Valley's AI boom (Viola Zhou/Rest of World)
+          - link "Tech News" [ref=e1584] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1585]:
+          - list [ref=e1586]:
+            - listitem [ref=e1587]:
+              - link "Techmeme" [ref=e1588] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1589]:
+              - time [ref=e1590]: 10 days ago
+          - list [ref=e1591]:
+            - listitem [ref=e1592]:
+              - button "Change entry status" [ref=e1593] [cursor=pointer]:
+                - img [ref=e1594]
+            - listitem [ref=e1596]:
+              - button [ref=e1597] [cursor=pointer]:
+                - img [ref=e1598]
+            - listitem [ref=e1600]:
+              - link [ref=e1601] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260513/p7#a260513p7
+                - img [ref=e1602]
+      - article "Techmeme Analysts say AI fervor in the US and Asia has spread to Europe, boosting stocks like STMicro and Nokia as investors seek the AI boom's pick-and-shovel stocks (Financial Times)" [ref=e1604]:
+        - generic [ref=e1605]:
+          - heading "Techmeme Analysts say AI fervor in the US and Asia has spread to Europe, boosting stocks like STMicro and Nokia as investors seek the AI boom's pick-and-shovel stocks (Financial Times)" [level=2] [ref=e1606]:
+            - link "Techmeme Analysts say AI fervor in the US and Asia has spread to Europe, boosting stocks like STMicro and Nokia as investors seek the AI boom's pick-and-shovel stocks (Financial Times)" [ref=e1607] [cursor=pointer]:
+              - /url: /search/entry/11436?q=AI
+              - img "Techmeme" [ref=e1608]
+              - text: Analysts say AI fervor in the US and Asia has spread to Europe, boosting stocks like STMicro and Nokia as investors seek the AI boom's pick-and-shovel stocks (Financial Times)
+          - link "Tech News" [ref=e1610] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1611]:
+          - list [ref=e1612]:
+            - listitem [ref=e1613]:
+              - link "Techmeme" [ref=e1614] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1615]:
+              - time [ref=e1616]: 10 days ago
+          - list [ref=e1617]:
+            - listitem [ref=e1618]:
+              - button "Change entry status" [ref=e1619] [cursor=pointer]:
+                - img [ref=e1620]
+            - listitem [ref=e1622]:
+              - button [ref=e1623] [cursor=pointer]:
+                - img [ref=e1624]
+            - listitem [ref=e1626]:
+              - link [ref=e1627] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260513/p6#a260513p6
+                - img [ref=e1628]
+      - article "Techmeme China's CSI AI Index, which tracks AI supply chain companies, is up 28%+ YTD, while HK's Hang Seng Tech Index, which includes Alibaba and Tencent, is down 8% (William Sandlund/Financial Times)" [ref=e1630]:
+        - generic [ref=e1631]:
+          - heading "Techmeme China's CSI AI Index, which tracks AI supply chain companies, is up 28%+ YTD, while HK's Hang Seng Tech Index, which includes Alibaba and Tencent, is down 8% (William Sandlund/Financial Times)" [level=2] [ref=e1632]:
+            - link "Techmeme China's CSI AI Index, which tracks AI supply chain companies, is up 28%+ YTD, while HK's Hang Seng Tech Index, which includes Alibaba and Tencent, is down 8% (William Sandlund/Financial Times)" [ref=e1633] [cursor=pointer]:
+              - /url: /search/entry/11433?q=AI
+              - img "Techmeme" [ref=e1634]
+              - text: China's CSI AI Index, which tracks AI supply chain companies, is up 28%+ YTD, while HK's Hang Seng Tech Index, which includes Alibaba and Tencent, is down 8% (William Sandlund/Financial Times)
+          - link "Tech News" [ref=e1636] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1637]:
+          - list [ref=e1638]:
+            - listitem [ref=e1639]:
+              - link "Techmeme" [ref=e1640] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1641]:
+              - time [ref=e1642]: 10 days ago
+          - list [ref=e1643]:
+            - listitem [ref=e1644]:
+              - button "Change entry status" [ref=e1645] [cursor=pointer]:
+                - img [ref=e1646]
+            - listitem [ref=e1648]:
+              - button [ref=e1649] [cursor=pointer]:
+                - img [ref=e1650]
+            - listitem [ref=e1652]:
+              - link [ref=e1653] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260513/p4#a260513p4
+                - img [ref=e1654]
+      - article "Nautilus Finally a Commencement Speech That Gets AI Right" [ref=e1656]:
+        - generic [ref=e1657]:
+          - heading "Nautilus Finally a Commencement Speech That Gets AI Right" [level=2] [ref=e1658]:
+            - link "Nautilus Finally a Commencement Speech That Gets AI Right" [ref=e1659] [cursor=pointer]:
+              - /url: /search/entry/13282?q=AI
+              - img "Nautilus" [ref=e1660]
+              - text: Finally a Commencement Speech That Gets AI Right
+          - link "Art & Culture" [ref=e1662] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e1663]:
+          - list [ref=e1664]:
+            - listitem [ref=e1665]:
+              - link "Nautilus" [ref=e1666] [cursor=pointer]:
+                - /url: /feed/5/entries
+              - text: "|"
+            - listitem [ref=e1667]:
+              - time [ref=e1668]: 22 hours ago
+          - list [ref=e1669]:
+            - listitem [ref=e1670]:
+              - button "Change entry status" [ref=e1671] [cursor=pointer]:
+                - img [ref=e1672]
+            - listitem [ref=e1674]:
+              - button [ref=e1675] [cursor=pointer]:
+                - img [ref=e1676]
+            - listitem [ref=e1678]:
+              - link [ref=e1679] [cursor=pointer]:
+                - /url: https://nautil.us/finally-a-commencement-speech-that-gets-ai-right-1281182/
+                - img [ref=e1680]
+      - 'article "Techmeme Sources: some Amazon employees are using in-house OpenClaw-like tool MeshClaw for unnecessary tasks to inflate AI token use after Amazon set weekly AI targets (Financial Times)" [ref=e1682]':
+        - generic [ref=e1683]:
+          - 'heading "Techmeme Sources: some Amazon employees are using in-house OpenClaw-like tool MeshClaw for unnecessary tasks to inflate AI token use after Amazon set weekly AI targets (Financial Times)" [level=2] [ref=e1684]':
+            - 'link "Techmeme Sources: some Amazon employees are using in-house OpenClaw-like tool MeshClaw for unnecessary tasks to inflate AI token use after Amazon set weekly AI targets (Financial Times)" [ref=e1685] [cursor=pointer]':
+              - /url: /search/entry/11179?q=AI
+              - img "Techmeme" [ref=e1686]
+              - text: "Sources: some Amazon employees are using in-house OpenClaw-like tool MeshClaw for unnecessary tasks to inflate AI token use after Amazon set weekly AI targets (Financial Times)"
+          - link "Tech News" [ref=e1688] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1689]:
+          - list [ref=e1690]:
+            - listitem [ref=e1691]:
+              - link "Techmeme" [ref=e1692] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1693]:
+              - time [ref=e1694]: 11 days ago
+          - list [ref=e1695]:
+            - listitem [ref=e1696]:
+              - button "Change entry status" [ref=e1697] [cursor=pointer]:
+                - img [ref=e1698]
+            - listitem [ref=e1700]:
+              - button [ref=e1701] [cursor=pointer]:
+                - img [ref=e1702]
+            - listitem [ref=e1704]:
+              - link [ref=e1705] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260512/p2#a260512p2
+                - img [ref=e1706]
+      - article "Ars Technica Google's SynthID AI watermarking tech is being adopted by OpenAI, Nvidia, and more" [ref=e1708]:
+        - generic [ref=e1709]:
+          - heading "Ars Technica Google's SynthID AI watermarking tech is being adopted by OpenAI, Nvidia, and more" [level=2] [ref=e1710]:
+            - link "Ars Technica Google's SynthID AI watermarking tech is being adopted by OpenAI, Nvidia, and more" [ref=e1711] [cursor=pointer]:
+              - /url: /search/entry/12574?q=AI
+              - img "Ars Technica" [ref=e1712]
+              - text: Google's SynthID AI watermarking tech is being adopted by OpenAI, Nvidia, and more
+          - link "Tech News" [ref=e1714] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1715]:
+          - list [ref=e1716]:
+            - listitem [ref=e1717]:
+              - link "Ars Technica" [ref=e1718] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e1719]:
+              - time [ref=e1720]: 3 days ago
+          - list [ref=e1721]:
+            - listitem [ref=e1722]:
+              - button "Change entry status" [ref=e1723] [cursor=pointer]:
+                - img [ref=e1724]
+            - listitem [ref=e1726]:
+              - button [ref=e1727] [cursor=pointer]:
+                - img [ref=e1728]
+            - listitem [ref=e1730]:
+              - link [ref=e1731] [cursor=pointer]:
+                - /url: https://arstechnica.com/google/2026/05/googles-synthid-ai-watermarking-tech-is-being-adopted-by-openai-nvidia-and-more/
+                - img [ref=e1732]
+            - listitem [ref=e1734]:
+              - link "View Comments" [ref=e1735] [cursor=pointer]:
+                - /url: https://arstechnica.com/google/2026/05/googles-synthid-ai-watermarking-tech-is-being-adopted-by-openai-nvidia-and-more/#comments
+                - img [ref=e1736]
+      - article "Healthcare IT Today Healthcare AI Needs a Job Description" [ref=e1738]:
+        - generic [ref=e1739]:
+          - heading "Healthcare IT Today Healthcare AI Needs a Job Description" [level=2] [ref=e1740]:
+            - link "Healthcare IT Today Healthcare AI Needs a Job Description" [ref=e1741] [cursor=pointer]:
+              - /url: /search/entry/12494?q=AI
+              - img "Healthcare IT Today" [ref=e1742]
+              - text: Healthcare AI Needs a Job Description
+          - link "Healthcare" [ref=e1744] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e1745]:
+          - list [ref=e1746]:
+            - listitem [ref=e1747]:
+              - link "Healthcare IT Today" [ref=e1748] [cursor=pointer]:
+                - /url: /feed/52/entries
+              - text: "|"
+            - listitem [ref=e1749]:
+              - time [ref=e1750]: 4 days ago
+          - list [ref=e1751]:
+            - listitem [ref=e1752]:
+              - button "Change entry status" [ref=e1753] [cursor=pointer]:
+                - img [ref=e1754]
+            - listitem [ref=e1756]:
+              - button [ref=e1757] [cursor=pointer]:
+                - img [ref=e1758]
+            - listitem [ref=e1760]:
+              - link [ref=e1761] [cursor=pointer]:
+                - /url: https://www.healthcareittoday.com/2026/05/19/healthcare-ai-needs-a-job-description/
+                - img [ref=e1762]
+      - article "Nautilus Commencement Boos for AI Platitudes" [ref=e1764]:
+        - generic [ref=e1765]:
+          - heading "Nautilus Commencement Boos for AI Platitudes" [level=2] [ref=e1766]:
+            - link "Nautilus Commencement Boos for AI Platitudes" [ref=e1767] [cursor=pointer]:
+              - /url: /search/entry/12583?q=AI
+              - img "Nautilus" [ref=e1768]
+              - text: Commencement Boos for AI Platitudes
+          - link "Art & Culture" [ref=e1770] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e1771]:
+          - list [ref=e1772]:
+            - listitem [ref=e1773]:
+              - link "Nautilus" [ref=e1774] [cursor=pointer]:
+                - /url: /feed/5/entries
+              - text: "|"
+            - listitem [ref=e1775]:
+              - time [ref=e1776]: 3 days ago
+          - list [ref=e1777]:
+            - listitem [ref=e1778]:
+              - button "Change entry status" [ref=e1779] [cursor=pointer]:
+                - img [ref=e1780]
+            - listitem [ref=e1782]:
+              - button [ref=e1783] [cursor=pointer]:
+                - img [ref=e1784]
+            - listitem [ref=e1786]:
+              - link [ref=e1787] [cursor=pointer]:
+                - /url: https://nautil.us/commencement-boos-for-ai-platitudes-1280992/
+                - img [ref=e1788]
+      - article "STAT Congressional Democrats try to force a vote to end Medicare AI prior authorization pilot" [ref=e1790]:
+        - generic [ref=e1791]:
+          - heading "STAT Congressional Democrats try to force a vote to end Medicare AI prior authorization pilot" [level=2] [ref=e1792]:
+            - link "STAT Congressional Democrats try to force a vote to end Medicare AI prior authorization pilot" [ref=e1793] [cursor=pointer]:
+              - /url: /search/entry/12808?q=AI
+              - img "STAT" [ref=e1794]
+              - text: Congressional Democrats try to force a vote to end Medicare AI prior authorization pilot
+          - link "Healthcare" [ref=e1796] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e1797]:
+          - list [ref=e1798]:
+            - listitem [ref=e1799]:
+              - link "STAT" [ref=e1800] [cursor=pointer]:
+                - /url: /feed/50/entries
+              - text: "|"
+            - listitem [ref=e1801]:
+              - time [ref=e1802]: 2 days ago
+          - list [ref=e1803]:
+            - listitem [ref=e1804]:
+              - button "Change entry status" [ref=e1805] [cursor=pointer]:
+                - img [ref=e1806]
+            - listitem [ref=e1808]:
+              - button [ref=e1809] [cursor=pointer]:
+                - img [ref=e1810]
+            - listitem [ref=e1812]:
+              - link [ref=e1813] [cursor=pointer]:
+                - /url: https://www.statnews.com/2026/05/20/democrats-force-vote-to-end-medicare-ai-prior-authorization-pilot/
+                - img [ref=e1814]
+      - 'article "STAT Opinion: Check-in and intake at the doctor’s office are perfect for AI" [ref=e1816]':
+        - generic [ref=e1817]:
+          - 'heading "STAT Opinion: Check-in and intake at the doctor’s office are perfect for AI" [level=2] [ref=e1818]':
+            - 'link "STAT Opinion: Check-in and intake at the doctor’s office are perfect for AI" [ref=e1819] [cursor=pointer]':
+              - /url: /search/entry/13142?q=AI
+              - img "STAT" [ref=e1820]
+              - text: "Opinion: Check-in and intake at the doctor’s office are perfect for AI"
+          - link "Healthcare" [ref=e1822] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e1823]:
+          - list [ref=e1824]:
+            - listitem [ref=e1825]:
+              - link "STAT" [ref=e1826] [cursor=pointer]:
+                - /url: /feed/50/entries
+              - text: "|"
+            - listitem [ref=e1827]:
+              - time [ref=e1828]: yesterday
+          - list [ref=e1829]:
+            - listitem [ref=e1830]:
+              - button "Change entry status" [ref=e1831] [cursor=pointer]:
+                - img [ref=e1832]
+            - listitem [ref=e1834]:
+              - button [ref=e1835] [cursor=pointer]:
+                - img [ref=e1836]
+            - listitem [ref=e1838]:
+              - link [ref=e1839] [cursor=pointer]:
+                - /url: https://www.statnews.com/2026/05/22/chatbots-doctor-office-check-in-intake-ai/
+                - img [ref=e1840]
+      - article "Techmeme A Hollywood writer recounts working as an \"AI trainer\" for companies like Mercor, as AI gig work becomes the \"new waiting tables\" for entertainment workers (Ruth Fowler/Wired)" [ref=e1842]:
+        - generic [ref=e1843]:
+          - heading "Techmeme A Hollywood writer recounts working as an \"AI trainer\" for companies like Mercor, as AI gig work becomes the \"new waiting tables\" for entertainment workers (Ruth Fowler/Wired)" [level=2] [ref=e1844]:
+            - link "Techmeme A Hollywood writer recounts working as an \"AI trainer\" for companies like Mercor, as AI gig work becomes the \"new waiting tables\" for entertainment workers (Ruth Fowler/Wired)" [ref=e1845] [cursor=pointer]:
+              - /url: /search/entry/11184?q=AI
+              - img "Techmeme" [ref=e1846]
+              - text: A Hollywood writer recounts working as an "AI trainer" for companies like Mercor, as AI gig work becomes the "new waiting tables" for entertainment workers (Ruth Fowler/Wired)
+          - link "Tech News" [ref=e1848] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1849]:
+          - list [ref=e1850]:
+            - listitem [ref=e1851]:
+              - link "Techmeme" [ref=e1852] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1853]:
+              - time [ref=e1854]: 11 days ago
+          - list [ref=e1855]:
+            - listitem [ref=e1856]:
+              - button "Change entry status" [ref=e1857] [cursor=pointer]:
+                - img [ref=e1858]
+            - listitem [ref=e1860]:
+              - button [ref=e1861] [cursor=pointer]:
+                - img [ref=e1862]
+            - listitem [ref=e1864]:
+              - link [ref=e1865] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260512/p4#a260512p4
+                - img [ref=e1866]
+      - article "Schneier on Security On AI Security" [ref=e1868]:
+        - generic [ref=e1869]:
+          - heading "Schneier on Security On AI Security" [level=2] [ref=e1870]:
+            - link "Schneier on Security On AI Security" [ref=e1871] [cursor=pointer]:
+              - /url: /search/entry/12718?q=AI
+              - img "Schneier on Security" [ref=e1872]
+              - text: On AI Security
+          - link "Infosec" [ref=e1874] [cursor=pointer]:
+            - /url: /category/6/entries
+        - generic [ref=e1875]:
+          - list [ref=e1876]:
+            - listitem [ref=e1877]:
+              - link "Schneier on Security" [ref=e1878] [cursor=pointer]:
+                - /url: /feed/29/entries
+              - text: "|"
+            - listitem [ref=e1879]:
+              - time [ref=e1880]: 3 days ago
+          - list [ref=e1881]:
+            - listitem [ref=e1882]:
+              - button "Change entry status" [ref=e1883] [cursor=pointer]:
+                - img [ref=e1884]
+            - listitem [ref=e1886]:
+              - button [ref=e1887] [cursor=pointer]:
+                - img [ref=e1888]
+            - listitem [ref=e1890]:
+              - link [ref=e1891] [cursor=pointer]:
+                - /url: https://www.schneier.com/blog/archives/2026/05/on-ai-security.html
+                - img [ref=e1892]
+            - listitem [ref=e1894]:
+              - link "View Comments" [ref=e1895] [cursor=pointer]:
+                - /url: https://www.schneier.com/blog/archives/2026/05/on-ai-security.html#comments
+                - img [ref=e1896]
+      - article "Techdirt. We Need A More Serious Discussion About Suicide And AI Chatbots" [ref=e1898]:
+        - generic [ref=e1899]:
+          - heading "Techdirt. We Need A More Serious Discussion About Suicide And AI Chatbots" [level=2] [ref=e1900]:
+            - link "Techdirt. We Need A More Serious Discussion About Suicide And AI Chatbots" [ref=e1901] [cursor=pointer]:
+              - /url: /search/entry/12339?q=AI
+              - img "Techdirt." [ref=e1902]
+              - text: We Need A More Serious Discussion About Suicide And AI Chatbots
+          - link "Tech News" [ref=e1904] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1905]:
+          - list [ref=e1906]:
+            - listitem [ref=e1907]:
+              - link "Techdirt." [ref=e1908] [cursor=pointer]:
+                - /url: /feed/43/entries
+              - text: "|"
+            - listitem [ref=e1909]:
+              - time [ref=e1910]: 4 days ago
+          - list [ref=e1911]:
+            - listitem [ref=e1912]:
+              - button "Change entry status" [ref=e1913] [cursor=pointer]:
+                - img [ref=e1914]
+            - listitem [ref=e1916]:
+              - button [ref=e1917] [cursor=pointer]:
+                - img [ref=e1918]
+            - listitem [ref=e1920]:
+              - link [ref=e1921] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/18/we-need-a-more-serious-discussion-about-suicide-and-ai-chatbots/
+                - img [ref=e1922]
+            - listitem [ref=e1924]:
+              - link "View Comments" [ref=e1925] [cursor=pointer]:
+                - /url: https://www.techdirt.com/2026/05/18/we-need-a-more-serious-discussion-about-suicide-and-ai-chatbots/#respond
+                - img [ref=e1926]
+      - article "Techmeme OpenAI launches Daybreak, a cybersecurity initiative integrating AI models and Codex Security to help organizations patch vulnerabilities (Alexey Shabanov/TestingCatalog AI News)" [ref=e1928]:
+        - generic [ref=e1929]:
+          - heading "Techmeme OpenAI launches Daybreak, a cybersecurity initiative integrating AI models and Codex Security to help organizations patch vulnerabilities (Alexey Shabanov/TestingCatalog AI News)" [level=2] [ref=e1930]:
+            - link "Techmeme OpenAI launches Daybreak, a cybersecurity initiative integrating AI models and Codex Security to help organizations patch vulnerabilities (Alexey Shabanov/TestingCatalog AI News)" [ref=e1931] [cursor=pointer]:
+              - /url: /search/entry/11152?q=AI
+              - img "Techmeme" [ref=e1932]
+              - text: OpenAI launches Daybreak, a cybersecurity initiative integrating AI models and Codex Security to help organizations patch vulnerabilities (Alexey Shabanov/TestingCatalog AI News)
+          - link "Tech News" [ref=e1934] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1935]:
+          - list [ref=e1936]:
+            - listitem [ref=e1937]:
+              - link "Techmeme" [ref=e1938] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e1939]:
+              - time [ref=e1940]: 11 days ago
+          - list [ref=e1941]:
+            - listitem [ref=e1942]:
+              - button "Change entry status" [ref=e1943] [cursor=pointer]:
+                - img [ref=e1944]
+            - listitem [ref=e1946]:
+              - button [ref=e1947] [cursor=pointer]:
+                - img [ref=e1948]
+            - listitem [ref=e1950]:
+              - link [ref=e1951] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260511/p40#a260511p40
+                - img [ref=e1952]
+      - article "Daring Fireball ‘AI, “Humanity”, and Dr. Manhattan Syndrome’" [ref=e1954]:
+        - generic [ref=e1955]:
+          - heading "Daring Fireball ‘AI, “Humanity”, and Dr. Manhattan Syndrome’" [level=2] [ref=e1956]:
+            - link "Daring Fireball ‘AI, “Humanity”, and Dr. Manhattan Syndrome’" [ref=e1957] [cursor=pointer]:
+              - /url: /search/entry/12324?q=AI
+              - img "Daring Fireball" [ref=e1958]
+              - text: ‘AI, “Humanity”, and Dr. Manhattan Syndrome’
+          - link "Tech News" [ref=e1960] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1961]:
+          - list [ref=e1962]:
+            - listitem [ref=e1963]:
+              - link "Daring Fireball" [ref=e1964] [cursor=pointer]:
+                - /url: /feed/44/entries
+              - text: "|"
+            - listitem [ref=e1965]:
+              - time [ref=e1966]: 5 days ago
+          - list [ref=e1967]:
+            - listitem [ref=e1968]:
+              - button "Change entry status" [ref=e1969] [cursor=pointer]:
+                - img [ref=e1970]
+            - listitem [ref=e1972]:
+              - button [ref=e1973] [cursor=pointer]:
+                - img [ref=e1974]
+            - listitem [ref=e1976]:
+              - link [ref=e1977] [cursor=pointer]:
+                - /url: https://www.personfamiliar.com/p/ai-humanity-and-dr-manhattan-syndrome
+                - img [ref=e1978]
+      - article "Ars Technica Two AI-based science assistants succeed with drug-retargeting tasks" [ref=e1980]:
+        - generic [ref=e1981]:
+          - heading "Ars Technica Two AI-based science assistants succeed with drug-retargeting tasks" [level=2] [ref=e1982]:
+            - link "Ars Technica Two AI-based science assistants succeed with drug-retargeting tasks" [ref=e1983] [cursor=pointer]:
+              - /url: /search/entry/12575?q=AI
+              - img "Ars Technica" [ref=e1984]
+              - text: Two AI-based science assistants succeed with drug-retargeting tasks
+          - link "Tech News" [ref=e1986] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e1987]:
+          - list [ref=e1988]:
+            - listitem [ref=e1989]:
+              - link "Ars Technica" [ref=e1990] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e1991]:
+              - time [ref=e1992]: 3 days ago
+          - list [ref=e1993]:
+            - listitem [ref=e1994]:
+              - button "Change entry status" [ref=e1995] [cursor=pointer]:
+                - img [ref=e1996]
+            - listitem [ref=e1998]:
+              - button [ref=e1999] [cursor=pointer]:
+                - img [ref=e2000]
+            - listitem [ref=e2002]:
+              - link [ref=e2003] [cursor=pointer]:
+                - /url: https://arstechnica.com/science/2026/05/two-ai-based-science-assistants-succeed-with-drug-retargeting-tasks/
+                - img [ref=e2004]
+            - listitem [ref=e2006]:
+              - link "View Comments" [ref=e2007] [cursor=pointer]:
+                - /url: https://arstechnica.com/science/2026/05/two-ai-based-science-assistants-succeed-with-drug-retargeting-tasks/#comments
+                - img [ref=e2008]
+      - 'article "Techmeme Musk v. Altman: Stuart Russell, Musk''s only AI expert witness, warned of AI risks but his concerns about AI''s existential threats were excluded by the judge (Tim Fernholz/TechCrunch)" [ref=e2010]':
+        - generic [ref=e2011]:
+          - 'heading "Techmeme Musk v. Altman: Stuart Russell, Musk''s only AI expert witness, warned of AI risks but his concerns about AI''s existential threats were excluded by the judge (Tim Fernholz/TechCrunch)" [level=2] [ref=e2012]':
+            - 'link "Techmeme Musk v. Altman: Stuart Russell, Musk''s only AI expert witness, warned of AI risks but his concerns about AI''s existential threats were excluded by the judge (Tim Fernholz/TechCrunch)" [ref=e2013] [cursor=pointer]':
+              - /url: /search/entry/9502?q=AI
+              - img "Techmeme" [ref=e2014]
+              - text: "Musk v. Altman: Stuart Russell, Musk's only AI expert witness, warned of AI risks but his concerns about AI's existential threats were excluded by the judge (Tim Fernholz/TechCrunch)"
+          - link "Tech News" [ref=e2016] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2017]:
+          - list [ref=e2018]:
+            - listitem [ref=e2019]:
+              - link "Techmeme" [ref=e2020] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e2021]:
+              - time [ref=e2022]: 18 days ago
+          - list [ref=e2023]:
+            - listitem [ref=e2024]:
+              - button "Change entry status" [ref=e2025] [cursor=pointer]:
+                - img [ref=e2026]
+            - listitem [ref=e2028]:
+              - button [ref=e2029] [cursor=pointer]:
+                - img [ref=e2030]
+            - listitem [ref=e2032]:
+              - link [ref=e2033] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260504/p35#a260504p35
+                - img [ref=e2034]
+      - article "Techmeme Anthropic co-founder explains why there's a 60%+ chance of AI systems autonomously building their successors by 2029 and the consequences of automated AI R&D (Jack Clark/Import AI)" [ref=e2036]:
+        - generic [ref=e2037]:
+          - heading "Techmeme Anthropic co-founder explains why there's a 60%+ chance of AI systems autonomously building their successors by 2029 and the consequences of automated AI R&D (Jack Clark/Import AI)" [level=2] [ref=e2038]:
+            - link "Techmeme Anthropic co-founder explains why there's a 60%+ chance of AI systems autonomously building their successors by 2029 and the consequences of automated AI R&D (Jack Clark/Import AI)" [ref=e2039] [cursor=pointer]:
+              - /url: /search/entry/9488?q=AI
+              - img "Techmeme" [ref=e2040]
+              - text: Anthropic co-founder explains why there's a 60%+ chance of AI systems autonomously building their successors by 2029 and the consequences of automated AI R&D (Jack Clark/Import AI)
+          - link "Tech News" [ref=e2042] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2043]:
+          - list [ref=e2044]:
+            - listitem [ref=e2045]:
+              - link "Techmeme" [ref=e2046] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e2047]:
+              - time [ref=e2048]: 18 days ago
+          - list [ref=e2049]:
+            - listitem [ref=e2050]:
+              - button "Change entry status" [ref=e2051] [cursor=pointer]:
+                - img [ref=e2052]
+            - listitem [ref=e2054]:
+              - button [ref=e2055] [cursor=pointer]:
+                - img [ref=e2056]
+            - listitem [ref=e2058]:
+              - link [ref=e2059] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260504/p32#a260504p32
+                - img [ref=e2060]
+      - article "Ars Technica Bug bounty businesses bombarded with AI slop" [ref=e2062]:
+        - generic [ref=e2063]:
+          - heading "Ars Technica Bug bounty businesses bombarded with AI slop" [level=2] [ref=e2064]:
+            - link "Ars Technica Bug bounty businesses bombarded with AI slop" [ref=e2065] [cursor=pointer]:
+              - /url: /search/entry/12289?q=AI
+              - img "Ars Technica" [ref=e2066]
+              - text: Bug bounty businesses bombarded with AI slop
+          - link "Tech News" [ref=e2068] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2069]:
+          - list [ref=e2070]:
+            - listitem [ref=e2071]:
+              - link "Ars Technica" [ref=e2072] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e2073]:
+              - time [ref=e2074]: 5 days ago
+          - list [ref=e2075]:
+            - listitem [ref=e2076]:
+              - button "Change entry status" [ref=e2077] [cursor=pointer]:
+                - img [ref=e2078]
+            - listitem [ref=e2080]:
+              - button [ref=e2081] [cursor=pointer]:
+                - img [ref=e2082]
+            - listitem [ref=e2084]:
+              - link [ref=e2085] [cursor=pointer]:
+                - /url: https://arstechnica.com/ai/2026/05/bug-bounty-businesses-bombarded-with-ai-slop/
+                - img [ref=e2086]
+            - listitem [ref=e2088]:
+              - link "View Comments" [ref=e2089] [cursor=pointer]:
+                - /url: https://arstechnica.com/ai/2026/05/bug-bounty-businesses-bombarded-with-ai-slop/#comments
+                - img [ref=e2090]
+      - article "Techmeme Google's AI Overviews are failing to provide search summaries for specific command-style terms including \"disregard\", \"ignore\", and \"skip\" (Jay Peters/The Verge)" [ref=e2092]:
+        - generic [ref=e2093]:
+          - heading "Techmeme Google's AI Overviews are failing to provide search summaries for specific command-style terms including \"disregard\", \"ignore\", and \"skip\" (Jay Peters/The Verge)" [level=2] [ref=e2094]:
+            - link "Techmeme Google's AI Overviews are failing to provide search summaries for specific command-style terms including \"disregard\", \"ignore\", and \"skip\" (Jay Peters/The Verge)" [ref=e2095] [cursor=pointer]:
+              - /url: /search/entry/13288?q=AI
+              - img "Techmeme" [ref=e2096]
+              - text: Google's AI Overviews are failing to provide search summaries for specific command-style terms including "disregard", "ignore", and "skip" (Jay Peters/The Verge)
+          - link "Tech News" [ref=e2098] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2099]:
+          - list [ref=e2100]:
+            - listitem [ref=e2101]:
+              - link "Techmeme" [ref=e2102] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e2103]:
+              - time [ref=e2104]: 21 hours ago
+          - list [ref=e2105]:
+            - listitem [ref=e2106]:
+              - button "Change entry status" [ref=e2107] [cursor=pointer]:
+                - img [ref=e2108]
+            - listitem [ref=e2110]:
+              - button [ref=e2111] [cursor=pointer]:
+                - img [ref=e2112]
+            - listitem [ref=e2114]:
+              - link [ref=e2115] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p24#a260522p24
+                - img [ref=e2116]
+      - article "Ars Technica The Internet can't stop watching Figure AI's humanoid robots handling packages" [ref=e2118]:
+        - generic [ref=e2119]:
+          - heading "Ars Technica The Internet can't stop watching Figure AI's humanoid robots handling packages" [level=2] [ref=e2120]:
+            - link "Ars Technica The Internet can't stop watching Figure AI's humanoid robots handling packages" [ref=e2121] [cursor=pointer]:
+              - /url: /search/entry/12701?q=AI
+              - img "Ars Technica" [ref=e2122]
+              - text: The Internet can't stop watching Figure AI's humanoid robots handling packages
+          - link "Tech News" [ref=e2124] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2125]:
+          - list [ref=e2126]:
+            - listitem [ref=e2127]:
+              - link "Ars Technica" [ref=e2128] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e2129]:
+              - time [ref=e2130]: 3 days ago
+          - list [ref=e2131]:
+            - listitem [ref=e2132]:
+              - button "Change entry status" [ref=e2133] [cursor=pointer]:
+                - img [ref=e2134]
+            - listitem [ref=e2136]:
+              - button [ref=e2137] [cursor=pointer]:
+                - img [ref=e2138]
+            - listitem [ref=e2140]:
+              - link [ref=e2141] [cursor=pointer]:
+                - /url: https://arstechnica.com/ai/2026/05/the-internet-cant-stop-watching-figure-ais-humanoid-robots-handling-packages/
+                - img [ref=e2142]
+            - listitem [ref=e2144]:
+              - link "View Comments" [ref=e2145] [cursor=pointer]:
+                - /url: https://arstechnica.com/ai/2026/05/the-internet-cant-stop-watching-figure-ais-humanoid-robots-handling-packages/#comments
+                - img [ref=e2146]
+      - article "The Register - Security Cisco used AI to write security incident reports, with mixed results" [ref=e2148]:
+        - generic [ref=e2149]:
+          - heading "The Register - Security Cisco used AI to write security incident reports, with mixed results" [level=2] [ref=e2150]:
+            - link "The Register - Security Cisco used AI to write security incident reports, with mixed results" [ref=e2151] [cursor=pointer]:
+              - /url: /search/entry/13113?q=AI
+              - img "The Register - Security" [ref=e2152]
+              - text: Cisco used AI to write security incident reports, with mixed results
+          - link "Infosec" [ref=e2154] [cursor=pointer]:
+            - /url: /category/6/entries
+        - generic [ref=e2155]:
+          - list [ref=e2156]:
+            - listitem [ref=e2157]:
+              - link "The Register - Security" [ref=e2158] [cursor=pointer]:
+                - /url: /feed/30/entries
+              - text: "|"
+            - listitem [ref=e2159]:
+              - time [ref=e2160]: yesterday
+          - list [ref=e2161]:
+            - listitem [ref=e2162]:
+              - button "Change entry status" [ref=e2163] [cursor=pointer]:
+                - img [ref=e2164]
+            - listitem [ref=e2166]:
+              - button [ref=e2167] [cursor=pointer]:
+                - img [ref=e2168]
+            - listitem [ref=e2170]:
+              - link [ref=e2171] [cursor=pointer]:
+                - /url: https://www.theregister.com/security/2026/05/22/cisco-used-ai-to-write-security-incident-reports-with-mixed-results/5244692
+                - img [ref=e2172]
+      - article "Techmeme OpenAI launches the OpenAI Deployment Company with a $4B+ investment to help organizations build and deploy AI systems, and acquires AI consulting firm Tomoro (Reuters)" [ref=e2174]:
+        - generic [ref=e2175]:
+          - heading "Techmeme OpenAI launches the OpenAI Deployment Company with a $4B+ investment to help organizations build and deploy AI systems, and acquires AI consulting firm Tomoro (Reuters)" [level=2] [ref=e2176]:
+            - link "Techmeme OpenAI launches the OpenAI Deployment Company with a $4B+ investment to help organizations build and deploy AI systems, and acquires AI consulting firm Tomoro (Reuters)" [ref=e2177] [cursor=pointer]:
+              - /url: /search/entry/11038?q=AI
+              - img "Techmeme" [ref=e2178]
+              - text: OpenAI launches the OpenAI Deployment Company with a $4B+ investment to help organizations build and deploy AI systems, and acquires AI consulting firm Tomoro (Reuters)
+          - link "Tech News" [ref=e2180] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2181]:
+          - list [ref=e2182]:
+            - listitem [ref=e2183]:
+              - link "Techmeme" [ref=e2184] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e2185]:
+              - time [ref=e2186]: 12 days ago
+          - list [ref=e2187]:
+            - listitem [ref=e2188]:
+              - button "Change entry status" [ref=e2189] [cursor=pointer]:
+                - img [ref=e2190]
+            - listitem [ref=e2192]:
+              - button [ref=e2193] [cursor=pointer]:
+                - img [ref=e2194]
+            - listitem [ref=e2196]:
+              - link [ref=e2197] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260511/p22#a260511p22
+                - img [ref=e2198]
+      - article "Malwarebytes Unpacked AI is distorting the Holocaust (Lock and Code S07E10)" [ref=e2200]:
+        - generic [ref=e2201]:
+          - heading "Malwarebytes Unpacked AI is distorting the Holocaust (Lock and Code S07E10)" [level=2] [ref=e2202]:
+            - link "Malwarebytes Unpacked AI is distorting the Holocaust (Lock and Code S07E10)" [ref=e2203] [cursor=pointer]:
+              - /url: /search/entry/12182?q=AI
+              - img "Malwarebytes Unpacked" [ref=e2204]
+              - text: AI is distorting the Holocaust (Lock and Code S07E10)
+          - link "Infosec" [ref=e2206] [cursor=pointer]:
+            - /url: /category/6/entries
+        - generic [ref=e2207]:
+          - list [ref=e2208]:
+            - listitem [ref=e2209]:
+              - link "Malwarebytes Unpacked" [ref=e2210] [cursor=pointer]:
+                - /url: /feed/32/entries
+              - text: "|"
+            - listitem [ref=e2211]:
+              - time [ref=e2212]: 5 days ago
+          - list [ref=e2213]:
+            - listitem [ref=e2214]:
+              - button "Change entry status" [ref=e2215] [cursor=pointer]:
+                - img [ref=e2216]
+            - listitem [ref=e2218]:
+              - button [ref=e2219] [cursor=pointer]:
+                - img [ref=e2220]
+            - listitem [ref=e2222]:
+              - link [ref=e2223] [cursor=pointer]:
+                - /url: https://www.malwarebytes.com/blog/podcast/2026/05/ai-is-distorting-the-holocaust-lock-and-code-s07e10
+                - img [ref=e2224]
+      - article "Techmeme Dell says it has 5,000 clients for its AI Factory, a product line of servers with Nvidia chips, software, and services, including 1,000 new clients last quarter (Dina Bass/Bloomberg)" [ref=e2226]:
+        - generic [ref=e2227]:
+          - heading "Techmeme Dell says it has 5,000 clients for its AI Factory, a product line of servers with Nvidia chips, software, and services, including 1,000 new clients last quarter (Dina Bass/Bloomberg)" [level=2] [ref=e2228]:
+            - link "Techmeme Dell says it has 5,000 clients for its AI Factory, a product line of servers with Nvidia chips, software, and services, including 1,000 new clients last quarter (Dina Bass/Bloomberg)" [ref=e2229] [cursor=pointer]:
+              - /url: /search/entry/13367?q=AI
+              - img "Techmeme" [ref=e2230]
+              - text: Dell says it has 5,000 clients for its AI Factory, a product line of servers with Nvidia chips, software, and services, including 1,000 new clients last quarter (Dina Bass/Bloomberg)
+          - link "Tech News" [ref=e2232] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2233]:
+          - list [ref=e2234]:
+            - listitem [ref=e2235]:
+              - link "Techmeme" [ref=e2236] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e2237]:
+              - time [ref=e2238]: 49 minutes ago
+          - list [ref=e2239]:
+            - listitem [ref=e2240]:
+              - button "Change entry status" [ref=e2241] [cursor=pointer]:
+                - img [ref=e2242]
+            - listitem [ref=e2244]:
+              - button [ref=e2245] [cursor=pointer]:
+                - img [ref=e2246]
+            - listitem [ref=e2248]:
+              - link [ref=e2249] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260523/p9#a260523p9
+                - img [ref=e2250]
+      - article "Daring Fireball AI Data Centers Are Deeply Unpopular, Across the Political Spectrum" [ref=e2252]:
+        - generic [ref=e2253]:
+          - heading "Daring Fireball AI Data Centers Are Deeply Unpopular, Across the Political Spectrum" [level=2] [ref=e2254]:
+            - link "Daring Fireball AI Data Centers Are Deeply Unpopular, Across the Political Spectrum" [ref=e2255] [cursor=pointer]:
+              - /url: /search/entry/12287?q=AI
+              - img "Daring Fireball" [ref=e2256]
+              - text: AI Data Centers Are Deeply Unpopular, Across the Political Spectrum
+          - link "Tech News" [ref=e2258] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2259]:
+          - list [ref=e2260]:
+            - listitem [ref=e2261]:
+              - link "Daring Fireball" [ref=e2262] [cursor=pointer]:
+                - /url: /feed/44/entries
+              - text: "|"
+            - listitem [ref=e2263]:
+              - time [ref=e2264]: 5 days ago
+          - list [ref=e2265]:
+            - listitem [ref=e2266]:
+              - button "Change entry status" [ref=e2267] [cursor=pointer]:
+                - img [ref=e2268]
+            - listitem [ref=e2270]:
+              - button [ref=e2271] [cursor=pointer]:
+                - img [ref=e2272]
+            - listitem [ref=e2274]:
+              - link [ref=e2275] [cursor=pointer]:
+                - /url: https://news.gallup.com/poll/709772/americans-oppose-data-centers-area.aspx
+                - img [ref=e2276]
+      - 'article "Ars Technica Legal fail: Don’t use AI to sue Facebook users for calling you a bad date" [ref=e2278]':
+        - generic [ref=e2279]:
+          - 'heading "Ars Technica Legal fail: Don’t use AI to sue Facebook users for calling you a bad date" [level=2] [ref=e2280]':
+            - 'link "Ars Technica Legal fail: Don’t use AI to sue Facebook users for calling you a bad date" [ref=e2281] [cursor=pointer]':
+              - /url: /search/entry/12382?q=AI
+              - img "Ars Technica" [ref=e2282]
+              - text: "Legal fail: Don’t use AI to sue Facebook users for calling you a bad date"
+          - link "Tech News" [ref=e2284] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2285]:
+          - list [ref=e2286]:
+            - listitem [ref=e2287]:
+              - link "Ars Technica" [ref=e2288] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e2289]:
+              - time [ref=e2290]: 4 days ago
+          - list [ref=e2291]:
+            - listitem [ref=e2292]:
+              - button "Change entry status" [ref=e2293] [cursor=pointer]:
+                - img [ref=e2294]
+            - listitem [ref=e2296]:
+              - button [ref=e2297] [cursor=pointer]:
+                - img [ref=e2298]
+            - listitem [ref=e2300]:
+              - link [ref=e2301] [cursor=pointer]:
+                - /url: https://arstechnica.com/tech-policy/2026/05/legal-fail-dont-use-ai-to-sue-facebook-users-for-calling-you-a-bad-date/
+                - img [ref=e2302]
+            - listitem [ref=e2304]:
+              - link "View Comments" [ref=e2305] [cursor=pointer]:
+                - /url: https://arstechnica.com/tech-policy/2026/05/legal-fail-dont-use-ai-to-sue-facebook-users-for-calling-you-a-bad-date/#comments
+                - img [ref=e2306]
+      - article "Daring Fireball ★ AI Is Technology, Not a Product" [ref=e2308]:
+        - generic [ref=e2309]:
+          - heading "Daring Fireball ★ AI Is Technology, Not a Product" [level=2] [ref=e2310]:
+            - link "Daring Fireball ★ AI Is Technology, Not a Product" [ref=e2311] [cursor=pointer]:
+              - /url: /search/entry/12109?q=AI
+              - img "Daring Fireball" [ref=e2312]
+              - text: ★ AI Is Technology, Not a Product
+          - link "Tech News" [ref=e2314] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2315]:
+          - list [ref=e2316]:
+            - listitem [ref=e2317]:
+              - link "Daring Fireball" [ref=e2318] [cursor=pointer]:
+                - /url: /feed/44/entries
+              - text: "|"
+            - listitem [ref=e2319]:
+              - time [ref=e2320]: 6 days ago
+          - list [ref=e2321]:
+            - listitem [ref=e2322]:
+              - button "Change entry status" [ref=e2323] [cursor=pointer]:
+                - img [ref=e2324]
+            - listitem [ref=e2326]:
+              - button [ref=e2327] [cursor=pointer]:
+                - img [ref=e2328]
+            - listitem [ref=e2330]:
+              - link [ref=e2331] [cursor=pointer]:
+                - /url: https://daringfireball.net/2026/05/ai_is_technology_not_a_product
+                - img [ref=e2332]
+      - article "The Paris Review Building an AI Data Center in Pine Island, Minnesota" [ref=e2334]:
+        - generic [ref=e2335]:
+          - heading "The Paris Review Building an AI Data Center in Pine Island, Minnesota" [level=2] [ref=e2336]:
+            - link "The Paris Review Building an AI Data Center in Pine Island, Minnesota" [ref=e2337] [cursor=pointer]:
+              - /url: /search/entry/12988?q=AI
+              - img "The Paris Review" [ref=e2338]
+              - text: Building an AI Data Center in Pine Island, Minnesota
+          - link "Art & Culture" [ref=e2340] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e2341]:
+          - list [ref=e2342]:
+            - listitem [ref=e2343]:
+              - link "The Paris Review" [ref=e2344] [cursor=pointer]:
+                - /url: /feed/18/entries
+              - text: "|"
+            - listitem [ref=e2345]:
+              - time [ref=e2346]: 2 days ago
+          - list [ref=e2347]:
+            - listitem [ref=e2348]:
+              - button "Change entry status" [ref=e2349] [cursor=pointer]:
+                - img [ref=e2350]
+            - listitem [ref=e2352]:
+              - button [ref=e2353] [cursor=pointer]:
+                - img [ref=e2354]
+            - listitem [ref=e2356]:
+              - link [ref=e2357] [cursor=pointer]:
+                - /url: https://www.theparisreview.org/blog/2026/05/21/building-a-data-center-in-pine-island-minnesota/
+                - img [ref=e2358]
+      - article "The Quietus The Quietus Spring Sale is Here! Help us Fight the AI-pocalypse" [ref=e2360]:
+        - generic [ref=e2361]:
+          - heading "The Quietus The Quietus Spring Sale is Here! Help us Fight the AI-pocalypse" [level=2] [ref=e2362]:
+            - link "The Quietus The Quietus Spring Sale is Here! Help us Fight the AI-pocalypse" [ref=e2363] [cursor=pointer]:
+              - /url: /search/entry/12233?q=AI
+              - img "The Quietus" [ref=e2364]
+              - text: The Quietus Spring Sale is Here! Help us Fight the AI-pocalypse
+          - link "Music" [ref=e2366] [cursor=pointer]:
+            - /url: /category/7/entries
+        - generic [ref=e2367]:
+          - list [ref=e2368]:
+            - listitem [ref=e2369]:
+              - link "The Quietus" [ref=e2370] [cursor=pointer]:
+                - /url: /feed/35/entries
+              - text: "|"
+            - listitem [ref=e2371]:
+              - time [ref=e2372]: 5 days ago
+          - list [ref=e2373]:
+            - listitem [ref=e2374]:
+              - button "Change entry status" [ref=e2375] [cursor=pointer]:
+                - img [ref=e2376]
+            - listitem [ref=e2378]:
+              - button [ref=e2379] [cursor=pointer]:
+                - img [ref=e2380]
+            - listitem [ref=e2382]:
+              - link [ref=e2383] [cursor=pointer]:
+                - /url: https://thequietus.com/opinion-and-essays/black-sky-thinking/the-quietus-spring-sale-is-here-help-us-fight-the-ai-pocalypse/
+                - img [ref=e2384]
+      - article "Techmeme The US NTSB suspends access to its database of civil transportation accidents after people re-created voices of pilots killed in a 2025 UPS plane crash using AI (Jeremy Hsu/Ars Technica)" [ref=e2386]:
+        - generic [ref=e2387]:
+          - heading "Techmeme The US NTSB suspends access to its database of civil transportation accidents after people re-created voices of pilots killed in a 2025 UPS plane crash using AI (Jeremy Hsu/Ars Technica)" [level=2] [ref=e2388]:
+            - link "Techmeme The US NTSB suspends access to its database of civil transportation accidents after people re-created voices of pilots killed in a 2025 UPS plane crash using AI (Jeremy Hsu/Ars Technica)" [ref=e2389] [cursor=pointer]:
+              - /url: /search/entry/13320?q=AI
+              - img "Techmeme" [ref=e2390]
+              - text: The US NTSB suspends access to its database of civil transportation accidents after people re-created voices of pilots killed in a 2025 UPS plane crash using AI (Jeremy Hsu/Ars Technica)
+          - link "Tech News" [ref=e2392] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2393]:
+          - list [ref=e2394]:
+            - listitem [ref=e2395]:
+              - link "Techmeme" [ref=e2396] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e2397]:
+              - time [ref=e2398]: 17 hours ago
+          - list [ref=e2399]:
+            - listitem [ref=e2400]:
+              - button "Change entry status" [ref=e2401] [cursor=pointer]:
+                - img [ref=e2402]
+            - listitem [ref=e2404]:
+              - button [ref=e2405] [cursor=pointer]:
+                - img [ref=e2406]
+            - listitem [ref=e2408]:
+              - link [ref=e2409] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p33#a260522p33
+                - img [ref=e2410]
+      - article "Techmeme Paris-based Pivot, which develops AI tools for procurement and financial workflows, raised a $40M Series B co-led by Forestay Capital and Notion Capital (Tamara Djurickovic/Tech.eu)" [ref=e2412]:
+        - generic [ref=e2413]:
+          - heading "Techmeme Paris-based Pivot, which develops AI tools for procurement and financial workflows, raised a $40M Series B co-led by Forestay Capital and Notion Capital (Tamara Djurickovic/Tech.eu)" [level=2] [ref=e2414]:
+            - link "Techmeme Paris-based Pivot, which develops AI tools for procurement and financial workflows, raised a $40M Series B co-led by Forestay Capital and Notion Capital (Tamara Djurickovic/Tech.eu)" [ref=e2415] [cursor=pointer]:
+              - /url: /search/entry/12884?q=AI
+              - img "Techmeme" [ref=e2416]
+              - text: Paris-based Pivot, which develops AI tools for procurement and financial workflows, raised a $40M Series B co-led by Forestay Capital and Notion Capital (Tamara Djurickovic/Tech.eu)
+          - link "Tech News" [ref=e2418] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2419]:
+          - list [ref=e2420]:
+            - listitem [ref=e2421]:
+              - link "Techmeme" [ref=e2422] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e2423]:
+              - time [ref=e2424]: 2 days ago
+          - list [ref=e2425]:
+            - listitem [ref=e2426]:
+              - button "Change entry status" [ref=e2427] [cursor=pointer]:
+                - img [ref=e2428]
+            - listitem [ref=e2430]:
+              - button [ref=e2431] [cursor=pointer]:
+                - img [ref=e2432]
+            - listitem [ref=e2434]:
+              - link [ref=e2435] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260521/p5#a260521p5
+                - img [ref=e2436]
+      - article "The Register - Security Linus Torvalds says AI-powered bug hunters have made Linux security mailing list ‘almost entirely unmanageable’" [ref=e2438]:
+        - generic [ref=e2439]:
+          - heading "The Register - Security Linus Torvalds says AI-powered bug hunters have made Linux security mailing list ‘almost entirely unmanageable’" [level=2] [ref=e2440]:
+            - link "The Register - Security Linus Torvalds says AI-powered bug hunters have made Linux security mailing list ‘almost entirely unmanageable’" [ref=e2441] [cursor=pointer]:
+              - /url: /search/entry/12179?q=AI
+              - img "The Register - Security" [ref=e2442]
+              - text: Linus Torvalds says AI-powered bug hunters have made Linux security mailing list ‘almost entirely unmanageable’
+          - link "Infosec" [ref=e2444] [cursor=pointer]:
+            - /url: /category/6/entries
+        - generic [ref=e2445]:
+          - list [ref=e2446]:
+            - listitem [ref=e2447]:
+              - link "The Register - Security" [ref=e2448] [cursor=pointer]:
+                - /url: /feed/30/entries
+              - text: "|"
+            - listitem [ref=e2449]:
+              - time [ref=e2450]: 5 days ago
+          - list [ref=e2451]:
+            - listitem [ref=e2452]:
+              - button "Change entry status" [ref=e2453] [cursor=pointer]:
+                - img [ref=e2454]
+            - listitem [ref=e2456]:
+              - button [ref=e2457] [cursor=pointer]:
+                - img [ref=e2458]
+            - listitem [ref=e2460]:
+              - link [ref=e2461] [cursor=pointer]:
+                - /url: https://www.theregister.com/security/2026/05/18/linus-torvalds-says-ai-powered-bug-hunters-have-made-linux-security-mailing-list-almost-entirely-unmanageable/5241633
+                - img [ref=e2462]
+      - article "Techmeme Qualcomm stock closed up 11.6% on Friday and is now up 75% in the past month, as the company increasingly becomes a key player in AI devices (Katie Tarasov/CNBC)" [ref=e2464]:
+        - generic [ref=e2465]:
+          - heading "Techmeme Qualcomm stock closed up 11.6% on Friday and is now up 75% in the past month, as the company increasingly becomes a key player in AI devices (Katie Tarasov/CNBC)" [level=2] [ref=e2466]:
+            - link "Techmeme Qualcomm stock closed up 11.6% on Friday and is now up 75% in the past month, as the company increasingly becomes a key player in AI devices (Katie Tarasov/CNBC)" [ref=e2467] [cursor=pointer]:
+              - /url: /search/entry/13301?q=AI
+              - img "Techmeme" [ref=e2468]
+              - text: Qualcomm stock closed up 11.6% on Friday and is now up 75% in the past month, as the company increasingly becomes a key player in AI devices (Katie Tarasov/CNBC)
+          - link "Tech News" [ref=e2470] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2471]:
+          - list [ref=e2472]:
+            - listitem [ref=e2473]:
+              - link "Techmeme" [ref=e2474] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e2475]:
+              - time [ref=e2476]: 20 hours ago
+          - list [ref=e2477]:
+            - listitem [ref=e2478]:
+              - button "Change entry status" [ref=e2479] [cursor=pointer]:
+                - img [ref=e2480]
+            - listitem [ref=e2482]:
+              - button [ref=e2483] [cursor=pointer]:
+                - img [ref=e2484]
+            - listitem [ref=e2486]:
+              - link [ref=e2487] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p25#a260522p25
+                - img [ref=e2488]
+      - 'article "Import AI Import AI 455: Automating AI Research" [ref=e2490]':
+        - generic [ref=e2491]:
+          - 'heading "Import AI Import AI 455: Automating AI Research" [level=2] [ref=e2492]':
+            - 'link "Import AI Import AI 455: Automating AI Research" [ref=e2493] [cursor=pointer]':
+              - /url: /search/entry/9409?q=AI
+              - img "Import AI" [ref=e2494]
+              - text: "Import AI 455: Automating AI Research"
+          - link "Artificial Intelligence" [ref=e2496] [cursor=pointer]:
+            - /url: /category/4/entries
+        - generic [ref=e2497]:
+          - list [ref=e2498]:
+            - listitem [ref=e2499]:
+              - link "Import AI" [ref=e2500] [cursor=pointer]:
+                - /url: /feed/26/entries
+              - text: "|"
+            - listitem [ref=e2501]:
+              - time [ref=e2502]: 19 days ago
+          - list [ref=e2503]:
+            - listitem [ref=e2504]:
+              - button "Change entry status" [ref=e2505] [cursor=pointer]:
+                - img [ref=e2506]
+            - listitem [ref=e2508]:
+              - button [ref=e2509] [cursor=pointer]:
+                - img [ref=e2510]
+            - listitem [ref=e2512]:
+              - link [ref=e2513] [cursor=pointer]:
+                - /url: https://jack-clark.net/2026/05/04/import-ai-455-automating-ai-research/
+                - img [ref=e2514]
+            - listitem [ref=e2516]:
+              - link "View Comments" [ref=e2517] [cursor=pointer]:
+                - /url: https://jack-clark.net/2026/05/04/import-ai-455-automating-ai-research/#respond
+                - img [ref=e2518]
+      - 'article "Daring Fireball WSJ: ‘Google Unveils New Gemini AI Agent for Personal Tasks’" [ref=e2520]':
+        - generic [ref=e2521]:
+          - 'heading "Daring Fireball WSJ: ‘Google Unveils New Gemini AI Agent for Personal Tasks’" [level=2] [ref=e2522]':
+            - 'link "Daring Fireball WSJ: ‘Google Unveils New Gemini AI Agent for Personal Tasks’" [ref=e2523] [cursor=pointer]':
+              - /url: /search/entry/12855?q=AI
+              - img "Daring Fireball" [ref=e2524]
+              - text: "WSJ: ‘Google Unveils New Gemini AI Agent for Personal Tasks’"
+          - link "Tech News" [ref=e2526] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2527]:
+          - list [ref=e2528]:
+            - listitem [ref=e2529]:
+              - link "Daring Fireball" [ref=e2530] [cursor=pointer]:
+                - /url: /feed/44/entries
+              - text: "|"
+            - listitem [ref=e2531]:
+              - time [ref=e2532]: 2 days ago
+          - list [ref=e2533]:
+            - listitem [ref=e2534]:
+              - button "Change entry status" [ref=e2535] [cursor=pointer]:
+                - img [ref=e2536]
+            - listitem [ref=e2538]:
+              - button [ref=e2539] [cursor=pointer]:
+                - img [ref=e2540]
+            - listitem [ref=e2542]:
+              - link [ref=e2543] [cursor=pointer]:
+                - /url: https://www.wsj.com/tech/ai/google-unveils-new-gemini-ai-agent-for-personal-tasks-b8093197?st=BFmPev
+                - img [ref=e2544]
+      - article "kottke.org Eric Rodenbeck on AI as a Design Medium . “In my..." [ref=e2546]:
+        - generic [ref=e2547]:
+          - heading "kottke.org Eric Rodenbeck on AI as a Design Medium . “In my..." [level=2] [ref=e2548]:
+            - link "kottke.org Eric Rodenbeck on AI as a Design Medium . “In my..." [ref=e2549] [cursor=pointer]:
+              - /url: /search/entry/13273?q=AI
+              - img "kottke.org" [ref=e2550]
+              - text: Eric Rodenbeck on AI as a Design Medium . “In my...
+          - link "Art & Culture" [ref=e2552] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e2553]:
+          - list [ref=e2554]:
+            - listitem [ref=e2555]:
+              - link "kottke.org" [ref=e2556] [cursor=pointer]:
+                - /url: /feed/12/entries
+              - text: "|"
+            - listitem [ref=e2557]:
+              - time [ref=e2558]: 23 hours ago
+          - list [ref=e2559]:
+            - listitem [ref=e2560]:
+              - button "Change entry status" [ref=e2561] [cursor=pointer]:
+                - img [ref=e2562]
+            - listitem [ref=e2564]:
+              - button [ref=e2565] [cursor=pointer]:
+                - img [ref=e2566]
+            - listitem [ref=e2568]:
+              - link [ref=e2569] [cursor=pointer]:
+                - /url: https://kottke.org/26/05/0048999-eric-rodenbeck-on-ai-as-a
+                - img [ref=e2570]
+      - article "Techmeme Experian says 40% of the 5,000 data breaches it serviced in 2025 were AI-powered, and predicts agentic AI will be the leading cause of data breaches in 2026 (Jennah Haque/Bloomberg)" [ref=e2572]:
+        - generic [ref=e2573]:
+          - heading "Techmeme Experian says 40% of the 5,000 data breaches it serviced in 2025 were AI-powered, and predicts agentic AI will be the leading cause of data breaches in 2026 (Jennah Haque/Bloomberg)" [level=2] [ref=e2574]:
+            - link "Techmeme Experian says 40% of the 5,000 data breaches it serviced in 2025 were AI-powered, and predicts agentic AI will be the leading cause of data breaches in 2026 (Jennah Haque/Bloomberg)" [ref=e2575] [cursor=pointer]:
+              - /url: /search/entry/10923?q=AI
+              - img "Techmeme" [ref=e2576]
+              - text: Experian says 40% of the 5,000 data breaches it serviced in 2025 were AI-powered, and predicts agentic AI will be the leading cause of data breaches in 2026 (Jennah Haque/Bloomberg)
+          - link "Tech News" [ref=e2578] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2579]:
+          - list [ref=e2580]:
+            - listitem [ref=e2581]:
+              - link "Techmeme" [ref=e2582] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e2583]:
+              - time [ref=e2584]: 13 days ago
+          - list [ref=e2585]:
+            - listitem [ref=e2586]:
+              - button "Change entry status" [ref=e2587] [cursor=pointer]:
+                - img [ref=e2588]
+            - listitem [ref=e2590]:
+              - button [ref=e2591] [cursor=pointer]:
+                - img [ref=e2592]
+            - listitem [ref=e2594]:
+              - link [ref=e2595] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260510/p8#a260510p8
+                - img [ref=e2596]
+      - article "Evil Martians AI-assisted engineers are burning out, is this fine?" [ref=e2598]:
+        - generic [ref=e2599]:
+          - heading "Evil Martians AI-assisted engineers are burning out, is this fine?" [level=2] [ref=e2600]:
+            - link "Evil Martians AI-assisted engineers are burning out, is this fine?" [ref=e2601] [cursor=pointer]:
+              - /url: /search/entry/13135?q=AI
+              - img "Evil Martians" [ref=e2602]
+              - text: AI-assisted engineers are burning out, is this fine?
+          - link "Design & Inspiration" [ref=e2604] [cursor=pointer]:
+            - /url: /category/3/entries
+        - generic [ref=e2605]:
+          - list [ref=e2606]:
+            - listitem [ref=e2607]:
+              - link "Evil Martians" [ref=e2608] [cursor=pointer]:
+                - /url: /feed/94/entries
+              - text: "|"
+            - listitem [ref=e2609]:
+              - time [ref=e2610]: 4 days ago
+          - list [ref=e2611]:
+            - listitem [ref=e2612]:
+              - button "Change entry status" [ref=e2613] [cursor=pointer]:
+                - img [ref=e2614]
+            - listitem [ref=e2616]:
+              - button [ref=e2617] [cursor=pointer]:
+                - img [ref=e2618]
+            - listitem [ref=e2620]:
+              - link [ref=e2621] [cursor=pointer]:
+                - /url: https://evilmartians.com/chronicles/ai-assisted-engineers-are-burning-out-is-this-fine
+                - img [ref=e2622]
+      - article "Techmeme Farther Finance, which is building an AI-enabled wealth management platform for financial advisors, raised a $150M Series D at a $1B+ post-money valuation (Ryan Lawler/Axios)" [ref=e2624]:
+        - generic [ref=e2625]:
+          - heading "Techmeme Farther Finance, which is building an AI-enabled wealth management platform for financial advisors, raised a $150M Series D at a $1B+ post-money valuation (Ryan Lawler/Axios)" [level=2] [ref=e2626]:
+            - link "Techmeme Farther Finance, which is building an AI-enabled wealth management platform for financial advisors, raised a $150M Series D at a $1B+ post-money valuation (Ryan Lawler/Axios)" [ref=e2627] [cursor=pointer]:
+              - /url: /search/entry/13239?q=AI
+              - img "Techmeme" [ref=e2628]
+              - text: Farther Finance, which is building an AI-enabled wealth management platform for financial advisors, raised a $150M Series D at a $1B+ post-money valuation (Ryan Lawler/Axios)
+          - link "Tech News" [ref=e2630] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2631]:
+          - list [ref=e2632]:
+            - listitem [ref=e2633]:
+              - link "Techmeme" [ref=e2634] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e2635]:
+              - time [ref=e2636]: yesterday
+          - list [ref=e2637]:
+            - listitem [ref=e2638]:
+              - button "Change entry status" [ref=e2639] [cursor=pointer]:
+                - img [ref=e2640]
+            - listitem [ref=e2642]:
+              - button [ref=e2643] [cursor=pointer]:
+                - img [ref=e2644]
+            - listitem [ref=e2646]:
+              - link [ref=e2647] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260522/p17#a260522p17
+                - img [ref=e2648]
+      - article "The Register - Security Shadow IT has given way to shadow AI. Enter AI-BOMs" [ref=e2650]:
+        - generic [ref=e2651]:
+          - heading "The Register - Security Shadow IT has given way to shadow AI. Enter AI-BOMs" [level=2] [ref=e2652]:
+            - link "The Register - Security Shadow IT has given way to shadow AI. Enter AI-BOMs" [ref=e2653] [cursor=pointer]:
+              - /url: /search/entry/10256?q=AI
+              - img "The Register - Security" [ref=e2654]
+              - text: Shadow IT has given way to shadow AI. Enter AI-BOMs
+          - link "Infosec" [ref=e2656] [cursor=pointer]:
+            - /url: /category/6/entries
+        - generic [ref=e2657]:
+          - list [ref=e2658]:
+            - listitem [ref=e2659]:
+              - link "The Register - Security" [ref=e2660] [cursor=pointer]:
+                - /url: /feed/30/entries
+              - text: "|"
+            - listitem [ref=e2661]:
+              - time [ref=e2662]: 19 days ago
+          - list [ref=e2663]:
+            - listitem [ref=e2664]:
+              - button "Change entry status" [ref=e2665] [cursor=pointer]:
+                - img [ref=e2666]
+            - listitem [ref=e2668]:
+              - button [ref=e2669] [cursor=pointer]:
+                - img [ref=e2670]
+            - listitem [ref=e2672]:
+              - link [ref=e2673] [cursor=pointer]:
+                - /url: https://www.theregister.com/security/2026/05/04/ai-boms-replace-sboms-as-way-to-track-ai-agents-and-bots/5221716
+                - img [ref=e2674]
+      - 'article "MedCity News Private Voice AI in Healthcare: How to Capture Critical Conversations Without Letting Patient Data Leave the Building" [ref=e2676]':
+        - generic [ref=e2677]:
+          - 'heading "MedCity News Private Voice AI in Healthcare: How to Capture Critical Conversations Without Letting Patient Data Leave the Building" [level=2] [ref=e2678]':
+            - 'link "MedCity News Private Voice AI in Healthcare: How to Capture Critical Conversations Without Letting Patient Data Leave the Building" [ref=e2679] [cursor=pointer]':
+              - /url: /search/entry/11956?q=AI
+              - img "MedCity News" [ref=e2680]
+              - text: "Private Voice AI in Healthcare: How to Capture Critical Conversations Without Letting Patient Data Leave the Building"
+          - link "Healthcare" [ref=e2682] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e2683]:
+          - list [ref=e2684]:
+            - listitem [ref=e2685]:
+              - link "MedCity News" [ref=e2686] [cursor=pointer]:
+                - /url: /feed/48/entries
+              - text: "|"
+            - listitem [ref=e2687]:
+              - time [ref=e2688]: 8 days ago
+          - list [ref=e2689]:
+            - listitem [ref=e2690]:
+              - button "Change entry status" [ref=e2691] [cursor=pointer]:
+                - img [ref=e2692]
+            - listitem [ref=e2694]:
+              - button [ref=e2695] [cursor=pointer]:
+                - img [ref=e2696]
+            - listitem [ref=e2698]:
+              - link [ref=e2699] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/private-voice-ai-in-healthcare-how-to-capture-critical-conversations-without-letting-patient-data-leave-the-building/
+                - img [ref=e2700]
+            - listitem [ref=e2702]:
+              - link "View Comments" [ref=e2703] [cursor=pointer]:
+                - /url: https://medcitynews.com/2026/05/private-voice-ai-in-healthcare-how-to-capture-critical-conversations-without-letting-patient-data-leave-the-building/#respond
+                - img [ref=e2704]
+      - 'article "Techmeme Sources: Trump delayed signing the AI EO because \"he just hates regulation\"; he spoke with Mark Zuckerberg, Elon Musk, and David Sacks just prior to the delay (Axios)" [ref=e2706]':
+        - generic [ref=e2707]:
+          - 'heading "Techmeme Sources: Trump delayed signing the AI EO because \"he just hates regulation\"; he spoke with Mark Zuckerberg, Elon Musk, and David Sacks just prior to the delay (Axios)" [level=2] [ref=e2708]':
+            - 'link "Techmeme Sources: Trump delayed signing the AI EO because \"he just hates regulation\"; he spoke with Mark Zuckerberg, Elon Musk, and David Sacks just prior to the delay (Axios)" [ref=e2709] [cursor=pointer]':
+              - /url: /search/entry/13093?q=AI
+              - img "Techmeme" [ref=e2710]
+              - text: "Sources: Trump delayed signing the AI EO because \"he just hates regulation\"; he spoke with Mark Zuckerberg, Elon Musk, and David Sacks just prior to the delay (Axios)"
+          - link "Tech News" [ref=e2712] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e2713]:
+          - list [ref=e2714]:
+            - listitem [ref=e2715]:
+              - link "Techmeme" [ref=e2716] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e2717]:
+              - time [ref=e2718]: yesterday
+          - list [ref=e2719]:
+            - listitem [ref=e2720]:
+              - button "Change entry status" [ref=e2721] [cursor=pointer]:
+                - img [ref=e2722]
+            - listitem [ref=e2724]:
+              - button [ref=e2725] [cursor=pointer]:
+                - img [ref=e2726]
+            - listitem [ref=e2728]:
+              - link [ref=e2729] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260521/p52#a260521p52
+                - img [ref=e2730]
+    - generic [ref=e2733]:
+      - generic [ref=e2734]:
+        - generic [ref=e2735]: « First
+        - generic [ref=e2736]: ‹ Previous
+      - link "Back to top" [ref=e2737] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=e2738]
+        - text: Back to top
+      - generic [ref=e2740]:
+        - generic [ref=e2741]:
+          - link "Next" [ref=e2742] [cursor=pointer]:
+            - /url: /search?offset=100&q=AI
+          - text: ›
+        - generic [ref=e2743]:
+          - link "Last" [ref=e2744] [cursor=pointer]:
+            - /url: /search?offset=2500&q=AI
+          - text: »

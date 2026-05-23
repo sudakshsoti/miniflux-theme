@@ -1,0 +1,810 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - navigation [ref=e4]:
+      - list [ref=e5]:
+        - 'listitem "Keyboard Shortcut: g u" [ref=e6] [cursor=pointer]':
+          - link "Unread, 28 unread entries" [ref=e7]:
+            - /url: /unread
+            - img [ref=e8]
+            - text: Unread
+            - generic [ref=e10]: (28)
+        - 'listitem "Keyboard Shortcut: g b" [ref=e11] [cursor=pointer]':
+          - link "Starred" [ref=e12]:
+            - /url: /starred
+            - img [ref=e13]
+            - text: Starred
+        - 'listitem "Keyboard Shortcut: g h" [ref=e15] [cursor=pointer]':
+          - link "History" [ref=e16]:
+            - /url: /history
+            - img [ref=e17]
+            - text: History
+        - 'listitem "Keyboard Shortcut: g f" [ref=e19] [cursor=pointer]':
+          - link "Feeds" [ref=e20]:
+            - /url: /feeds
+            - img [ref=e21]
+            - text: Feeds
+        - 'listitem "Keyboard Shortcut: g c" [ref=e23] [cursor=pointer]':
+          - link "Categories" [ref=e24]:
+            - /url: /categories
+            - img [ref=e25]
+            - text: Categories
+        - 'listitem "Keyboard Shortcut: /" [ref=e27] [cursor=pointer]':
+          - link "Search" [ref=e28]:
+            - /url: /search
+            - img [ref=e29]
+            - text: Search
+        - 'listitem "Keyboard Shortcut: g s" [ref=e31] [cursor=pointer]':
+          - link "Settings" [ref=e32]:
+            - /url: /settings
+            - img [ref=e33]
+            - text: Settings
+        - listitem [ref=e35] [cursor=pointer]:
+          - link "Logout" [ref=e36]:
+            - /url: /logout
+            - img [ref=e37]
+            - text: Logout
+  - region "Unread (28) 28 unread entries" [ref=e39]:
+    - generic [ref=e40]: 28 unread entries
+    - navigation "Unread Menu" [ref=e41]:
+      - list [ref=e42]:
+        - listitem [ref=e43]:
+          - button "Mark this page as read" [ref=e44] [cursor=pointer]:
+            - img [ref=e45]
+            - text: Mark this page as read
+        - listitem [ref=e47]:
+          - button "Mark all as read" [ref=e48] [cursor=pointer]:
+            - img [ref=e49]
+            - text: Mark all as read
+  - main [ref=e51]:
+    - text: « ‹ › »
+    - generic [ref=e52]:
+      - article "Dell says it has 5,000 clients for its AI Factory, a product line of servers with Nvidia chips, software, and services, including 1,000 new clients last quarter (Dina Bass/Bloomberg)" [ref=e53]:
+        - generic [ref=e54]:
+          - heading "Dell says it has 5,000 clients for its AI Factory, a product line of servers with Nvidia chips, software, and services, including 1,000 new clients last quarter (Dina Bass/Bloomberg)" [level=2] [ref=e55]:
+            - link "Dell says it has 5,000 clients for its AI Factory, a product line of servers with Nvidia chips, software, and services, including 1,000 new clients last quarter (Dina Bass/Bloomberg)" [ref=e56] [cursor=pointer]:
+              - /url: /unread/entry/13367
+          - link "Tech News" [ref=e58] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e59]:
+          - list [ref=e60]:
+            - listitem [ref=e61]:
+              - link "Techmeme" [ref=e62] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e63]:
+              - time [ref=e64]: 41 minutes ago
+          - list [ref=e65]:
+            - listitem [ref=e66]:
+              - button "Change entry status" [ref=e67] [cursor=pointer]:
+                - img [ref=e68]
+            - listitem [ref=e70]:
+              - button [ref=e71] [cursor=pointer]:
+                - img [ref=e72]
+            - listitem [ref=e74]:
+              - link [ref=e75] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260523/p9#a260523p9
+                - img [ref=e76]
+      - article "Delivery Hero says it received a takeover offer from Uber for €33 per share, a discount of 1.76% from Delivery Hero's close on Friday (Anusha Shah/Reuters)" [ref=e78]:
+        - generic [ref=e79]:
+          - heading "Delivery Hero says it received a takeover offer from Uber for €33 per share, a discount of 1.76% from Delivery Hero's close on Friday (Anusha Shah/Reuters)" [level=2] [ref=e80]:
+            - link "Delivery Hero says it received a takeover offer from Uber for €33 per share, a discount of 1.76% from Delivery Hero's close on Friday (Anusha Shah/Reuters)" [ref=e81] [cursor=pointer]:
+              - /url: /unread/entry/13366
+          - link "Tech News" [ref=e83] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e84]:
+          - list [ref=e85]:
+            - listitem [ref=e86]:
+              - link "Techmeme" [ref=e87] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e88]:
+              - time [ref=e89]: 2 hours ago
+          - list [ref=e90]:
+            - listitem [ref=e91]:
+              - button "Change entry status" [ref=e92] [cursor=pointer]:
+                - img [ref=e93]
+            - listitem [ref=e95]:
+              - button [ref=e96] [cursor=pointer]:
+                - img [ref=e97]
+            - listitem [ref=e99]:
+              - link [ref=e100] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260523/p8#a260523p8
+                - img [ref=e101]
+      - article "Iron And Fire" [ref=e103]:
+        - generic [ref=e104]:
+          - heading "Iron And Fire" [level=2] [ref=e105]:
+            - link "Iron And Fire" [ref=e106] [cursor=pointer]:
+              - /url: /unread/entry/13365
+          - link "Newsletters" [ref=e108] [cursor=pointer]:
+            - /url: /category/11/entries
+        - generic [ref=e109]:
+          - list [ref=e110]:
+            - listitem [ref=e111]:
+              - link "The Browser" [ref=e112] [cursor=pointer]:
+                - /url: /feed/93/entries
+              - text: "|"
+            - listitem [ref=e113]:
+              - time [ref=e114]: 2 hours ago
+          - list [ref=e115]:
+            - listitem [ref=e116]:
+              - button "Change entry status" [ref=e117] [cursor=pointer]:
+                - img [ref=e118]
+            - listitem [ref=e120]:
+              - button [ref=e121] [cursor=pointer]:
+                - img [ref=e122]
+            - listitem [ref=e124]:
+              - link [ref=e125] [cursor=pointer]:
+                - /url: https://thebrowser.com/free/iron-and-fire/
+                - img [ref=e126]
+      - article "A look at a copy of the AI EO that President Trump was expected to sign on Thursday; the unsigned EO emphasized that government AI reviews would be voluntary (Sophia Cai/Politico)" [ref=e128]:
+        - generic [ref=e129]:
+          - heading "A look at a copy of the AI EO that President Trump was expected to sign on Thursday; the unsigned EO emphasized that government AI reviews would be voluntary (Sophia Cai/Politico)" [level=2] [ref=e130]:
+            - link "A look at a copy of the AI EO that President Trump was expected to sign on Thursday; the unsigned EO emphasized that government AI reviews would be voluntary (Sophia Cai/Politico)" [ref=e131] [cursor=pointer]:
+              - /url: /unread/entry/13364
+          - link "Tech News" [ref=e133] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e134]:
+          - list [ref=e135]:
+            - listitem [ref=e136]:
+              - link "Techmeme" [ref=e137] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e138]:
+              - time [ref=e139]: 3 hours ago
+          - list [ref=e140]:
+            - listitem [ref=e141]:
+              - button "Change entry status" [ref=e142] [cursor=pointer]:
+                - img [ref=e143]
+            - listitem [ref=e145]:
+              - button [ref=e146] [cursor=pointer]:
+                - img [ref=e147]
+            - listitem [ref=e149]:
+              - link [ref=e150] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260523/p7#a260523p7
+                - img [ref=e151]
+      - article "Weekly Roundup – May 23, 2026" [ref=e153]:
+        - generic [ref=e154]:
+          - heading "Weekly Roundup – May 23, 2026" [level=2] [ref=e155]:
+            - link "Weekly Roundup – May 23, 2026" [ref=e156] [cursor=pointer]:
+              - /url: /unread/entry/13363
+          - link "Healthcare" [ref=e158] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e159]:
+          - list [ref=e160]:
+            - listitem [ref=e161]:
+              - link "Healthcare IT Today" [ref=e162] [cursor=pointer]:
+                - /url: /feed/52/entries
+              - text: "|"
+            - listitem [ref=e163]:
+              - time [ref=e164]: 3 hours ago
+          - list [ref=e165]:
+            - listitem [ref=e166]:
+              - button "Change entry status" [ref=e167] [cursor=pointer]:
+                - img [ref=e168]
+            - listitem [ref=e170]:
+              - button [ref=e171] [cursor=pointer]:
+                - img [ref=e172]
+            - listitem [ref=e174]:
+              - link [ref=e175] [cursor=pointer]:
+                - /url: https://www.healthcareittoday.com/2026/05/23/weekly-roundup-may-23-2026/
+                - img [ref=e176]
+      - article "A profile of TP-Link, whose share of the US consumer router market grew from 10% to 60%+ between 2019 and 2025, as it seeks to rebut national security concerns (Noah Berman/The Wire China)" [ref=e178]:
+        - generic [ref=e179]:
+          - heading "A profile of TP-Link, whose share of the US consumer router market grew from 10% to 60%+ between 2019 and 2025, as it seeks to rebut national security concerns (Noah Berman/The Wire China)" [level=2] [ref=e180]:
+            - link "A profile of TP-Link, whose share of the US consumer router market grew from 10% to 60%+ between 2019 and 2025, as it seeks to rebut national security concerns (Noah Berman/The Wire China)" [ref=e181] [cursor=pointer]:
+              - /url: /unread/entry/13362
+          - link "Tech News" [ref=e183] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e184]:
+          - list [ref=e185]:
+            - listitem [ref=e186]:
+              - link "Techmeme" [ref=e187] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e188]:
+              - time [ref=e189]: 4 hours ago
+          - list [ref=e190]:
+            - listitem [ref=e191]:
+              - button "Change entry status" [ref=e192] [cursor=pointer]:
+                - img [ref=e193]
+            - listitem [ref=e195]:
+              - button [ref=e196] [cursor=pointer]:
+                - img [ref=e197]
+            - listitem [ref=e199]:
+              - link [ref=e200] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260523/p6#a260523p6
+                - img [ref=e201]
+      - article "They Call It Stupid Hot For a Reason" [ref=e203]:
+        - generic [ref=e204]:
+          - heading "They Call It Stupid Hot For a Reason" [level=2] [ref=e205]:
+            - link "They Call It Stupid Hot For a Reason" [ref=e206] [cursor=pointer]:
+              - /url: /unread/entry/13360
+          - link "Art & Culture" [ref=e208] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e209]:
+          - list [ref=e210]:
+            - listitem [ref=e211]:
+              - link "Nautilus" [ref=e212] [cursor=pointer]:
+                - /url: /feed/5/entries
+              - text: "|"
+            - listitem [ref=e213]:
+              - time [ref=e214]: 5 hours ago
+          - list [ref=e215]:
+            - listitem [ref=e216]:
+              - button "Change entry status" [ref=e217] [cursor=pointer]:
+                - img [ref=e218]
+            - listitem [ref=e220]:
+              - button [ref=e221] [cursor=pointer]:
+                - img [ref=e222]
+            - listitem [ref=e224]:
+              - link [ref=e225] [cursor=pointer]:
+                - /url: https://nautil.us/they-call-it-stupid-hot-for-a-reason-1281187/
+                - img [ref=e226]
+      - article "Two space shuttle-era spacewalkers enter Astronaut Hall of Fame" [ref=e228]:
+        - generic [ref=e229]:
+          - heading "Two space shuttle-era spacewalkers enter Astronaut Hall of Fame" [level=2] [ref=e230]:
+            - link "Two space shuttle-era spacewalkers enter Astronaut Hall of Fame" [ref=e231] [cursor=pointer]:
+              - /url: /unread/entry/13361
+          - link "Tech News" [ref=e233] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e234]:
+          - list [ref=e235]:
+            - listitem [ref=e236]:
+              - link "Ars Technica" [ref=e237] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e238]:
+              - time [ref=e239]: 6 hours ago
+          - list [ref=e240]:
+            - listitem [ref=e241]:
+              - button "Change entry status" [ref=e242] [cursor=pointer]:
+                - img [ref=e243]
+            - listitem [ref=e245]:
+              - button [ref=e246] [cursor=pointer]:
+                - img [ref=e247]
+            - listitem [ref=e249]:
+              - link [ref=e250] [cursor=pointer]:
+                - /url: https://arstechnica.com/space/2026/05/two-space-shuttle-era-spacewalkers-enter-astronaut-hall-of-fame/
+                - img [ref=e251]
+            - listitem [ref=e253]:
+              - link "View Comments" [ref=e254] [cursor=pointer]:
+                - /url: https://arstechnica.com/space/2026/05/two-space-shuttle-era-spacewalkers-enter-astronaut-hall-of-fame/#comments
+                - img [ref=e255]
+      - article "China’s shark finning could lead to US seafood sanctions" [ref=e257]:
+        - generic [ref=e258]:
+          - heading "China’s shark finning could lead to US seafood sanctions" [level=2] [ref=e259]:
+            - link "China’s shark finning could lead to US seafood sanctions" [ref=e260] [cursor=pointer]:
+              - /url: /unread/entry/13349
+          - link "Tech News" [ref=e262] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e263]:
+          - list [ref=e264]:
+            - listitem [ref=e265]:
+              - link "Ars Technica" [ref=e266] [cursor=pointer]:
+                - /url: /feed/42/entries
+              - text: "|"
+            - listitem [ref=e267]:
+              - time [ref=e268]: 6 hours ago
+          - list [ref=e269]:
+            - listitem [ref=e270]:
+              - button "Change entry status" [ref=e271] [cursor=pointer]:
+                - img [ref=e272]
+            - listitem [ref=e274]:
+              - button [ref=e275] [cursor=pointer]:
+                - img [ref=e276]
+            - listitem [ref=e278]:
+              - link [ref=e279] [cursor=pointer]:
+                - /url: https://arstechnica.com/tech-policy/2026/05/chinas-shark-finning-could-lead-to-us-seafood-sanctions/
+                - img [ref=e280]
+      - 'article "Opinion: How the perimenopause movement is hurting women" [ref=e282]':
+        - generic [ref=e283]:
+          - 'heading "Opinion: How the perimenopause movement is hurting women" [level=2] [ref=e284]':
+            - 'link "Opinion: How the perimenopause movement is hurting women" [ref=e285] [cursor=pointer]':
+              - /url: /unread/entry/13350
+          - link "Healthcare" [ref=e287] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e288]:
+          - list [ref=e289]:
+            - listitem [ref=e290]:
+              - link "STAT" [ref=e291] [cursor=pointer]:
+                - /url: /feed/50/entries
+              - text: "|"
+            - listitem [ref=e292]:
+              - time [ref=e293]: 6 hours ago
+          - list [ref=e294]:
+            - listitem [ref=e295]:
+              - button "Change entry status" [ref=e296] [cursor=pointer]:
+                - img [ref=e297]
+            - listitem [ref=e299]:
+              - button [ref=e300] [cursor=pointer]:
+                - img [ref=e301]
+            - listitem [ref=e303]:
+              - link [ref=e304] [cursor=pointer]:
+                - /url: https://www.statnews.com/2026/05/23/perimenopause-misinformation-influencers-supplements-hormones/
+                - img [ref=e305]
+      - article "10 of the best books of 2026 so far" [ref=e307]:
+        - generic [ref=e308]:
+          - heading "10 of the best books of 2026 so far" [level=2] [ref=e309]:
+            - link "10 of the best books of 2026 so far" [ref=e310] [cursor=pointer]:
+              - /url: /unread/entry/13348
+          - link "Art & Culture" [ref=e312] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e313]:
+          - list [ref=e314]:
+            - listitem [ref=e315]:
+              - link "BBC Culture" [ref=e316] [cursor=pointer]:
+                - /url: /feed/60/entries
+              - text: "|"
+            - listitem [ref=e317]:
+              - time [ref=e318]: 6 hours ago
+          - list [ref=e319]:
+            - listitem [ref=e320]:
+              - button "Change entry status" [ref=e321] [cursor=pointer]:
+                - img [ref=e322]
+            - listitem [ref=e324]:
+              - button [ref=e325] [cursor=pointer]:
+                - img [ref=e326]
+            - listitem [ref=e328]:
+              - link [ref=e329] [cursor=pointer]:
+                - /url: https://www.bbc.com/culture/article/20260522-the-best-books-of-2026?ocid=global_culture_rss
+                - img [ref=e330]
+      - 'article "Dirty Frag, Copy Fail, Fragnesia: The start of a worrisome Linux security trend" [ref=e332]':
+        - generic [ref=e333]:
+          - 'heading "Dirty Frag, Copy Fail, Fragnesia: The start of a worrisome Linux security trend" [level=2] [ref=e334]':
+            - 'link "Dirty Frag, Copy Fail, Fragnesia: The start of a worrisome Linux security trend" [ref=e335] [cursor=pointer]':
+              - /url: /unread/entry/13351
+          - link "Infosec" [ref=e337] [cursor=pointer]:
+            - /url: /category/6/entries
+        - generic [ref=e338]:
+          - list [ref=e339]:
+            - listitem [ref=e340]:
+              - link "The Register - Security" [ref=e341] [cursor=pointer]:
+                - /url: /feed/30/entries
+              - text: "|"
+            - listitem [ref=e342]:
+              - time [ref=e343]: 6 hours ago
+          - list [ref=e344]:
+            - listitem [ref=e345]:
+              - button "Change entry status" [ref=e346] [cursor=pointer]:
+                - img [ref=e347]
+            - listitem [ref=e349]:
+              - button [ref=e350] [cursor=pointer]:
+                - img [ref=e351]
+            - listitem [ref=e353]:
+              - link [ref=e354] [cursor=pointer]:
+                - /url: https://www.theregister.com/security/2026/05/23/dirty-frag-copy-fail-fragnesia-the-start-of-a-worrisome-linux-security-trend/5244742
+                - img [ref=e355]
+      - article "As the US House probes Airbnb's use of Chinese AI models, CEO Brian Chesky says the company is not sharing data with Chinese firms and uses open-source models (Natalie Lung/Bloomberg)" [ref=e357]:
+        - generic [ref=e358]:
+          - heading "As the US House probes Airbnb's use of Chinese AI models, CEO Brian Chesky says the company is not sharing data with Chinese firms and uses open-source models (Natalie Lung/Bloomberg)" [level=2] [ref=e359]:
+            - link "As the US House probes Airbnb's use of Chinese AI models, CEO Brian Chesky says the company is not sharing data with Chinese firms and uses open-source models (Natalie Lung/Bloomberg)" [ref=e360] [cursor=pointer]:
+              - /url: /unread/entry/13358
+          - link "Tech News" [ref=e362] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e363]:
+          - list [ref=e364]:
+            - listitem [ref=e365]:
+              - link "Techmeme" [ref=e366] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e367]:
+              - time [ref=e368]: 7 hours ago
+          - list [ref=e369]:
+            - listitem [ref=e370]:
+              - button "Change entry status" [ref=e371] [cursor=pointer]:
+                - img [ref=e372]
+            - listitem [ref=e374]:
+              - button [ref=e375] [cursor=pointer]:
+                - img [ref=e376]
+            - listitem [ref=e378]:
+              - link [ref=e379] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260523/p5#a260523p5
+                - img [ref=e380]
+      - article "What Jack Kerouac Left Behind" [ref=e382]:
+        - generic [ref=e383]:
+          - heading "What Jack Kerouac Left Behind" [level=2] [ref=e384]:
+            - link "What Jack Kerouac Left Behind" [ref=e385] [cursor=pointer]:
+              - /url: /unread/entry/13357
+          - link "Art & Culture" [ref=e387] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e388]:
+          - list [ref=e389]:
+            - listitem [ref=e390]:
+              - link "The New Yorker" [ref=e391] [cursor=pointer]:
+                - /url: /feed/19/entries
+              - text: "|"
+            - listitem [ref=e392]:
+              - time [ref=e393]: 7 hours ago
+          - list [ref=e394]:
+            - listitem [ref=e395]:
+              - button "Change entry status" [ref=e396] [cursor=pointer]:
+                - img [ref=e397]
+            - listitem [ref=e399]:
+              - button [ref=e400] [cursor=pointer]:
+                - img [ref=e401]
+            - listitem [ref=e403]:
+              - link [ref=e404] [cursor=pointer]:
+                - /url: https://www.newyorker.com/culture/the-weekend-essay/what-jack-kerouac-left-behind
+                - img [ref=e405]
+      - article "What’s Missing from Belle Burden’s “Strangers”" [ref=e407]:
+        - generic [ref=e408]:
+          - heading "What’s Missing from Belle Burden’s “Strangers”" [level=2] [ref=e409]:
+            - link "What’s Missing from Belle Burden’s “Strangers”" [ref=e410] [cursor=pointer]:
+              - /url: /unread/entry/13356
+          - link "Art & Culture" [ref=e412] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e413]:
+          - list [ref=e414]:
+            - listitem [ref=e415]:
+              - link "The New Yorker" [ref=e416] [cursor=pointer]:
+                - /url: /feed/19/entries
+              - text: "|"
+            - listitem [ref=e417]:
+              - time [ref=e418]: 7 hours ago
+          - list [ref=e419]:
+            - listitem [ref=e420]:
+              - button "Change entry status" [ref=e421] [cursor=pointer]:
+                - img [ref=e422]
+            - listitem [ref=e424]:
+              - button [ref=e425] [cursor=pointer]:
+                - img [ref=e426]
+            - listitem [ref=e428]:
+              - link [ref=e429] [cursor=pointer]:
+                - /url: https://www.newyorker.com/books/page-turner/whats-missing-from-belle-burdens-strangers
+                - img [ref=e430]
+      - 'article "Play Shuffalo: Saturday, May 23, 2026" [ref=e432]':
+        - generic [ref=e433]:
+          - 'heading "Play Shuffalo: Saturday, May 23, 2026" [level=2] [ref=e434]':
+            - 'link "Play Shuffalo: Saturday, May 23, 2026" [ref=e435] [cursor=pointer]':
+              - /url: /unread/entry/13355
+          - link "Art & Culture" [ref=e437] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e438]:
+          - list [ref=e439]:
+            - listitem [ref=e440]:
+              - link "The New Yorker" [ref=e441] [cursor=pointer]:
+                - /url: /feed/19/entries
+              - text: "|"
+            - listitem [ref=e442]:
+              - time [ref=e443]: 7 hours ago
+          - list [ref=e444]:
+            - listitem [ref=e445]:
+              - button "Change entry status" [ref=e446] [cursor=pointer]:
+                - img [ref=e447]
+            - listitem [ref=e449]:
+              - button [ref=e450] [cursor=pointer]:
+                - img [ref=e451]
+            - listitem [ref=e453]:
+              - link [ref=e454] [cursor=pointer]:
+                - /url: https://www.newyorker.com/puzzles-and-games-dept/shuffalo/2026/05/23
+                - img [ref=e455]
+      - article "The Verve and Confrontation of Lisa Yuskavage’s Naked Ladies" [ref=e457]:
+        - generic [ref=e458]:
+          - heading "The Verve and Confrontation of Lisa Yuskavage’s Naked Ladies" [level=2] [ref=e459]:
+            - link "The Verve and Confrontation of Lisa Yuskavage’s Naked Ladies" [ref=e460] [cursor=pointer]:
+              - /url: /unread/entry/13354
+          - link "Art & Culture" [ref=e462] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e463]:
+          - list [ref=e464]:
+            - listitem [ref=e465]:
+              - link "The New Yorker" [ref=e466] [cursor=pointer]:
+                - /url: /feed/19/entries
+              - text: "|"
+            - listitem [ref=e467]:
+              - time [ref=e468]: 7 hours ago
+          - list [ref=e469]:
+            - listitem [ref=e470]:
+              - button "Change entry status" [ref=e471] [cursor=pointer]:
+                - img [ref=e472]
+            - listitem [ref=e474]:
+              - button [ref=e475] [cursor=pointer]:
+                - img [ref=e476]
+            - listitem [ref=e478]:
+              - link [ref=e479] [cursor=pointer]:
+                - /url: https://www.newyorker.com/culture/critics-notebook/the-verve-and-confrontation-of-lisa-yuskavages-naked-ladies
+                - img [ref=e480]
+      - article "Is the Working Class Finally Turning on Trump?" [ref=e482]:
+        - generic [ref=e483]:
+          - heading "Is the Working Class Finally Turning on Trump?" [level=2] [ref=e484]:
+            - link "Is the Working Class Finally Turning on Trump?" [ref=e485] [cursor=pointer]:
+              - /url: /unread/entry/13352
+          - link "Art & Culture" [ref=e487] [cursor=pointer]:
+            - /url: /category/2/entries
+        - generic [ref=e488]:
+          - list [ref=e489]:
+            - listitem [ref=e490]:
+              - link "The New Yorker" [ref=e491] [cursor=pointer]:
+                - /url: /feed/19/entries
+              - text: "|"
+            - listitem [ref=e492]:
+              - time [ref=e493]: 7 hours ago
+          - list [ref=e494]:
+            - listitem [ref=e495]:
+              - button "Change entry status" [ref=e496] [cursor=pointer]:
+                - img [ref=e497]
+            - listitem [ref=e499]:
+              - button [ref=e500] [cursor=pointer]:
+                - img [ref=e501]
+            - listitem [ref=e503]:
+              - link [ref=e504] [cursor=pointer]:
+                - /url: https://www.newyorker.com/news/the-lede/is-the-working-class-finally-turning-on-trump
+                - img [ref=e505]
+      - article "U.S. Ebola Travel Ban Faces Criticism From Congo Health Officials" [ref=e507]:
+        - generic [ref=e508]:
+          - heading "U.S. Ebola Travel Ban Faces Criticism From Congo Health Officials" [level=2] [ref=e509]:
+            - link "U.S. Ebola Travel Ban Faces Criticism From Congo Health Officials" [ref=e510] [cursor=pointer]:
+              - /url: /unread/entry/13347
+          - link "Healthcare" [ref=e512] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e513]:
+          - list [ref=e514]:
+            - listitem [ref=e515]:
+              - link "NYT Health" [ref=e516] [cursor=pointer]:
+                - /url: /feed/53/entries
+              - text: "|"
+            - listitem [ref=e517]:
+              - time [ref=e518]: 8 hours ago
+          - list [ref=e519]:
+            - listitem [ref=e520]:
+              - button "Change entry status" [ref=e521] [cursor=pointer]:
+                - img [ref=e522]
+            - listitem [ref=e524]:
+              - button [ref=e525] [cursor=pointer]:
+                - img [ref=e526]
+            - listitem [ref=e528]:
+              - link [ref=e529] [cursor=pointer]:
+                - /url: https://www.nytimes.com/2026/05/23/world/africa/ebola-outbreak-congo-shrug.html
+                - img [ref=e530]
+      - article "5 Takeaways From a Times Investigation on Autism Therapy Clinics" [ref=e532]:
+        - generic [ref=e533]:
+          - heading "5 Takeaways From a Times Investigation on Autism Therapy Clinics" [level=2] [ref=e534]:
+            - link "5 Takeaways From a Times Investigation on Autism Therapy Clinics" [ref=e535] [cursor=pointer]:
+              - /url: /unread/entry/13346
+          - link "Healthcare" [ref=e537] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e538]:
+          - list [ref=e539]:
+            - listitem [ref=e540]:
+              - link "NYT Health" [ref=e541] [cursor=pointer]:
+                - /url: /feed/53/entries
+              - text: "|"
+            - listitem [ref=e542]:
+              - time [ref=e543]: 8 hours ago
+          - list [ref=e544]:
+            - listitem [ref=e545]:
+              - button "Change entry status" [ref=e546] [cursor=pointer]:
+                - img [ref=e547]
+            - listitem [ref=e549]:
+              - button [ref=e550] [cursor=pointer]:
+                - img [ref=e551]
+            - listitem [ref=e553]:
+              - link [ref=e554] [cursor=pointer]:
+                - /url: https://www.nytimes.com/2026/05/23/health/autisim-clinics-investigation.html
+                - img [ref=e555]
+      - article "How Profit-Seeking Autism Clinics Can Harm Kids" [ref=e557]:
+        - generic [ref=e558]:
+          - heading "How Profit-Seeking Autism Clinics Can Harm Kids" [level=2] [ref=e559]:
+            - link "How Profit-Seeking Autism Clinics Can Harm Kids" [ref=e560] [cursor=pointer]:
+              - /url: /unread/entry/13345
+          - link "Healthcare" [ref=e562] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e563]:
+          - list [ref=e564]:
+            - listitem [ref=e565]:
+              - link "NYT Health" [ref=e566] [cursor=pointer]:
+                - /url: /feed/53/entries
+              - text: "|"
+            - listitem [ref=e567]:
+              - time [ref=e568]: 8 hours ago
+          - list [ref=e569]:
+            - listitem [ref=e570]:
+              - button "Change entry status" [ref=e571] [cursor=pointer]:
+                - img [ref=e572]
+            - listitem [ref=e574]:
+              - button [ref=e575] [cursor=pointer]:
+                - img [ref=e576]
+            - listitem [ref=e578]:
+              - link [ref=e579] [cursor=pointer]:
+                - /url: https://www.nytimes.com/video/health/100000010889107/how-profit-seeking-autism-clinics-can-harm-kids.html
+                - img [ref=e580]
+      - 'article "Short Naps, Long Hours: How Autism Clinics Squeeze Medicaid Dollars Out of Preschoolers" [ref=e582]':
+        - generic [ref=e583]:
+          - 'heading "Short Naps, Long Hours: How Autism Clinics Squeeze Medicaid Dollars Out of Preschoolers" [level=2] [ref=e584]':
+            - 'link "Short Naps, Long Hours: How Autism Clinics Squeeze Medicaid Dollars Out of Preschoolers" [ref=e585] [cursor=pointer]':
+              - /url: /unread/entry/13344
+          - link "Healthcare" [ref=e587] [cursor=pointer]:
+            - /url: /category/10/entries
+        - generic [ref=e588]:
+          - list [ref=e589]:
+            - listitem [ref=e590]:
+              - link "NYT Health" [ref=e591] [cursor=pointer]:
+                - /url: /feed/53/entries
+              - text: "|"
+            - listitem [ref=e592]:
+              - time [ref=e593]: 8 hours ago
+          - list [ref=e594]:
+            - listitem [ref=e595]:
+              - button "Change entry status" [ref=e596] [cursor=pointer]:
+                - img [ref=e597]
+            - listitem [ref=e599]:
+              - button [ref=e600] [cursor=pointer]:
+                - img [ref=e601]
+            - listitem [ref=e603]:
+              - link [ref=e604] [cursor=pointer]:
+                - /url: https://www.nytimes.com/2026/05/23/health/autism-therapy-clinics.html
+                - img [ref=e605]
+      - article "What if I Just Want to Stay Home?" [ref=e607]:
+        - generic [ref=e608]:
+          - heading "What if I Just Want to Stay Home?" [level=2] [ref=e609]:
+            - link "What if I Just Want to Stay Home?" [ref=e610] [cursor=pointer]:
+              - /url: /unread/entry/13343
+          - link "Newsletters" [ref=e612] [cursor=pointer]:
+            - /url: /category/11/entries
+        - generic [ref=e613]:
+          - list [ref=e614]:
+            - listitem [ref=e615]:
+              - link "No Sidebar" [ref=e616] [cursor=pointer]:
+                - /url: /feed/63/entries
+              - text: "|"
+            - listitem [ref=e617]:
+              - time [ref=e618]: 8 hours ago
+          - list [ref=e619]:
+            - listitem [ref=e620]:
+              - button "Change entry status" [ref=e621] [cursor=pointer]:
+                - img [ref=e622]
+            - listitem [ref=e624]:
+              - button [ref=e625] [cursor=pointer]:
+                - img [ref=e626]
+            - listitem [ref=e628]:
+              - link [ref=e629] [cursor=pointer]:
+                - /url: https://nosidebar.com/what-if-i-just-want-to-stay-home/
+                - img [ref=e630]
+      - article "Q&A with Sundar Pichai on the future of Google Search, Google's place in the AI race, public skepticism toward AI, AI agents, AI safety, TPUs, and more (New York Times)" [ref=e632]:
+        - generic [ref=e633]:
+          - heading "Q&A with Sundar Pichai on the future of Google Search, Google's place in the AI race, public skepticism toward AI, AI agents, AI safety, TPUs, and more (New York Times)" [level=2] [ref=e634]:
+            - link "Q&A with Sundar Pichai on the future of Google Search, Google's place in the AI race, public skepticism toward AI, AI agents, AI safety, TPUs, and more (New York Times)" [ref=e635] [cursor=pointer]:
+              - /url: /unread/entry/13342
+          - link "Tech News" [ref=e637] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e638]:
+          - list [ref=e639]:
+            - listitem [ref=e640]:
+              - link "Techmeme" [ref=e641] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e642]:
+              - time [ref=e643]: 11 hours ago
+          - list [ref=e644]:
+            - listitem [ref=e645]:
+              - button "Change entry status" [ref=e646] [cursor=pointer]:
+                - img [ref=e647]
+            - listitem [ref=e649]:
+              - button [ref=e650] [cursor=pointer]:
+                - img [ref=e651]
+            - listitem [ref=e653]:
+              - link [ref=e654] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260523/p4#a260523p4
+                - img [ref=e655]
+      - article "FOIA lawsuit documents show hackers who breached SolarWinds potentially had access to all \"treasury.gov\" email addresses from July 6, 2020 to October 12, 2020 (Jordan Robertson/Bloomberg)" [ref=e657]:
+        - generic [ref=e658]:
+          - heading "FOIA lawsuit documents show hackers who breached SolarWinds potentially had access to all \"treasury.gov\" email addresses from July 6, 2020 to October 12, 2020 (Jordan Robertson/Bloomberg)" [level=2] [ref=e659]:
+            - link "FOIA lawsuit documents show hackers who breached SolarWinds potentially had access to all \"treasury.gov\" email addresses from July 6, 2020 to October 12, 2020 (Jordan Robertson/Bloomberg)" [ref=e660] [cursor=pointer]:
+              - /url: /unread/entry/13341
+          - link "Tech News" [ref=e662] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e663]:
+          - list [ref=e664]:
+            - listitem [ref=e665]:
+              - link "Techmeme" [ref=e666] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e667]:
+              - time [ref=e668]: 12 hours ago
+          - list [ref=e669]:
+            - listitem [ref=e670]:
+              - button "Change entry status" [ref=e671] [cursor=pointer]:
+                - img [ref=e672]
+            - listitem [ref=e674]:
+              - button [ref=e675] [cursor=pointer]:
+                - img [ref=e676]
+            - listitem [ref=e678]:
+              - link [ref=e679] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260523/p3#a260523p3
+                - img [ref=e680]
+      - article "Cloudflare CEO Matthew Prince says AI won't replace builders or sellers, but it will affect middle managers, operations jobs, and other \"measuring\" positions (Matthew Prince/Wall Street Journal)" [ref=e682]:
+        - generic [ref=e683]:
+          - heading "Cloudflare CEO Matthew Prince says AI won't replace builders or sellers, but it will affect middle managers, operations jobs, and other \"measuring\" positions (Matthew Prince/Wall Street Journal)" [level=2] [ref=e684]:
+            - link "Cloudflare CEO Matthew Prince says AI won't replace builders or sellers, but it will affect middle managers, operations jobs, and other \"measuring\" positions (Matthew Prince/Wall Street Journal)" [ref=e685] [cursor=pointer]:
+              - /url: /unread/entry/13340
+          - link "Tech News" [ref=e687] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e688]:
+          - list [ref=e689]:
+            - listitem [ref=e690]:
+              - link "Techmeme" [ref=e691] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e692]:
+              - time [ref=e693]: 12 hours ago
+          - list [ref=e694]:
+            - listitem [ref=e695]:
+              - button "Change entry status" [ref=e696] [cursor=pointer]:
+                - img [ref=e697]
+            - listitem [ref=e699]:
+              - button [ref=e700] [cursor=pointer]:
+                - img [ref=e701]
+            - listitem [ref=e703]:
+              - link [ref=e704] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260523/p2#a260523p2
+                - img [ref=e705]
+      - article "SpaceX launches its biggest, most beefed-up Starship yet on a test flight" [ref=e707]:
+        - generic [ref=e708]:
+          - heading "SpaceX launches its biggest, most beefed-up Starship yet on a test flight" [level=2] [ref=e709]:
+            - link "SpaceX launches its biggest, most beefed-up Starship yet on a test flight" [ref=e710] [cursor=pointer]:
+              - /url: /unread/entry/13338
+          - link "Science" [ref=e712] [cursor=pointer]:
+            - /url: /category/5/entries
+        - generic [ref=e713]:
+          - list [ref=e714]:
+            - listitem [ref=e715]:
+              - 'link "NPR Topics: Science" [ref=e716] [cursor=pointer]':
+                - /url: /feed/59/entries
+              - text: "|"
+            - listitem [ref=e717]:
+              - time [ref=e718]: 12 hours ago
+          - list [ref=e719]:
+            - listitem [ref=e720]:
+              - button "Change entry status" [ref=e721] [cursor=pointer]:
+                - img [ref=e722]
+            - listitem [ref=e724]:
+              - button [ref=e725] [cursor=pointer]:
+                - img [ref=e726]
+            - listitem [ref=e728]:
+              - link [ref=e729] [cursor=pointer]:
+                - /url: https://www.npr.org/2026/05/23/nx-s1-5832402/spacex-biggest-starship-flight
+                - img [ref=e730]
+      - article "Samsung's bonus deal is fueling employee resentment over a 100x payout gap between memory division staff and those making smartphones, TVs, and home appliances (Yoolim Lee/Bloomberg)" [ref=e732]:
+        - generic [ref=e733]:
+          - heading "Samsung's bonus deal is fueling employee resentment over a 100x payout gap between memory division staff and those making smartphones, TVs, and home appliances (Yoolim Lee/Bloomberg)" [level=2] [ref=e734]:
+            - link "Samsung's bonus deal is fueling employee resentment over a 100x payout gap between memory division staff and those making smartphones, TVs, and home appliances (Yoolim Lee/Bloomberg)" [ref=e735] [cursor=pointer]:
+              - /url: /unread/entry/13339
+          - link "Tech News" [ref=e737] [cursor=pointer]:
+            - /url: /category/9/entries
+        - generic [ref=e738]:
+          - list [ref=e739]:
+            - listitem [ref=e740]:
+              - link "Techmeme" [ref=e741] [cursor=pointer]:
+                - /url: /feed/41/entries
+              - text: "|"
+            - listitem [ref=e742]:
+              - time [ref=e743]: 12 hours ago
+          - list [ref=e744]:
+            - listitem [ref=e745]:
+              - button "Change entry status" [ref=e746] [cursor=pointer]:
+                - img [ref=e747]
+            - listitem [ref=e749]:
+              - button [ref=e750] [cursor=pointer]:
+                - img [ref=e751]
+            - listitem [ref=e753]:
+              - link [ref=e754] [cursor=pointer]:
+                - /url: https://www.techmeme.com/260523/p1#a260523p1
+                - img [ref=e755]
+    - list [ref=e758]:
+      - listitem [ref=e759]:
+        - button "Mark this page as read" [ref=e760] [cursor=pointer]:
+          - img [ref=e761]
+          - text: Mark this page as read
+    - generic [ref=e764]:
+      - generic [ref=e765]:
+        - generic [ref=e766]: « First
+        - generic [ref=e767]: ‹ Previous
+      - link "Back to top" [ref=e768] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=e769]
+        - text: Back to top
+      - generic [ref=e771]:
+        - generic [ref=e772]: Next ›
+        - generic [ref=e773]: Last »
