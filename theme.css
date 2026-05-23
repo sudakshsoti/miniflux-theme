@@ -111,6 +111,13 @@ a:hover {
   box-shadow: 0 0 0 2px var(--bg-base), 0 0 0 4px var(--accent) !important;
   border-radius: 3px;
 }
+/* Articles already get a strong keyboard indicator from .current-item
+   (left-accent border + bg-card fill). Suppress the focus halo on them so
+   the 4px accent ring doesn't bleed into the gap above and below the article. */
+.items .item:focus-visible,
+.items .item:focus {
+  box-shadow: none !important;
+}
 
 /* === HEADER === */
 .header {
@@ -137,10 +144,11 @@ a:hover {
   margin: 0 !important;
   padding: 0 !important;
 }
-/* Primary nav (first <ul>) fills available width and distributes its
-   items across it; secondary <ul> (Logout) collapses to content and
-   sits at the right edge via the nav's space-between. */
-.header nav > ul:first-child {
+/* The nav contains .logo (hidden on desktop) + a single <ul>. Make the ul
+   span the full available width and distribute its items across it.
+   :first-child fails because .logo is the literal first child of nav, so
+   target the ul directly. */
+.header nav > ul {
   flex: 1 1 auto !important;
   justify-content: space-between !important;
 }
@@ -155,11 +163,18 @@ a:hover {
   align-items: center;
   gap: 0.35rem;
   padding: 0.1rem 0;
-  line-height: 1.2;
+  line-height: 1;
 }
+/* The 16px SVG and 14px-ish text line-box have different visual centres.
+   Setting the SVG height to match the text cap-height (≈1em) and shifting
+   it down 0.5px brings their optical centres into agreement. */
 .header li a svg,
 .header li a img {
   vertical-align: middle;
+  width: 1em !important;
+  height: 1em !important;
+  flex-shrink: 0;
+  transform: translateY(0.5px);
 }
 .header a {
   font-family: var(--font-body) !important;
@@ -247,9 +262,11 @@ a:hover {
     display: flex !important;
     flex-direction: column !important;
     align-items: flex-start !important;
-    gap: 0.5rem !important;
+    gap: 0.6rem !important;
     width: 100% !important;
-    margin-top: 0.5rem !important;
+    margin-top: 0.75rem !important;
+    padding-top: 0.75rem !important;
+    border-top: 1px solid var(--border-subtle) !important;
   }
 }
 
@@ -338,12 +355,11 @@ a.page-link:visited {
   margin: 0 !important;
   padding: 0 !important;
 }
-/* Mark-as-read button group, right-aligned.
-   The discriminator: only the Unread / History menu contains a real
-   <button class="page-button">. Feeds / Categories / Settings sub-nav
-   use <a> chips — those stay left-aligned. */
+/* All .page-header nav chip rows sit left-aligned — bulk mark-as-read,
+   primary nav, and Settings sub-nav share the same starting edge. */
 .page-header > nav > ul {
   display: flex !important;
+  justify-content: flex-start !important;
   align-items: center !important;
   flex-wrap: wrap !important;
   gap: 0.5rem !important;
@@ -351,16 +367,6 @@ a.page-link:visited {
   margin: 1rem 0 1.5rem !important;
   padding: 0 !important;
   list-style: none !important;
-}
-/* Right-align ONLY the mark-as-read menu (the two-button "page" + "all"
-   menu on /unread and /history). /feeds also contains a button.page-button
-   (the Refresh action) so :has(button.page-button) is too broad; the unique
-   signal is data-action="markPageAsRead" on the first button. */
-.page-header > nav > ul:has(button[data-action="markPageAsRead"]) {
-  justify-content: flex-end !important;
-}
-.page-header > nav > ul:not(:has(button[data-action="markPageAsRead"])) {
-  justify-content: flex-start !important;
 }
 .page-header > nav > ul > li {
   list-style: none !important;
@@ -447,7 +453,12 @@ button.page-button:hover {
   margin: 0 !important;
 }
 .items .item {
-  padding: 1rem 0;
+  /* Symmetric vertical padding so the border-bottom sits centred in the gap.
+     margin reset removes Miniflux's default 20px margin-bottom on articles,
+     which was compressing the next item's top-padding against the divider
+     (17px above the divider, 32px below it pre-reset). */
+  padding: 1rem 0 !important;
+  margin: 0 !important;
   border: none !important;
   box-shadow: none !important;
   border-bottom: 1px solid color-mix(in oklch, var(--fg-primary) 7%, var(--bg-base)) !important;
@@ -1171,11 +1182,23 @@ label {
 }
 
 /* === SETTINGS FIELDSETS === */
+/* Editorial section break: a centred 60%-width hairline above each fieldset
+   instead of a full-width hard cut. The ::before pseudo carries the rule so
+   the fieldset's own border stays clean. */
 fieldset {
   border: none !important;
-  border-top: 1px solid var(--border-subtle) !important;
-  padding: 1.5rem 0 0.5rem !important;
-  margin: 2rem 0 0 !important;
+  padding: 1.75rem 0 0.5rem !important;
+  margin: 2.5rem 0 0 !important;
+  position: relative;
+}
+fieldset::before {
+  content: "";
+  display: block;
+  width: 100%;
+  margin: 0 0 1.75rem;
+  /* Test value: L=0.46 sits above --border-strong (0.36) for stronger
+     section break against bg-base (L=0.20). */
+  border-top: 1px solid oklch(0.46 0.006 75);
 }
 fieldset > legend {
   font-family: var(--font-body) !important;
@@ -1187,9 +1210,11 @@ fieldset > legend {
   float: none !important;
 }
 fieldset:first-of-type {
-  border-top: none !important;
   padding-top: 0 !important;
   margin-top: 0 !important;
+}
+fieldset:first-of-type::before {
+  display: none;
 }
 fieldset label {
   display: block;
@@ -1276,9 +1301,8 @@ table:not(.entry-content table) td {
 
 /* === MOBILE === */
 @media (max-width: 600px) {
-  body {
-    padding: 0 1rem !important;
-  }
+  /* Keep body padding at 1.25rem to match desktop — gives entry-content a
+     20px gutter from the viewport edge instead of a tight 16px. */
   .header ul {
     gap: 0.35rem;
     font-size: 0.8rem;
@@ -1321,15 +1345,27 @@ table:not(.entry-content table) td {
     display: inline-block;
     vertical-align: bottom;
   }
-  /* Mark-as-read chips fill the row instead of huddling right. */
-  .page-header > nav > ul:has(button[data-action="markPageAsRead"]) {
-    justify-content: stretch !important;
+  /* Entry action chips: 2-column grid so the 4 buttons sit in a clean
+     2×2 instead of wrapping irregularly at content-width. */
+  .entry-actions ul {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 0.5rem !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    list-style: none !important;
   }
-  .page-header > nav > ul:has(button[data-action="markPageAsRead"]) > li {
-    flex: 1 1 0 !important;
+  .entry-actions ul li {
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
   }
-  .page-header > nav > ul:has(button[data-action="markPageAsRead"]) > li > button.page-button {
+  .entry-actions ul li button,
+  .entry-actions ul li a {
     width: 100% !important;
     justify-content: center !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 0.35rem !important;
   }
 }
