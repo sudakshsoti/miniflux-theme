@@ -4,23 +4,36 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What This Is
 
-Custom CSS theme for [Miniflux](https://miniflux.app/) RSS reader. Single file (`theme.css`), no build step. Apply by pasting into Miniflux Settings > Custom CSS.
+Custom CSS + JS theme for [Miniflux](https://miniflux.app/) RSS reader. Two files, no build step:
+- `theme.css` — paste into Miniflux Settings > Custom CSS
+- `theme.js` (optional) — paste into Miniflux Settings > Custom JavaScript; replaces every Miniflux icon with Phosphor Icons Regular
 
 ## Setup
 
 1. Paste `theme.css` into **Miniflux Settings > Custom CSS**
 2. Set **External font hosts** to: `fonts.googleapis.com fonts.gstatic.com` (for the free fallback fonts)
 3. **Optional (for the full commercial-font experience):** upload the WOFF2 files in `fonts/` to the Caddy webroot at `/static/fonts/`. Without these, the theme falls back to Inter + JetBrains Mono from Google Fonts — still cohesive, no manual setup required.
+4. **Optional (Phosphor icons):** paste `theme.js` into **Miniflux Settings > Custom JavaScript**. No external dependencies or host permissions required.
 
 ## Architecture
 
-The theme is one CSS file with this structure:
+### theme.css
+
+Structure:
 1. **Google Fonts `@import`** — Inter + JetBrains Mono, lazy-loaded only when the primary self-hosted fonts are missing
 2. **`@font-face`** declarations for self-hosted National 2 (body) and Berkeley Mono (mono), served by Caddy at `/static/fonts/`
 3. **Design tokens** in `:root` CSS variables (OKLCH-based, dark editorial palette)
 4. **Component styles** — base, header, pagination, feed list, article view, forms, etc.
 
 All styling uses CSS variables defined in `:root`. To change colors, only edit the token block. The rest of the file references `var(--token)`.
+
+### theme.js (optional)
+
+A single IIFE with no dependencies. Three moving parts:
+
+1. **`PH` object** — 35 Miniflux sprite IDs mapped to Phosphor Regular SVG path-data strings (256×256 viewBox, `fill="currentColor"`). The `unstar` entry uses the Phosphor fill variant so a starred entry shows a filled star.
+2. **`installTemplates()`** — runs immediately on script evaluation. For each sprite ID, finds the matching `<template id="icon-NAME">` in the DOM (created by Miniflux's server-side render) and replaces its content with a Phosphor SVG. This is the primary hook: Miniflux's own `setIconAndLabelElement()` clones from these templates on every toggle, so all subsequent state changes automatically use Phosphor.
+3. **`sweepSubtree(root)` + `MutationObserver`** — a one-time sweep on `DOMContentLoaded` fixes the initial server-rendered `<svg class="icon"><use href="...#icon-NAME"/></svg>` elements. The observer handles any dynamic additions (AJAX navigation, template clones that bypass the `installTemplates` path). The observer disconnects during its own DOM writes to prevent re-entry loops.
 
 ## Color System
 
@@ -61,6 +74,31 @@ Templates are Go templates embedded in the miniflux/v2 binary. Key structures:
 - Category tags: `<span class="category"><a href="...">`
 - Unread counters: `.unread-counter-wrapper` / `.counter`
 - Current item (keyboard nav): `.item.current-item`
+
+### Icon / sprite system (load-bearing for theme.js)
+
+Miniflux renders icons via an SVG sprite and `<template>` elements:
+
+**Initial server render** (every icon in the app):
+```html
+<svg class="icon" aria-hidden="true">
+  <use href="/static/bin/sprite.svg?v=…#icon-NAME"/>
+</svg>
+<span class="icon-label">Visible label</span>
+```
+
+**Client-side re-render on toggle** (`setIconAndLabelElement` in `app.js`):
+1. Wipes button content (`setButtonToLoadingState` → blank during XHR)
+2. Clones from `<template id="icon-NAME">` in the DOM
+3. Appends the clone + a new `.icon-label` span
+
+The full sprite ID list (35 entries): `about`, `add-category`, `add-feed`, `api`, `categories`, `chevron-down`, `comment`, `delete`, `edit`, `entries`, `external-link`, `feed-export`, `feed-import`, `feeds`, `history`, `home`, `logout`, `mark-all-as-read`, `mark-page-as-read`, `read`, `refresh`, `save`, `scraper`, `search`, `sessions`, `settings`, `share`, `show-all-entries`, `show-unread-entries`, `star`, `third-party-services`, `unread`, `unstar`, `up`, `users`.
+
+**Toggle button data attributes** (action buttons in `.item-meta-icons` and `.entry-actions`):
+- `data-toggle-status` with `data-value="read"` (current state: unread, shows `icon-read`) or `data-value="unread"` (current state: read, shows `icon-unread`)
+- `data-toggle-starred` with `data-value="star"` (not starred, shows `icon-star`) or `data-value="unstar"` (starred, shows `icon-unstar`)
+- `data-fetch-content-entry` — fetch original content → `icon-scraper`
+- `data-action="save"` — save to read-later integration → `icon-save`
 
 ## Documentation Lookups (Context7)
 

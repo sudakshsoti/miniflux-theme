@@ -1,6 +1,6 @@
 # Editorial — a Miniflux theme
 
-A dark, editorial reading theme for [Miniflux](https://miniflux.app/). Built around a calm warm-neutral palette in OKLCH, a real typographic hierarchy, and the restraint of a good print magazine. One CSS file, no build step, no JavaScript.
+A dark, editorial reading theme for [Miniflux](https://miniflux.app/). Built around a calm warm-neutral palette in OKLCH, a real typographic hierarchy, and the restraint of a good print magazine. Two files — `theme.css` for the full visual treatment, and an optional `theme.js` that replaces every Miniflux icon with [Phosphor Icons](https://phosphoricons.com/) — no build step.
 
 ![Editorial theme — article view](screenshots/article.png)
 
@@ -23,6 +23,7 @@ Most Miniflux themes recolour the default and stop there. This one treats the re
    fonts.googleapis.com fonts.gstatic.com
    ```
 4. Save. That's it. The theme runs on Inter (body and UI) and JetBrains Mono (code and counters), loaded from Google Fonts.
+5. **(Optional) Phosphor icons.** Open **Settings → Custom JavaScript**, paste the full contents of [`theme.js`](theme.js), save. Every icon across the app — entry actions, header nav, settings, feed list — switches to Phosphor Regular. Skip this step and Miniflux's default sprite is used; the CSS theme works either way.
 
 ## Typography
 
@@ -89,11 +90,19 @@ Everything is driven by CSS custom properties in the `:root` block at the top of
 
 All overrides use `!important` because Miniflux's built-in styles are aggressive and require it.
 
+## Icons
+
+`theme.js` replaces all 35 Miniflux sprite icons with [Phosphor Icons](https://phosphoricons.com/) Regular weight. The SVG path data is inlined — no CDN call, no external host to whitelist.
+
+The swap works in two passes: it overrides Miniflux's `<template id="icon-NAME">` elements so the app's own toggle code clones Phosphor on every state change (read/unread, star/unstar), then does a one-time sweep of the initial server-rendered icons. A MutationObserver catches anything that loads dynamically.
+
+Phosphor is by Helena Zhang and Tobias Fried, MIT licensed.
+
 ## Compatibility
 
 - Built against current Miniflux (v2). The selectors track Miniflux's template class names.
 - Requires a browser with OKLCH and `color-mix()` support (all evergreen browsers since 2023).
-- No JavaScript, no external requests beyond the optional Google Fonts fallback.
+- `theme.js` requires no special permissions; `theme.css` makes one optional request to Google Fonts for the free fallback fonts.
 
 ## Contributing
 

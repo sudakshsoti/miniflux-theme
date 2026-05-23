@@ -439,7 +439,9 @@ a.page-link {
   width: 16px !important;
   height: 16px !important;
   stroke-width: 1.5 !important;
+  fill: currentColor !important;
 }
+
 .items .item:hover .item-meta-icons,
 .items .item.current-item .item-meta-icons {
   opacity: 1;
