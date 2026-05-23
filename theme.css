@@ -73,6 +73,22 @@
 
   --font-body:     'National 2', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --font-mono:     'Berkeley Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Chip — ghost (default). One system covers page sub-nav, page-header
+     buttons, entry actions. Padding stays per-context. */
+  --chip-bg:            var(--bg-card);
+  --chip-fg:            var(--fg-secondary);
+  --chip-fg-hover:      var(--fg-primary);
+  --chip-border:        var(--border-subtle);
+  --chip-bg-hover:      var(--bg-elevated);
+  --chip-border-hover:  var(--accent);
+
+  /* Chip — primary. Committing actions only: form submits + Refresh all feeds. */
+  --chip-bg-primary:           var(--accent);
+  --chip-fg-primary:           var(--bg-base);
+  --chip-border-primary:       var(--accent);
+  --chip-bg-primary-hover:     oklch(0.79 0.13 70);
+  --chip-border-primary-hover: oklch(0.79 0.13 70);
 }
 
 /* === BASE === */
@@ -332,24 +348,35 @@ a.page-link,
   display: inline-flex !important;
   align-items: center !important;
   gap: 0.35rem !important;
-  background: var(--bg-card) !important;
-  border: 1px solid var(--border-subtle) !important;
-  color: var(--fg-secondary) !important;
+  background: var(--chip-bg) !important;
+  border: 1px solid var(--chip-border) !important;
+  color: var(--chip-fg) !important;
   font-family: var(--font-body) !important;
   font-weight: 500 !important;
   font-size: 0.8125rem !important;
+  line-height: 1.25 !important;
   border-radius: 6px !important;
   padding: 0.35rem 0.7rem !important;
   text-decoration: none !important;
   cursor: pointer;
   transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
+/* Constrain icons to match the page-button-group baseline. Without this,
+   <a> chips inherit Miniflux's 16×16 svg.icon default and render taller
+   than sibling <button> chips on the same page. */
+.page-header nav ul li a svg,
+a.page-link svg,
+.page-header .page-header-action-form button svg {
+  width: 14px !important;
+  height: 14px !important;
+  flex-shrink: 0;
+}
 .page-header nav ul li a:hover,
 a.page-link:hover,
 .page-header .page-header-action-form button:hover {
-  background: var(--bg-elevated) !important;
-  color: var(--fg-primary) !important;
-  border-color: var(--border-strong) !important;
+  background: var(--chip-bg-hover) !important;
+  color: var(--chip-fg-hover) !important;
+  border-color: var(--chip-border-hover) !important;
 }
 .page-header nav ul li a:visited,
 a.page-link:visited {
@@ -388,10 +415,10 @@ a.page-link:visited {
   font-family: var(--font-body) !important;
   font-weight: 500 !important;
   padding: 0.35rem 0.7rem !important;
-  background: var(--bg-card) !important;
-  border: 1px solid var(--border-subtle) !important;
+  background: var(--chip-bg) !important;
+  border: 1px solid var(--chip-border) !important;
   border-radius: 6px !important;
-  color: var(--fg-secondary) !important;
+  color: var(--chip-fg) !important;
   cursor: pointer;
   transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
@@ -410,9 +437,9 @@ a.page-link:visited {
 .page-header button.page-button:hover,
 .page-header .page-button-group button:hover,
 .page-header nav > button:hover {
-  background: var(--bg-elevated) !important;
-  color: var(--fg-primary) !important;
-  border-color: var(--border-strong) !important;
+  background: var(--chip-bg-hover) !important;
+  color: var(--chip-fg-hover) !important;
+  border-color: var(--chip-border-hover) !important;
 }
 /* Form submit buttons inside nav are full chip, not icon-only — override back */
 .page-header form.page-header-action-form button {
@@ -854,9 +881,9 @@ h1.entry-title {
 .entry-actions li a,
 .button,
 button.button {
-  background: var(--bg-card) !important;
-  border: 1px solid var(--border-subtle) !important;
-  color: var(--fg-secondary) !important;
+  background: var(--chip-bg) !important;
+  border: 1px solid var(--chip-border) !important;
+  color: var(--chip-fg) !important;
   font-family: var(--font-body) !important;
   font-weight: 500;
   border-radius: 6px;
@@ -870,13 +897,35 @@ button.button {
 .entry-actions li a:hover,
 .button:hover,
 button.button:hover {
-  background: var(--bg-elevated) !important;
-  color: var(--fg-primary) !important;
-  border-color: var(--border-strong) !important;
+  background: var(--chip-bg-hover) !important;
+  color: var(--chip-fg-hover) !important;
+  border-color: var(--chip-border-hover) !important;
 }
 .entry-actions a:visited,
 .entry-actions li a:visited {
   color: var(--fg-secondary) !important;
+}
+
+/* === CHIP — PRIMARY VARIANT ===
+   One committing action per surface: form submits + Refresh all feeds.
+   Selectors listed explicitly so any future button defaults to ghost
+   until consciously promoted. Both action="…" patterns and the fieldset
+   submit are listed because Miniflux's form markup varies by template. */
+.page-header form.page-header-action-form button,
+form[action="/login"] button[type="submit"],
+form[action^="/subscribe"] button[type="submit"],
+form fieldset button[type="submit"] {
+  background: var(--chip-bg-primary) !important;
+  color: var(--chip-fg-primary) !important;
+  border-color: var(--chip-border-primary) !important;
+}
+.page-header form.page-header-action-form button:hover,
+form[action="/login"] button[type="submit"]:hover,
+form[action^="/subscribe"] button[type="submit"]:hover,
+form fieldset button[type="submit"]:hover {
+  background: var(--chip-bg-primary-hover) !important;
+  border-color: var(--chip-border-primary-hover) !important;
+  color: var(--chip-fg-primary) !important;
 }
 
 /* Starred state: Miniflux uses TWO attributes on toggle buttons —
