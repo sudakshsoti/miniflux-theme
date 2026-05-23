@@ -233,6 +233,10 @@ a:hover {
     stroke: var(--accent) !important;
     opacity: 1;
   }
+  /* Chevron rotates 180° when the menu is open — signal state, not just position. */
+  .header .logo[aria-expanded="true"] svg {
+    transform: rotate(180deg);
+  }
   /* Honour the toggle's aria-expanded state — the default rule
      .header ul { display: flex !important } would otherwise pin the
      nav open regardless of the button. Collapse when closed. */
@@ -335,11 +339,11 @@ a.page-link:visited {
   padding: 0 !important;
 }
 /* Mark-as-read button group, right-aligned.
-   Real DOM (Unread / History): .page-header > nav > ul > li > button.page-button.
-   No form, no .page-button-group — earlier guesses against those never matched. */
+   The discriminator: only the Unread / History menu contains a real
+   <button class="page-button">. Feeds / Categories / Settings sub-nav
+   use <a> chips — those stay left-aligned. */
 .page-header > nav > ul {
   display: flex !important;
-  justify-content: flex-end !important;
   align-items: center !important;
   flex-wrap: wrap !important;
   gap: 0.5rem !important;
@@ -347,6 +351,16 @@ a.page-link:visited {
   margin: 1rem 0 1.5rem !important;
   padding: 0 !important;
   list-style: none !important;
+}
+/* Right-align ONLY the mark-as-read menu (the two-button "page" + "all"
+   menu on /unread and /history). /feeds also contains a button.page-button
+   (the Refresh action) so :has(button.page-button) is too broad; the unique
+   signal is data-action="markPageAsRead" on the first button. */
+.page-header > nav > ul:has(button[data-action="markPageAsRead"]) {
+  justify-content: flex-end !important;
+}
+.page-header > nav > ul:not(:has(button[data-action="markPageAsRead"])) {
+  justify-content: flex-start !important;
 }
 .page-header > nav > ul > li {
   list-style: none !important;
@@ -724,22 +738,39 @@ h1.entry-title {
   color: var(--accent) !important;
 }
 
-/* Rank 2: source / feed name carries the byline, lifted clear of the metadata.
-   Rank 3: category label stays subdued caps. */
-.entry-meta {
-  color: var(--fg-lede) !important;
+/* Rank 2: source + category + view-original + date all on ONE line.
+   Three sibling <div>s in the DOM (.entry-meta, .entry-external-link,
+   .entry-date) become inline-flex islands separated by mid-dots. */
+.entry-header .entry-meta,
+.entry-header .entry-external-link,
+.entry-header .entry-date {
+  display: inline-flex !important;
+  align-items: baseline !important;
+  gap: 0.4rem !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
   font-family: var(--font-body) !important;
   font-size: 0.8125rem !important;
-  border-bottom: 1px solid var(--border-subtle) !important;
-  padding-bottom: 0.75rem !important;
-  margin-bottom: 1rem !important;
+  color: var(--fg-secondary) !important;
   opacity: 1 !important;
 }
+/* Wrap row: the parent .entry-header isn't flex, so inline-flex elements
+   sit on the inline baseline next to each other naturally. The whole row
+   gets a margin-bottom from the entry-actions rule that follows. */
+.entry-header .entry-external-link::before,
+.entry-header .entry-date::before {
+  content: "·";
+  color: var(--fg-tertiary);
+  padding: 0 0.45rem 0 0.1rem;
+}
+
+/* Source name carries the byline, slightly raised in the muted row. */
 .entry-meta .entry-website,
 .entry-meta .entry-website a {
   color: var(--fg-lede) !important;
   font-weight: 500 !important;
-  font-size: 0.9375rem !important;
+  font-size: 0.8125rem !important;
 }
 
 /* Hide external source link in entry meta */
@@ -748,11 +779,8 @@ h1.entry-title {
   display: none !important;
 }
 
-/* Original-article URL: replace the raw URL string with a quiet labelled link.
-   Collapse the printed href text, stamp "View original →" in its place. */
-.entry-external-link {
-  margin: 0.35rem 0;
-}
+/* Original-article URL: collapse the printed href text, stamp the label.
+   The ↗ glyph and "View original" wording stay. */
 .entry-external-link a {
   font-size: 0 !important;
   text-decoration: none !important;
@@ -802,9 +830,7 @@ h1.entry-title {
   opacity: 0.85;
   margin-bottom: 1.5rem;
 }
-.entry-date {
-  margin: 0.35rem 0;
-}
+/* .entry-date sits inline-flex (see entry-meta block above); no own margin. */
 
 /* === ENTRY ACTION BUTTONS (card style) === */
 .entry-actions a,
@@ -837,15 +863,21 @@ button.button:hover {
   color: var(--fg-secondary) !important;
 }
 
-/* Starred state: the toggle's data-value flips to "unstar" when the entry
-   is currently starred (click to un-star). Colour the SVG with accent so
-   the active state actually reads. */
-.item-meta-icons button[data-toggle-starred="unstar"] .icon,
-.item-meta-icons a[data-toggle-starred="unstar"] .icon,
-.entry-actions button[data-toggle-starred="unstar"] .icon,
-.entry-actions a[data-toggle-starred="unstar"] .icon {
+/* Starred state: Miniflux uses TWO attributes on toggle buttons —
+   data-toggle-starred="true" (presence flag, always true) and data-value
+   ("star" when currently NOT starred, "unstar" when currently starred).
+   Colour the SVG with accent so the active state actually reads. */
+.item-meta-icons button[data-toggle-starred][data-value="unstar"] .icon,
+.entry-actions   button[data-toggle-starred][data-value="unstar"] .icon {
   color: var(--accent) !important;
-  fill: var(--accent) !important;
+  fill:  var(--accent) !important;
+}
+/* /starred page quirk: Miniflux renders every entry with data-value="star"
+   (the click-to-unstar affordance), so the data-value discriminator fails.
+   Detect the page via active nav and force-accent all star icons there. */
+body:has(.header li.active a[href*="/starred"]) .items button[data-toggle-starred] .icon {
+  color: var(--accent) !important;
+  fill:  var(--accent) !important;
 }
 
 /* === ARTICLE CONTENT === */
@@ -1081,6 +1113,31 @@ label {
   border-bottom: 1px solid var(--border-subtle) !important;
   padding: 1.25rem 0 !important;
 }
+/* Feed card header: category eyebrow on row 1, title + counter inline baseline
+   on row 2. Counter uses tabular mono so the numbers align across rows. */
+.items .feed-item .item-header {
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: baseline !important;
+  column-gap: 0.5rem !important;
+  row-gap: 0.15rem !important;
+}
+.items .feed-item .item-header .category {
+  flex-basis: 100% !important;
+  order: 0 !important;
+  margin-bottom: 0 !important;
+}
+.items .feed-item .item-title {
+  order: 1;
+}
+.items .feed-item .feed-entries-counter {
+  order: 2;
+  font-family: var(--font-mono) !important;
+  font-size: 0.8125rem !important;
+  color: var(--fg-secondary) !important;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
 .category-item h2 {
   font-family: var(--font-body) !important;
   font-size: 1.1rem;
@@ -1111,7 +1168,6 @@ label {
   font-family: var(--font-body) !important;
   font-size: 0.875rem;
   color: var(--fg-secondary) !important;
-  opacity: 0.7;
 }
 
 /* === SETTINGS FIELDSETS === */
@@ -1150,6 +1206,17 @@ fieldset textarea {
 input[type="checkbox"],
 input[type="radio"] {
   accent-color: var(--accent);
+}
+/* Code textareas (Custom CSS, Custom JS, entry filter rules) use mono so
+   indentation and column alignment actually read. */
+textarea#form-custom-css,
+textarea#form-custom-js,
+textarea#form-block-filter-rules,
+textarea#form-keep-filter-rules {
+  font-family: var(--font-mono) !important;
+  font-size: 0.8125rem !important;
+  line-height: 1.5 !important;
+  tab-size: 2;
 }
 fieldset button[type="submit"] {
   margin-top: 1rem;
@@ -1242,5 +1309,27 @@ table:not(.entry-content table) td {
   }
   .category-item {
     padding: 1rem 0 !important;
+  }
+  /* Long source names truncate cleanly on narrow viewports. */
+  .item-meta-info-title,
+  .item-meta-info-title a {
+    min-width: 0;
+    max-width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: inline-block;
+    vertical-align: bottom;
+  }
+  /* Mark-as-read chips fill the row instead of huddling right. */
+  .page-header > nav > ul:has(button[data-action="markPageAsRead"]) {
+    justify-content: stretch !important;
+  }
+  .page-header > nav > ul:has(button[data-action="markPageAsRead"]) > li {
+    flex: 1 1 0 !important;
+  }
+  .page-header > nav > ul:has(button[data-action="markPageAsRead"]) > li > button.page-button {
+    width: 100% !important;
+    justify-content: center !important;
   }
 }
