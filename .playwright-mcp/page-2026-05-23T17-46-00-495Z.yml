@@ -1,7 +1,0 @@
-- main [ref=e2]:
-  - generic [ref=e4]:
-    - generic [ref=e5] [cursor=pointer]: Username
-    - textbox "Username" [active] [ref=e6]
-    - generic [ref=e7] [cursor=pointer]: Password
-    - textbox "Password" [ref=e8]
-    - button "Login" [ref=e10] [cursor=pointer]
