@@ -20,3 +20,7 @@ audit/
 
 # Browser testing artifacts
 .playwright-mcp/
+
+# Local secrets
+.secrets/
+*.secret

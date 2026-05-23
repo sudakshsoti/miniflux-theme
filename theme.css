@@ -891,6 +891,27 @@ body:has(.header li.active a[href*="/starred"]) .items button[data-toggle-starre
   fill:  var(--accent) !important;
 }
 
+/* === ACTION BUTTON DUPLICATION DEFENSE ===
+   Miniflux's fetch-content handler nests a new <button> inside the existing one
+   on each XHR response without removing the prior one — so each Download click
+   wraps another layer of chip padding around the fresh inner button. Target any
+   action button that directly contains another of the same type (the stale outer
+   wrapper) and collapse it to a display:contents shell so only the innermost
+   (freshest) button's box model is visible. Defensive coverage for all four
+   loading-cycle action types. */
+.entry-actions button[data-fetch-content-entry]:has(> button[data-fetch-content-entry]),
+.entry-actions button[data-action="save"]:has(> button[data-action="save"]),
+.entry-actions button[data-toggle-status]:has(> button[data-toggle-status]),
+.entry-actions button[data-toggle-starred]:has(> button[data-toggle-starred]) {
+  padding: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  display: contents !important;
+}
+
 /* === ARTICLE CONTENT === */
 .entry-content {
   font-family: var(--font-body) !important;
