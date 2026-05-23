@@ -104,13 +104,12 @@ a {
 a:hover {
   color: var(--accent) !important;
 }
-a:focus-visible {
-  outline: 2px solid var(--accent) !important;
-  outline-offset: 2px;
-}
-button:focus-visible {
-  outline: 2px solid var(--accent) !important;
-  outline-offset: 2px;
+/* Double-ring halo: bg-coloured inner gap, accent outer — works on inline text
+   without layout shift, inherits rounding from the element. */
+:where(a, button, [tabindex]):focus-visible {
+  outline: none !important;
+  box-shadow: 0 0 0 2px var(--bg-base), 0 0 0 4px var(--accent) !important;
+  border-radius: 3px;
 }
 
 /* === HEADER === */
@@ -118,29 +117,45 @@ button:focus-visible {
   background: var(--bg-base) !important;
   border: none !important;
   border-bottom: 1px solid var(--border-subtle) !important;
-  padding: 0.6rem 0 !important;
+  padding: 0.6rem 0.5rem !important;
   font-size: 0.875rem;
   line-height: 1.4;
 }
 .header nav {
-  display: flex;
-  align-items: center;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: wrap !important;
+  gap: 1rem !important;
+  width: 100% !important;
 }
 .header ul {
-  display: flex;
+  display: flex !important;
   align-items: center;
-  gap: 0.5rem;
+  gap: 1rem !important;
   flex-wrap: wrap;
-  margin: 0;
-  padding: 0;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+/* Primary nav (first <ul>) fills available width and distributes its
+   items across it; secondary <ul> (Logout) collapses to content and
+   sits at the right edge via the nav's space-between. */
+.header nav > ul:first-child {
+  flex: 1 1 auto !important;
+  justify-content: space-between !important;
 }
 .header li {
-  list-style: none;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: inline-flex !important;
 }
 .header li a {
   display: inline-flex;
   align-items: center;
-  gap: 0.25rem;
+  gap: 0.35rem;
+  padding: 0.1rem 0;
+  line-height: 1.2;
 }
 .header li a svg,
 .header li a img {
@@ -157,10 +172,14 @@ button:focus-visible {
   color: var(--fg-primary) !important;
 }
 
-/* Current page indicator: brighter colour + heavier weight */
+/* Current page indicator: brighter + underline accent rule */
 .header li.active a {
   color: var(--fg-primary) !important;
   font-weight: 600;
+  text-decoration: underline !important;
+  text-decoration-color: var(--accent) !important;
+  text-decoration-thickness: 1.5px !important;
+  text-underline-offset: 0.4em !important;
 }
 .header li.active .unread-counter-wrapper,
 .header li.active .unread-counter {
@@ -220,8 +239,7 @@ button:focus-visible {
 .header a:visited,
 .pagination a:visited,
 .page-header a:visited,
-.page-button-group a:visited,
-a.page-link:visited {
+.page-button-group a:visited {
   color: var(--fg-secondary) !important;
 }
 
@@ -235,19 +253,173 @@ a.page-link:visited {
   padding: 0 !important;
   margin: 0 !important;
 }
-/* Page title hidden entirely: the top nav's active item already names every
-   view, and on detail pages the feed/source is carried by each entry. */
+/* Page title hidden: active nav item already names the view */
 .page-header h1 {
   display: none !important;
 }
-.page-header .page-button-group,
-.page-header nav {
-  opacity: 0.85;
-}
-.page-header nav {
+/* Nav row: chips left, mark-as-read icon buttons pushed right */
+.page-header > nav,
+.page-header > div.page-button-group {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 0.5rem !important;
+  margin: 1rem 0 1.5rem !important;
   font-family: var(--font-body) !important;
   font-size: 0.8rem;
+  opacity: 1 !important;
 }
+/* Nav chip list (Feeds | Add feed | Export | Import | Refresh…
+   and Settings sub-nav: Settings | Integrations | API Keys | …) */
+.page-header nav ul {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  flex-wrap: wrap !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  list-style: none !important;
+}
+.page-header nav ul li {
+  list-style: none !important;
+  margin: 0 !important;
+}
+/* Chip style: all anchors in page-header nav ul + any .page-link + form buttons.
+   Covers .page-link hrefs (Feeds page) and plain <a> hrefs (Settings sub-nav). */
+.page-header nav ul li a,
+a.page-link,
+.page-header .page-header-action-form button {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.35rem !important;
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border-subtle) !important;
+  color: var(--fg-secondary) !important;
+  font-family: var(--font-body) !important;
+  font-weight: 500 !important;
+  font-size: 0.8125rem !important;
+  border-radius: 6px !important;
+  padding: 0.35rem 0.7rem !important;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.page-header nav ul li a:hover,
+a.page-link:hover,
+.page-header .page-header-action-form button:hover {
+  background: var(--bg-elevated) !important;
+  color: var(--fg-primary) !important;
+  border-color: var(--border-strong) !important;
+}
+.page-header nav ul li a:visited,
+a.page-link:visited {
+  color: var(--fg-secondary) !important;
+}
+.page-header .page-header-action-form {
+  display: inline-flex !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+/* Mark-as-read button group: full chips with labels, right-aligned.
+   Belt-and-braces selectors — Miniflux wraps these inconsistently
+   (sometimes .page-button-group, sometimes a bare div, sometimes
+   loose buttons under .page-header). All paths: flex + right-align. */
+.page-header > div.page-button-group,
+.page-header .page-button-group,
+.page-header > div:has(> button.page-button) {
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 0.5rem !important;
+  width: 100% !important;
+  margin: 1rem 0 1.5rem !important;
+}
+/* Fallback: if buttons are loose children of .page-header itself,
+   make .page-header the flex container (h1 is display:none so no
+   conflict with title positioning) */
+.page-header:has(> button.page-button) {
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 0.5rem !important;
+  margin: 1rem 0 1.5rem !important;
+}
+/* The real case for Unread / History pages: action forms live inside
+   .page-header > nav. The existing nav rule sets display:flex but no
+   justify-content, so the form chips sit left. When the nav contains
+   action forms (not chip links), push them to the right edge. */
+.page-header:has(> form.page-header-action-form) {
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 0.5rem !important;
+  margin: 1rem 0 1.5rem !important;
+}
+.page-header > nav:has(form.page-header-action-form) {
+  justify-content: flex-end !important;
+}
+/* Belt-and-braces: any direct child of .page-header that wraps the
+   action forms (ul, div) — push it to flex-end and full width. */
+.page-header > ul:has(form.page-header-action-form),
+.page-header > div:has(form.page-header-action-form) {
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 0.5rem !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+.page-header button.page-button,
+.page-header .page-button-group button,
+.page-header nav > button {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.35rem !important;
+  font-size: 0.8125rem !important;
+  font-family: var(--font-body) !important;
+  font-weight: 500 !important;
+  padding: 0.35rem 0.7rem !important;
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 6px !important;
+  color: var(--fg-secondary) !important;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.page-header button.page-button .icon-label,
+.page-header .page-button-group button .icon-label,
+.page-header nav > button .icon-label {
+  display: inline !important;
+}
+.page-header button.page-button svg,
+.page-header .page-button-group button svg,
+.page-header nav > button svg {
+  width: 14px !important;
+  height: 14px !important;
+  flex-shrink: 0;
+}
+.page-header button.page-button:hover,
+.page-header .page-button-group button:hover,
+.page-header nav > button:hover {
+  background: var(--bg-elevated) !important;
+  color: var(--fg-primary) !important;
+  border-color: var(--border-strong) !important;
+}
+/* Form submit buttons inside nav are full chip, not icon-only — override back */
+.page-header form.page-header-action-form button {
+  font-size: 0.8125rem !important;
+  padding: 0.35rem 0.7rem !important;
+}
+.page-header form.page-header-action-form button .icon-label {
+  display: inline !important;
+}
+/* Fallback .page-button for non-header contexts */
 .page-button,
 button.page-button {
   color: var(--fg-secondary) !important;
@@ -348,9 +520,9 @@ button.page-button:hover {
   color: var(--fg-secondary) !important;
 }
 
-/* Read items at 55% opacity */
+/* Read items at 70% opacity — 55% stacked with icon dim was illegible */
 .item.item-status-read {
-  opacity: 0.55 !important;
+  opacity: 0.7 !important;
 }
 .item.item-status-read .item-title a {
   color: var(--fg-secondary) !important;
@@ -380,14 +552,23 @@ button.page-button:hover {
   display: none !important;
 }
 
+/* Hide "x minute read" — noise, not signal */
+.item-meta-info-reading-time {
+  display: none !important;
+}
+/* Suppress the orphan separator that the preceding li emits via ::after
+   when reading-time is hidden but still in the DOM */
+.item-meta-info > li:has(+ .item-meta-info-reading-time)::after,
+.item-meta-info > li:has(+ .item-meta-info-reading-time)::before {
+  content: "" !important;
+  display: none !important;
+}
+
 /* === INLINE ITEM ACTIONS (flat) === */
 .item-meta-icons a,
 .item-meta-icons button,
 .item-meta-icons-right a,
-.item-meta-icons-right button,
-.page-header a,
-.page-button-group a,
-a.page-link {
+.item-meta-icons-right button {
   color: var(--fg-secondary) !important;
   background: none !important;
   border: none !important;
@@ -417,7 +598,7 @@ a.page-link {
   gap: 0.5rem !important;
   padding-left: 0 !important;
   margin: 0 !important;
-  opacity: 0.35;
+  opacity: 0.5;
   transition: opacity 0.18s ease;
   color: var(--fg-secondary) !important;
 }
@@ -448,6 +629,46 @@ a.page-link {
 }
 .items .item-meta-icons button:hover,
 .items .item-meta-icons a:hover {
+  color: var(--accent) !important;
+  background: var(--bg-card) !important;
+}
+/* On history/starred views (all items read), prevent icon opacity compounding
+   with item-status-read. Uses :has() to detect active nav route. */
+body:has(.header li.active a[href*="history"]) .items .item-meta-icons,
+body:has(.header li.active a[href*="starred"]) .items .item-meta-icons {
+  opacity: 0.85 !important;
+}
+body:has(.header li.active a[href*="history"]) .items .item:hover .item-meta-icons,
+body:has(.header li.active a[href*="starred"]) .items .item:hover .item-meta-icons {
+  opacity: 1 !important;
+}
+/* Starred / History: read-state carries no information — every item is read.
+   Restore full contrast so titles scan as well as Unread. */
+body:has(.header li.active a[href*="history"]) .item.item-status-read,
+body:has(.header li.active a[href*="starred"]) .item.item-status-read {
+  opacity: 1 !important;
+}
+body:has(.header li.active a[href*="history"]) .item.item-status-read .item-title a,
+body:has(.header li.active a[href*="starred"]) .item.item-status-read .item-title a {
+  color: var(--fg-primary) !important;
+  font-weight: 500 !important;
+}
+
+/* Feed and category row icons are primary actions — always fully visible */
+.items .feed-item .item-meta-icons,
+.items .category-item .item-meta-icons {
+  opacity: 1 !important;
+}
+.items .feed-item .item-meta-icons a,
+.items .feed-item .item-meta-icons button,
+.items .category-item .item-meta-icons a,
+.items .category-item .item-meta-icons button {
+  color: var(--fg-secondary) !important;
+}
+.items .feed-item .item-meta-icons a:hover,
+.items .feed-item .item-meta-icons button:hover,
+.items .category-item .item-meta-icons a:hover,
+.items .category-item .item-meta-icons button:hover {
   color: var(--accent) !important;
   background: var(--bg-card) !important;
 }
@@ -902,6 +1123,41 @@ label {
   font-size: 0.875rem;
   color: var(--fg-secondary) !important;
   opacity: 0.7;
+}
+
+/* === SETTINGS FIELDSETS === */
+fieldset {
+  border: none !important;
+  border-top: 1px solid var(--border-subtle) !important;
+  padding: 1.5rem 0 0.5rem !important;
+  margin: 2rem 0 0 !important;
+}
+fieldset > legend {
+  font-family: var(--font-body) !important;
+  font-weight: 700 !important;
+  font-size: 1rem !important;
+  color: var(--fg-primary) !important;
+  padding: 0 0.5rem 0 0 !important;
+  margin-left: 0 !important;
+  float: none !important;
+}
+fieldset:first-of-type {
+  border-top: none !important;
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+fieldset label {
+  display: block;
+  margin-top: 0.75rem;
+}
+fieldset input,
+fieldset select,
+fieldset textarea {
+  margin-top: 0.25rem !important;
+  max-width: 28rem;
+}
+fieldset button[type="submit"] {
+  margin-top: 1rem;
 }
 
 /* === SETTINGS TABLES === */
